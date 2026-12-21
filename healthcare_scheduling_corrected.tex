@@ -1,0 +1,844 @@
+%% Requires compilation with XeLaTeX or LuaLaTeX
+\documentclass[9pt,xcolor={table,dvipsnames},t]{beamer}
+\usetheme{default}
+\usepackage{ragged2e}
+\newtheorem{exercises}{Exercises}
+\usepackage{multicol}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\usepackage{mathrsfs}
+\usepackage{adjustbox}
+\usepackage{ragged2e}
+\usepackage{array}
+\usepackage{framed}
+\usepackage{caption}
+\usepackage{setspace}
+\usepackage{natbib}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{ragged2e}
+
+\newcommand{\floor}[1]{{\left\lfloor #1 \right\rfloor}}
+\newcommand{\ceil}[1]{{\left\lceil #1 \right\rceil}}
+\title{\centering THE HEALTHCARE SCHEDULING PROBLEM.}
+\author{\centering Evander Nana Bosomefi Eghan  \vspace{0.2cm}\\{Supervisor} \\Prof. Peter Amoako-Yirenkyi}
+\institute{Kwame Nkrumah University of Science and Technology\\Facilitated by: \textbf{National Institute for Mathematical Sciences (NIMS), Ghana} }
+\date{March 25,2024}
+\logo{\includegraphics[width=.05\textwidth]{./Images/logo_q.png}}
+\addtobeamertemplate{navigation symbols}{}{%
+    \usebeamerfont{footline}%
+    \usebeamercolor[fg]{footline}%
+    \hspace{1em}%
+    \insertframenumber/\inserttotalframenumber
+}
+
+\newcommand<>{\hylyt}[1]{%
+    \tikz[baseline]\node[BeamerAlert=#2,anchor=base] {#1};
+}
+\setbeamersize{text margin left=25pt,text margin right=10pt}
+\doublespacing
+\begin{document}
+
+\begin{frame}[plain]
+    \titlepage
+    \bfseries
+    \begin{center}
+    \includegraphics[width=1cm]{./Images/logo_q.png}
+    \hspace{0.5cm}
+    \includegraphics[width=4cm]{./Images/logo.png}
+    \hspace{0.5cm}
+    \end{center}
+\end{frame}
+
+ \begin{frame}{OUTLINE OF PRESENTATION}
+     \tableofcontents[hideallsubsections]
+\end{frame}
+
+\begin{frame}{Clinical Pathway}
+	\begin{figure}
+		\centering
+		\includegraphics[width=1.05 \textwidth]{./Images/flow.jpeg}
+		\caption{Outpatient Clinical Pathways}
+	\end{figure}
+\end{frame}
+
+%-----------------------------------------
+\begin{frame}{Notation: Sets, Indices, and Time}
+	\small
+	\begin{tabular}{p{0.28\textwidth}p{0.62\textwidth}}
+		\toprule
+		\textbf{Symbol} & \textbf{Definition} \\
+		\midrule
+		\(\mathcal N\) & Set of OPD service nodes \\
+		\(\mathcal R\) & Set of routing classes \\
+		\(n,i,j\) & Node indices \\
+		\(r,r'\) & Patient classes; \(r'\) means downstream class after routing \\
+		\(d\) & Day index \\
+		\(h\) & Hour index in \(\mathcal H=\{1,\dots,24\}\) \\
+		\(t\) & Continuous time, measured from clinic opening \\
+		\(\mathcal H_M,\mathcal H_A,\mathcal H_N\) & Morning, afternoon, night shift hour sets \\
+		\bottomrule
+	\end{tabular}
+\end{frame}
+
+%-----------------------------------------
+\begin{frame}{Notation: External Arrivals and Patient State}
+	\small
+	\begin{tabular}{p{0.28\textwidth}p{0.62\textwidth}}
+		\toprule
+		\textbf{Symbol} & \textbf{Definition} \\
+		\midrule
+		\(A_{r,d,h}\) & External class-\(r\) arrivals in day \(d\), hour \(h\) \\
+		\(\lambda_{r,d,h}\) & External hourly NHPP rate for class \(r\) \\
+		\(\Lambda_{r,d,h}\) & Mean class-\(r\) arrivals in hour \(h\) \\
+		\(N_{n,r}(t)\) & Number of class-\(r\) patients present at node \(n\) at time \(t\) \\
+		\(N_n(t)\) & Total patients present at node \(n\), all classes combined \\
+		\(Q_n(t)\) & Queue length at node \(n\) \\
+		\(B_n(t)\) & Busy servers at node \(n\) \\
+		\bottomrule
+	\end{tabular}
+\end{frame}
+
+%-----------------------------------------
+\begin{frame}{Notation: Routing and Transfer Parameters}
+	\small
+	\begin{tabular}{p{0.28\textwidth}p{0.62\textwidth}}
+		\toprule
+		\textbf{Symbol} & \textbf{Definition} \\
+		\midrule
+		\(p_{ir,jr'}\) & Probability of routing from \((i,r)\) to \((j,r')\) after service \\
+		\(p_{ir,e}\) & Probability of exit type \(e\) after service at \((i,r)\) \\
+		\(\delta_{i,r,d,h}\) & Expected departures (throughput) of class \(r\) from node \(i\) in day \(d\), hour \(h\) \\
+		\(\ell_{ir,jr'}\) & Deterministic transfer lag, in hours, from \((i,r)\) to \((j,r')\) \\
+		\(\lambda_{n,r,d,h}\) & Effective arrival rate of class \(r\) into node \(n\) in day \(d\), hour \(h\) \\
+		\(\lambda_{n,d,h}\) & Aggregate effective arrival rate into node \(n\) in day \(d\), hour \(h\) \\
+		\bottomrule
+	\end{tabular}
+\end{frame}
+
+%-----------------------------------------
+\begin{frame}{Notation: M/M/c Service and Load Parameters}
+	\small
+	\begin{tabular}{p{0.28\textwidth}p{0.62\textwidth}}
+		\toprule
+		\textbf{Symbol} & \textbf{Definition} \\
+		\midrule
+		\(S_n\) & Service time at node \(n\) \\
+		\(\mu_n\) & Service rate at node \(n\), so mean service time is \(1/\mu_n\) \\
+		\(c_{n,d,h}\) & Number of servers assumed at node \(n\) in day \(d\), hour \(h\) for queueing calculations \\
+		\(a_{n,d,h}\) & Offered load \(\lambda_{n,d,h}/\mu_n\) \\
+		\(\rho_{n,d,h}\) & Utilisation \(\lambda_{n,d,h}/(c_{n,d,h}\mu_n)\) \\
+		\bottomrule
+	\end{tabular}
+\end{frame}
+
+%-----------------------------------------
+\begin{frame}{Notation: M/M/c Performance Measures}
+	\small
+	\begin{tabular}{p{0.28\textwidth}p{0.62\textwidth}}
+		\toprule
+		\textbf{Symbol} & \textbf{Definition} \\
+		\midrule
+		\(P_{0;n,d,h}\) & Probability the node is empty in the hourly M/M/c model \\
+		\(P^{wait}_{n,d,h}\) & Erlang-C delay probability \\
+		\(W^q_{n,d,h}\) & Mean waiting time in queue \\
+		\(L^q_{n,d,h}\) & Mean queue length \\
+		\(c^{req}_{n,d,h}\) & Required servers from the queueing layer \\
+		\bottomrule
+	\end{tabular}
+\end{frame}
+
+%-----------------------------------------
+\begin{frame}{Notation: Worker, Shift, and Base Assignment}
+	\small
+	\begin{tabular}{p{0.28\textwidth}p{0.62\textwidth}}
+		\toprule
+		\textbf{Symbol} & \textbf{Definition} \\
+		\midrule
+		\(w\) & Worker index \\
+		\(s\) & Shift index, \(s\in\{M,A,N\}\) \\
+		\(y_{w,d,s}\) & 1 if worker \(w\) works shift \(s\) on day \(d\) \\
+		\(o_{w,d}\) & 1 if worker \(w\) is off on day \(d\) \\
+		\(z_{w,n,d,s}\) & 1 if node \(n\) is the base node of worker \(w\) in shift \(s\) \\
+		\(f_{w,d,s}\) & 1 if worker \(w\) is allowed to float in shift \(s\) \\
+		\bottomrule
+	\end{tabular}
+\end{frame}
+
+%-----------------------------------------
+\begin{frame}{Notation: Hourly Assignment and Movement}
+	\small
+	\begin{tabular}{p{0.28\textwidth}p{0.62\textwidth}}
+		\toprule
+		\textbf{Symbol} & \textbf{Definition} \\
+		\midrule
+		\(x_{w,n,d,h}\) & 1 if worker \(w\) is physically assigned to node \(n\) in hour \(h\) \\
+		\(m_{w,d,h}\) & 1 if worker \(w\) changes node in hour \(h\) \\
+		\bottomrule
+	\end{tabular}
+\end{frame}
+
+%-----------------------------------------
+\begin{frame}{Notation: Skills, Mobility, and Setup}
+	\small
+	\begin{tabular}{p{0.28\textwidth}p{0.62\textwidth}}
+		\toprule
+		\textbf{Symbol} & \textbf{Definition} \\
+		\midrule
+		\(a_{w,n}\) & Skill-compatibility indicator: worker \(w\) may work at node \(n\) (role-based) \\
+		\(mob_w\) & Mobility indicator: worker \(w\) is eligible to float \\
+		\(\eta_{w,n}\) & Effective server-equivalent contribution of worker \(w\) at node \(n\) \\
+		\(\bar c_n^{fix}\) & Fixed workstation/service-post cap at node \(n\) \\
+		\bottomrule
+	\end{tabular}
+\end{frame}
+
+%-----------------------------------------
+\begin{frame}{Notation: Realised Capacity and Redeployment Limits}
+	\small
+	\begin{tabular}{p{0.28\textwidth}p{0.62\textwidth}}
+		\toprule
+		\textbf{Symbol} & \textbf{Definition} \\
+		\midrule
+		\(\xi_{n,d,h}\) & Staffing shortfall slack at node \(n\), day \(d\), hour \(h\) \\
+		\(F_{d,s}\) & Maximum number of floaters in shift \(s\) on day \(d\) \\
+		\(M^{max}_{d,h}\) & Maximum number of redeployments allowed in hour \(h\) on day \(d\) \\
+		\bottomrule
+	\end{tabular}
+\end{frame}
+
+\begin{frame}{Define Time}
+	For time, let each day have 24 one-hour slots:
+	\(
+	\mathcal H=\{1,\dots,24\}.
+	\)
+	There are 3 different shifts in a day, these are.
+	\begin{itemize}
+		\item Morning \(\mathcal H_M=\{1,\dots,6\}\)
+		\item Afternoon \( 	\mathcal H_A=\{7,\dots,12\} \)
+		\item Night \( \mathcal H_N=\{13,\dots,24\} \)
+	\end{itemize}
+	Let \(s(h) \in \{M,A,N\} \) be the shift containing hour \(h\).
+\end{frame}
+
+\begin{frame}{Arrival, routing and the hourly queueing layer}
+	\begin{itemize}
+		\item Let \(r\in\mathcal R\) index patient classes. A class can capture urgency, first visit versus return, etc.
+		\item For each class \(r\), day \(d\), and hour \(h\), let the external arrivals satisfy
+		\begin{equation}
+		A_{r,d,h}\sim \mathrm{Poisson}(\Lambda_{r,d,h}),
+		\end{equation}
+		where
+		\begin{equation}
+		\Lambda_{r,d,h}=\int_{h-1}^{h}\lambda_{r,d}(t)\,dt.
+		\end{equation}
+		\item the number of class-\(r\) arrivals during hour \(h\) is Poisson, but the mean can change from hour to hour.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}
+	\begin{itemize}
+		\item For each patient class and day, arrivals follow a day-level NHPP with time-varying intensity. The hourly arrival counts used in the queueing and staffing layer are obtained by integrating this intensity over each hour.
+		\item \begin{equation}
+			N_{r}(t), \qquad 0\leq t \leq T
+		\end{equation}
+		\item is a non-homogeneous Poisson process for class \(r\) in a day, with time-varying intensity \(\lambda_{r}(t)\).
+		\item Then the number of arrivals in any interval \([a,b]\) is
+		\begin{equation}
+			N_{r}(b)-N_{r}(a) \sim \mathrm{Poisson} \bigg(\displaystyle \int_{a}^{b} \lambda_{r}(u)\,du \bigg).
+		\end{equation}
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Phase-propagation delays (patients do not teleport)}
+	Same-hour propagation, \(\lambda_j(t)=\mathrm{ext}_j(t)+\sum_i p_{ij}\lambda_i(t)\), counts a patient at every downstream phase in the SAME hour they arrive -- flow teleports through the network, so downstream peaks land too early and too sharply. Instead we spread each phase's outflow by its \emph{sojourn} distribution (a convolution on a 15-minute grid):
+	\begin{equation}
+	\lambda_j(t)=\mathrm{ext}_j(t)+\sum_i p_{ij}\,(\lambda_i * f_i)(t),
+	\qquad f_i = \text{Exp}(\mu_i)\ \text{service} + \text{transit lag }\ell_i,
+	\end{equation}
+	the offered-load / Lag-SIPP construction (Green, Kolesar \& Whitt 2007). Here \(\ell_i\) is the \emph{post-service transit lag} at node \(i\) --- the time to reach the next station after being served --- and is \textbf{node-specific}: \(\ell_i=\bar\ell\,w_i\) with a per-node weight \(w_i\) (Records short, Consulting long; \(\overline{w}=1\)). The MEAN lag \(\bar\ell\) is the LHS factor (5--60 min; default 30 min), so nodes differ from one another while one interpretable knob is swept.
+	\begin{itemize}\footnotesize
+		\item Peaks now CASCADE: Records/VitalCheck \(\to\) Consulting/Lab (\(+1\)h) \(\to\) LabResults (\(+2\)h), instead of all cresting at once.
+		\item Total staff-hours are essentially unchanged: same-hour propagation mis-\emph{times} the workforce, it does not mis-\emph{size} it.
+		\item Against a backlog-carrying simulation (same arrivals, same staffing budget), delayed \(c^{req}\) leaves far less queue --- a gap that grows from \(\sim\)30\% at a 5-min lag to \(\sim\)99\% at 60 min.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Within-day intensity: the LMIC morning crush}
+	\begin{itemize}
+		\item The class-\(r\) intensity factorises into a daily volume, a within-day \emph{shape}, and an across-day \emph{rate multiplier}:
+		\begin{equation}
+		\lambda_{r,d}(t) \;=\; V_r\,\kappa_d\,\phi_r(t),
+		\qquad \int_0^{T}\phi_r(t)\,dt = 1 .
+		\end{equation}
+		\item For first-visit patients the shape is an \emph{asymmetric} morning peak: a queue forms before the \(08{:}00\) open, the rush crests late-morning (\(t^\star\approx 11{:}00\)), then decays through the afternoon,
+		\begin{equation}
+		\phi_P(t)\ \propto\
+		\begin{cases}
+		\exp\!\big(-\tfrac12\big((t-t^\star)/\sigma_{\uparrow}\big)^2\big), & t\le t^\star,\\[4pt]
+		\exp\!\big(-\tfrac12\big((t-t^\star)/\sigma_{\downarrow}\big)^2\big), & t> t^\star,
+		\end{cases}
+		\qquad \sigma_{\uparrow}<\sigma_{\downarrow}.
+		\end{equation}
+		\item \footnotesize Evidence (LMIC OPD): attendance concentrates in \(09{:}00\text{--}12{:}00\) with the afternoon as decline, and early-morning arrivals face the longest waits (Korle-Bu, Accra; multi-country studies). The morning shift \(08{:}00\text{--}14{:}00\) thus brackets the high-demand window. The across-day multiplier \(\kappa_d\) is the rate uncertainty sampled by Latin Hypercube.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Routing and exit structure}
+	\begin{itemize}
+		\item Let \(p_{i\to j}^{(r)}\) be the probability that a class-\(r\) patient who finishes service at node \(i\) next goes to node \(j\).
+		\item Let \(p_{i\to e}^{(r)}\) be the probability that the patient exits the OPD from node \(i\).
+		\item \begin{equation}
+		\sum_{j\in\mathcal N} p_{i\to j}^{(r)} + p_{i\to e}^{(r)} = 1
+		\qquad
+		\forall i\in\mathcal N,\ r\in\mathcal R.
+		\end{equation}
+		\item after finishing at a node, every patient must either move to exactly one downstream node or leave the system.
+		\item If you want to distinguish exit reasons, simply decompose
+		\begin{equation}
+			p_{i\to e}^{(r)}=p_{i\to e,\mathrm{fin}}^{(r)}+p_{i\to e,\mathrm{stock}}^{(r)}+p_{i\to e,\mathrm{complete}}^{(r)}.
+		\end{equation}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Effective arrivals at each node}
+	\begin{itemize}
+		\item Let \(\ell_{ij}\) be the transfer lag, between service completion at node \(i\) and potential arrival at node \(j\).
+		\item Then the effective arrival rate of class \(r\) into node \(n\) can be written as
+		\begin{equation}
+		\lambda_{n,r,d,h}
+		=
+		\lambda^{\mathrm{ext}}_{n,r,d,h}
+		+
+		\sum_{i\in\mathcal N}\sum_{r'\in\mathcal R}
+		p_{i r'\to n r}\,
+		\delta_{i,r',d,h-\ell_{in}},
+		\end{equation}
+		\item arrivals to a node come from two places: direct external arrivals and patients routed from upstream nodes after a lag.
+		\item Under non-overload the departure (throughput) rate equals the effective arrival rate, \(\delta_{i,r,d,h}=\lambda_{i,r,d,h}\); the feedback in the equation is resolved by solving forward in time, equivalently by expanding each revisit into a distinct acyclic \emph{phase}.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Effective arrivals at each node}
+	\begin{itemize}
+	\item \begin{equation}
+		 \lambda_{n,d,h}=\sum_{r\in\mathcal R}\lambda_{n,r,d,h}.
+	\end{equation}
+	\item once we have class-specific arrival rates, we can add them up to get the total load on node \(n\).
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Return-for-results class and flow conservation}
+	\begin{itemize}
+		\item Patients whose results are not ready, or who are referred to an \emph{external} laboratory, leave and re-enter later --- the next day, a week, or months later. Because this delay is long and heavy-tailed relative to within-day dynamics, they are modelled as a separate \emph{exogenous} arrival class \(r=\mathrm{ret}\), re-entering at Records and proceeding through Vital check and Lab Results to Consulting.
+		\item Rather than tracking who left on which day, its daily volume is pinned by flow conservation:
+		\begin{equation}
+			V_{\mathrm{ret}} = V_{\mathrm{prim}}\Big( p_{\mathrm{ext}} + p_{\mathrm{lab}}\,p_{\mathrm{lab\text{-}pay}}\,(1-p_{\mathrm{ready}}) \Big),
+		\end{equation}
+		i.e.\ external referrals plus the internal not-ready out-flow.
+		\item The return class is given priority at Consulting (subsequent slides).
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Exponential service and local queue formulas}
+	\begin{itemize}
+		\item \begin{equation}
+			S_n \sim \mathrm{Exp}(\mu_n), \qquad n\in\mathcal N.
+		\end{equation}
+		\item the average service speed at node \(n\) is controlled by one parameter, \(\mu_n\), measured in patients per hour per server.
+		\item If \(c_{n,d,h}\) servers are available at node \(n\) in hour \(h\), define
+		\begin{equation}
+		\rho_{n,d,h}
+		=
+		\frac{\lambda_{n,d,h}}{c_{n,d,h}\mu_n}.
+		\end{equation}
+		\item It tells us what fraction of the node's service capacity is being used in that hour.
+		\item  If \(\rho_{n,d,h}\ge 1\), that hour is overloaded and queues will tend to grow rather than clear.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Exponential service and local queue formulas}
+	\begin{itemize}
+		\item For the local \(M/M/c\) approximation in hour \(h\), let
+		\begin{equation}
+		a_{n,d,h}=\frac{\lambda_{n,d,h}}{\mu_n}.
+		\end{equation}
+		Then the empty-system probability is
+		\begin{equation}
+		P_{0;n,d,h}
+		=
+		\left[
+		\sum_{k=0}^{c_{n,d,h}-1}\frac{a_{n,d,h}^k}{k!}
+		+
+		\frac{a_{n,d,h}^{c_{n,d,h}}}{c_{n,d,h}!\,(1-\rho_{n,d,h})}
+		\right]^{-1}.
+		\end{equation}
+		\item The probability that an arriving patient has to wait is the Erlang-C formula:
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Exponential service and local queue formulas}
+		\begin{itemize}
+		\item \begin{equation}
+		P^{\mathrm{wait}}_{n,d,h}
+		=
+		\frac{a_{n,d,h}^{c_{n,d,h}}}{c_{n,d,h}!\,(1-\rho_{n,d,h})}
+		\,P_{0;n,d,h}.
+		\end{equation}
+		\item if all servers are busy when the patient arrives, the patient joins the queue. So \(P^{\mathrm{wait}}\) is the probability of delay.
+		\item The expected waiting time in queue is
+		\begin{equation}
+		W^q_{n,d,h}
+		=
+		\frac{P^{\mathrm{wait}}_{n,d,h}}{c_{n,d,h}\mu_n-\lambda_{n,d,h}},
+		\end{equation}
+		\item waiting gets worse when the probability of delay is high and when spare service capacity \(c\mu-\lambda\) is small.
+		\end{itemize}
+\end{frame}
+
+\begin{frame}{Exponential service and local queue formulas}
+	\begin{itemize}
+		\item And the expected queue length is
+		\begin{equation}
+			L^q_{n,d,h}
+			=
+			\lambda_{n,d,h}W^q_{n,d,h}.
+		\end{equation}
+		\item queue length equals arrival rate times average waiting time. These are the quantities needed to decide whether a node is understaffed in a given hour.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{How to turn queueing into staffing requirements}
+	\begin{itemize}
+		\item The required staffing can be computed by
+		\begin{equation}
+		c^{\mathrm{req}}_{n,d,h}
+		=
+		\min
+		\left\{
+		c\in\mathbb Z_+ :
+		W^q_{n,d,h}(c)\le \bar W_n
+		\right\},
+		\end{equation}
+		or using a delay-probability target,
+		\begin{equation}
+		c^{\mathrm{req}}_{n,d,h}
+		=
+		\min
+		\left\{
+		c\in\mathbb Z_+ :
+		P^{\mathrm{wait}}_{n,d,h}(c)\le \alpha_n
+		\right\}.
+		\end{equation}
+		\item here we choose the \textbf{smallest integer number of servers} that meets either a waiting-time target or a delay-probability target. That gives us a staffing requirement for every node and every hour.
+		\item At the Consulting node the requirement is refined to account for class priority (next two slides).
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Priority at the consulting node}
+	\begin{itemize}
+		\item At Consulting the classes are partitioned into a \textbf{high-priority} set (returners: same-day and cross-day) and a \textbf{low-priority} set (first-visit consults), with effective rates \(\lambda^{hi}_{d,h}\) and \(\lambda^{lo}_{d,h}\), and \(\lambda=\lambda^{hi}+\lambda^{lo}\).
+		\item Servers are sized on the aggregate load; per-class mean waits follow the non-preemptive priority (Cobham, multiserver) form
+		\begin{equation}
+		W^{q}_{k}
+		=
+		\frac{W^{q}_{0}}{(1-\sigma_{k-1})(1-\sigma_{k})},
+		\qquad
+		\sigma_k=\sum_{j\le k}\rho_j,\quad \rho_j=\frac{\lambda_j}{c\mu_n},
+		\end{equation}
+		where \(W^q_0\) is the aggregate Erlang-C wait, \(\sigma_0=0\), and class \(1\) is high priority.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Priority sizing and anti-starvation}
+	\begin{itemize}
+		\item The requirement at Consulting is sized on the \emph{binding} (low-priority) class, so every class meets the target:
+		\begin{equation}
+		c^{\mathrm{req}}_{\mathrm{Cons},d,h}
+		=
+		\min\big\{\, c\in\mathbb Z_+ : W^{q}_{lo}(c)\le \bar W \,\big\}.
+		\end{equation}
+		\item This guarantees, at planning level, that ordinary patients are not starved while returners are fast-tracked.
+		\item Operationally the discipline is an \emph{accumulating-priority queue} (APQ): a waiting patient's priority grows with time waited, so returners are served quickly yet ordinary patients cannot be indefinitely overtaken \citep{stanford2014}.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Worker scheduling and within-shift redeployment constraints}
+	\begin{equation}
+	y_{w,d,s}\in\{0,1\}
+	\end{equation}
+	equals 1 if worker \(w\) is scheduled on day \(d\) in shift \(s\).
+
+	\begin{equation}
+	o_{w,d}\in\{0,1\}
+	\end{equation}
+	equals 1 if worker \(w\) is off on day \(d\).
+
+	\begin{equation}
+	x_{w,n,d,h}\in\{0,1\}
+	\end{equation}
+	equals 1 if worker \(w\) is physically assigned to node \(n\) in hour \(h\) of day \(d\).
+\end{frame}
+
+\begin{frame}{Worker scheduling and within-shift redeployment constraints}
+	\begin{equation}
+	z_{w,n,d,s}\in\{0,1\}
+	\end{equation}
+	equals 1 if node \(n\) is the worker's \textbf{base node} for shift \(s\) on day \(d\).
+
+	\begin{equation}
+	f_{w,d,s}\in\{0,1\}
+	\end{equation}
+	equals 1 if worker \(w\) is allowed to float during that shift.
+
+	\begin{equation}
+	m_{w,d,h}\in\{0,1\}
+	\end{equation}
+	equals 1 if worker \(w\) changes node between hour \(h-1\) and hour \(h\).
+\end{frame}
+
+\begin{frame}{Worker scheduling and within-shift redeployment constraints}
+	\begin{equation}
+	\xi_{n,d,h}\ge 0
+	\end{equation}
+	is staffing shortfall at node \(n\), day \(d\), hour \(h\).
+\end{frame}
+
+\begin{frame}{Basic shift assignment}
+	\begin{itemize}
+	\item \begin{equation}
+	\sum_{s\in\{M,A,N\}} y_{w,d,s} + o_{w,d} = 1
+	\qquad \forall w,d.
+	\end{equation}
+	On any day, a worker must either work exactly one shift or be off. They cannot be in two shifts on the same day, and they cannot be both on duty and off.
+
+	\item \begin{equation}
+	\sum_{n\in\mathcal N} x_{w,n,d,h}=y_{w,d,s(h)}
+	\qquad \forall w,d,h.
+	\end{equation}
+	 if a worker is on duty in the shift covering hour \(h\), they must be assigned to exactly one node in that hour. If they are not on duty in that shift, they must not be assigned anywhere in that hour.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Skill compatibility and mobility}
+	\begin{itemize}
+	\item Let \(a_{w,n}\in\{0,1\}\) indicate whether worker \(w\) is allowed to work at node \(n\). It is determined by the worker's \emph{role} (next slide).
+	\begin{equation}
+	x_{w,n,d,h}\le a_{w,n}
+	\qquad \forall w,n,d,h.
+	\end{equation}
+	No worker can be placed at a node they are not trained or authorised to serve.
+
+	\item let \(mob_w\in\{0,1\}\) indicate whether the worker belongs to the pool of mobile staff.
+	\begin{equation}
+	f_{w,d,s}\le mob_w
+	\qquad \forall w,d,s.
+	\end{equation}
+	 Only workers designated as mobile can be marked as floaters.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Skill / cross-training matrix \(a_{w,n}\)}
+	Eligibility is a property of a worker's \emph{role}; \(a_{w,n}=1\) iff node \(n\) lies in the eligible set of that role. Payment is a single \emph{pooled} node serving both lab- and pharmacy-payment streams.
+	\begin{table}[h!]
+		\centering
+		\begin{tabular}{ll}
+			\toprule
+			\textbf{Role (base)} & \textbf{Eligible nodes} \\
+			\midrule
+			Clerk & Records \\
+			Nurse & Vital check, Consulting, Ward \\
+			Doctor & Consulting, Ward \\
+			Lab technician & Lab, Lab Results \\
+			Cashier & Payment \\
+			Pharmacist & Pharmacy \\
+			Ward staff & Ward, Vital check, Consulting \\
+			\bottomrule
+		\end{tabular}
+	\end{table}
+	Together with the base-and-float constraints, \(a_{w,n}\) fully encodes the cross-training table; the redundant \(G_{b,n}\) encoding is therefore dropped.
+\end{frame}
+
+\begin{frame}{Base-node anchoring}
+	\begin{equation}
+	\sum_{n\in\mathcal N} z_{w,n,d,s}=y_{w,d,s}
+	\qquad \forall w,d,s.
+	\end{equation}
+	If a worker is scheduled in a shift, they must have exactly one base node in that shift. If they are not scheduled, they have no base node.
+
+	\begin{equation}
+	z_{w,n,d,s}\le a_{w,n}
+	\qquad \forall w,n,d,s.
+	\end{equation}
+	A worker's base node must be one they are skilled for.
+
+	\begin{equation}
+	x_{w,n,d,h}\le z_{w,n,d,s(h)} + f_{w,d,s(h)}
+	\qquad \forall w,n,d,h.
+	\end{equation}
+	\begin{itemize}
+		\item if \(f_{w,d,s(h)}=0\), then the worker can only be assigned to their base node;
+		\item if \(f_{w,d,s(h)}=1\), then the worker may temporarily work at another eligible node during that shift.
+	\end{itemize}
+	This converts a fixed roster into a controlled floating roster.
+\end{frame}
+
+\begin{frame}{Limit on the number of floaters}
+	\begin{equation}
+	\sum_{w} f_{w,d,s}\le F_{d,s}
+	\qquad \forall d,s.
+	\end{equation}
+	Only a limited number of workers can be allowed to float in any shift. It prevents the unrealistic situation where everyone is mobile all the time.
+\end{frame}
+
+	\begin{frame}{Redeployment only inside the assigned shift}
+	Define the within-shift movement set
+	\begin{equation}
+	\mathcal H^{mv}=\{2,\dots,24\}\setminus\{7,13\}.
+	\end{equation}
+	This set removes the boundaries between Morning and Afternoon, and between Afternoon and Night. So moves are only counted \textbf{inside} a shift, not across shift changes.
+
+	\begin{equation}
+	m_{w,d,h}\ge x_{w,n,d,h}-x_{w,n,d,h-1}
+	\qquad \forall w,d,h\in\mathcal H^{mv},n,
+	\end{equation}
+	if a worker's assignment changes from one hour to the next inside the same shift, the movement indicator becomes 1.
+	\end{frame}
+
+	\begin{frame}{Redeployment only inside the assigned shift}
+	\begin{equation}
+		m_{w,d,h}\ge x_{w,n,d,h-1}-x_{w,n,d,h}
+		\qquad \forall w,d,h\in\mathcal H^{mv},n,
+	\end{equation}
+	\begin{equation}
+	m_{w,d,h}\le f_{w,d,s(h)}
+	\qquad \forall w,d,h\in\mathcal H^{mv}.
+	\end{equation}
+	 If the worker is not a floater, then they are not allowed to make that move.
+
+	\begin{equation}
+	\sum_{w} m_{w,d,h}\le M^{max}_{d,h}
+	\qquad \forall d,h\in\mathcal H^{mv}.
+	\end{equation}
+	At most \(M^{max}_{d,h}\) redeployments may occur in any hour, bounding churn on the floor.
+\end{frame}
+
+\begin{frame}{Fixed workstation}
+	 Let \(\bar c^{fix}_{n}\) be the maximum simultaneous workforce that node \(n\) can physically absorb.
+	\begin{equation}
+	\sum_w x_{w,n,d,h}\le \bar c^{fix}_{n}
+	\qquad \forall n,d,h.
+	\end{equation}
+	Even if many workers are available, you cannot assign more workers to a node than the node's fixed service infrastructure allows.
+\end{frame}
+
+\begin{frame}{Coverage of queue-derived staffing needs}
+	Let realised staff at node \(n\) in hour \(h\) be
+	\begin{equation}
+	c^{real}_{n,d,h}=\sum_w \eta_{w,n}x_{w,n,d,h},
+	\end{equation}
+	where \(\eta_{w,n}=1\) if worker \(w\) counts as one full server at node \(n\). This is the bridge between the queueing layer and the rostering layer.
+	\begin{equation}
+	\sum_w \eta_{w,n}x_{w,n,d,h} + \xi_{n,d,h}
+	\ge
+	c^{req}_{n,d,h}
+	\qquad \forall n,d,h.
+	\end{equation}
+	The roster and redeployment decisions must produce at least the number of servers the queueing model says are needed, unless the model accepts a penalised shortfall \(\xi_{n,d,h}\).
+
+	\medskip
+	\footnotesize \emph{Interpretation (two-stage recourse): the roster \emph{and its base-node placement and float rights} \((y,z,f)\) are the first-stage here-and-now decision, committed on the mean day before demand is realised; the realised day then re-solves ONLY the hourly assignments \(x\) and moves \(m\) (a genuine recourse from a fixed roster, not offline foresight), with penalised shortfall \(\xi\) absorbing what remains.}
+	\end{frame}
+
+\begin{frame}{Morning ward rounds (supply-side coupling)}
+	\begin{itemize}
+		\item Senior clinicians perform inpatient ward rounds in a morning window \(\mathcal H^{\mathrm{wr}}\subset\mathcal H\) (typically \(09{:}00\text{--}12{:}00\)); the roster ENFORCES at least \(R^{\mathrm{wr}}\) doctors at the ward node \(b=\textsf{Ward}\), with a heavily-penalised slack \(\zeta\) so an absent rounds-doctor degrades rounds rather than making the day infeasible:
+		\begin{equation}
+		\sum_{w:\,\mathrm{role}(w)=\mathrm{Doctor}} x_{w,b,d,h}\ +\ \zeta_{d,h}\ \ge\ R^{\mathrm{wr}}
+		\qquad \forall\, h\in\mathcal H^{\mathrm{wr}}.
+		\end{equation}
+		Outside \(\mathcal H^{\mathrm{wr}}\) the constraint lifts, so doctors return to their consulting posts.
+		\item Because \textsf{Consulting} and \textsf{Ward} draw on the \emph{same} nurse--doctor--ward eligibility pool, the rounds commitment removes capacity from Consulting exactly when first-visit arrivals crest --- a structural morning squeeze the redeployment layer must absorb.
+	\end{itemize}
+	\footnotesize\emph{Evidence: morning rounds start \(\sim 09{:}00\) and run for hours; clinicians on ward duty hold only minimal clinic sessions that week.}
+\end{frame}
+
+\begin{frame}{Skill mix: eligibility is not productivity}
+	Two separate matrices, so an assisting nurse is never counted as a whole doctor:
+	\begin{itemize}
+		\item \textbf{Eligibility} \(a_{r,n}\in\{0,1\}\): may a role serve a node at all (a hard gate).
+		\item \textbf{Productivity} \(q_{r,n}\in[0,1]\): how much capacity one such worker delivers there. A doctor at Consulting has \(q=1\); a nurse assisting has \(q=0.4\) and a ward-staff nurse \(q=0.3\); both are supervised assistants, not doctors.
+	\end{itemize}
+	Coverage is therefore \emph{productivity-weighted}, not a body count:
+	\begin{equation}
+	\sum_{w} q_{r(w),n}\,x_{w,n,h} \;+\; \xi_{n,h} \;\ge\; c^{req}_{n,h}.
+	\end{equation}
+	And Consulting keeps its primary clinician via a supervision floor --- assisting nurses per hour are capped at \(\kappa\) per doctor actually present:
+	\begin{equation}
+	\sum_{w:\,\mathrm{Nurse}} x_{w,\textsf{Cons},h}\ \le\ \kappa \sum_{w:\,\mathrm{Doctor}} x_{w,\textsf{Cons},h}.
+	\end{equation}
+	Together these stop a mathematically cheap but clinically impossible all-nurse clinic.
+\end{frame}
+
+\begin{frame}{Per-worker skills and trainees}
+	Eligibility is really an individual attribute, not a role average: every nurse checks vitals, but only some are trained to assist Consulting or to do ward duty. Each role's nodes split into \emph{core} (held by all) and \emph{certifiable} (held per worker):
+	\begin{equation}
+	a_{w,n} = \mathbb{1}[\,n\in\mathrm{core}(r_w)\,] \;\lor\; \mathbb{1}[\,\text{worker }w\text{ certified at }n\,],
+	\end{equation}
+	with certification drawn per worker at rate \(\rho\).  New staff are \emph{trainees} carrying a productivity multiplier \(\eta_w<1\), so coverage weights each individual:
+	\begin{equation}
+	\sum_{w} q_{r_w,n}\,\eta_w\,x_{w,n,h} + \xi_{n,h} \ge c^{req}_{n,h}.
+	\end{equation}
+	The certification rate \(\rho\), the trainee fraction, and \(\eta\) are scenario factors in the LHS sweep --- so ``how cross-trained is the workforce?'' becomes a question the sensitivity analysis answers.
+\end{frame}
+
+\begin{frame}{Honest monthly coverage: one worker, one node}
+	The 28-day master schedule commits shifts, but a multi-skilled nurse is eligible at Vital check, Consulting \emph{and} Ward.  Counting her availability at every eligible node at once would let the master report coverage that no real assignment could deliver.  A monthly base-node variable \(z_{w,d,n,s}\) fixes this:
+	\begin{align}
+	\sum_{n} z_{w,d,n,s} &= y_{w,d,s} &&\text{(one base node per worked shift),}\\
+	\sum_{w} z_{w,d,n,s} + \sigma_{n,d,s} &\ge \mathrm{reqn}_{n,s} &&\text{(each worker counted once).}
+	\end{align}
+	Node slack \(\sigma\) and total-body slack are now reported \emph{separately}, so a zero no longer hides a shortfall on the other.  The daily engine then runs beneath each master day (shifts fixed) to produce the hour-by-hour placement and recourse --- the two halves are one roster.
+\end{frame}
+
+\begin{frame}{Two stochastic layers: NHPP within-day, LHS across-day}
+	\begin{itemize}
+		\item \textbf{Within-day (NHPP).} Given the day's rate, hourly arrival counts are Poisson with time-varying intensity \(\lambda_{r,d}(t)\); ordinary Poisson fluctuation around the mean is absorbed by the queueing/Erlang sizing of \(c^{req}\).
+		\item \textbf{Across-day (rate uncertainty).} The daily multiplier \(\kappa_d\) and per-worker absences make the \emph{rate itself} random day to day --- a doubly-stochastic (Cox) view. This is the LMIC-dominant uncertainty and the reason redeployment exists.
+		\item \textbf{LHS.} The scenario factors \(\theta=(\kappa\text{-range},\ \text{absence},\ p_{\mathrm{ready}},\ p_{\mathrm{lab}},\ \text{peakedness},\ \text{establishment},\ \text{cert.\ rate},\ \text{trainee rate},\ \mu\text{-scale})\) are sampled by Latin Hypercube --- stratified, variance-reducing --- to cover the space with far fewer runs than crude Monte Carlo. Crucially the \emph{service rates} \(\mu\) and \emph{branch probabilities} are sampled too, not fixed: they are modelling assumptions and genuinely uncertain.
+		\item The single committed roster is played against the LHS-sampled realised days; mean shortfall under \emph{redeployment} versus a \emph{static} baseline quantifies the value of recourse.
+	\end{itemize}
+	\footnotesize McKay, Beckman \& Conover (1979); Stein (1987); Helton \& Davis (2003).
+\end{frame}
+
+\begin{frame}{Realised-day disruptions (second-stage scenarios)}
+	A realised day perturbs the committed roster in ways the recourse must absorb:
+	\begin{itemize}
+		\item \textbf{Across-day rate.} Volume scales by \(\kappa_d\), sampled by LHS over \([\kappa_{lo},\kappa_{hi}]\).
+		\item \textbf{Within-day surge.} With probability \(p_{\mathrm{srg}}\) a transient lifts front-node demand over a window \([h_0,h_0+L)\),
+		\begin{equation}
+		c^{req}_{n,d,h}\ \leftarrow\ \big\lceil \beta_d\, c^{req}_{n,d,h}\big\rceil,
+		\qquad n\in\mathcal N^{\mathrm{front}},\ h\in[h_0,h_0+L),
+		\end{equation}
+		with magnitude \(\beta_d\) sampled by LHS over \([\beta_{lo},\beta_{hi}]\).
+		\item \textbf{Mid-shift absence.} A present worker may step away for a block \(\mathcal U_w\subset\) shift; availability enters the placement balance,
+		\begin{equation}
+		\sum_{n} x_{w,n,d,h} =
+		\begin{cases} y_{w,d,s}, & h\notin \mathcal U_w,\\[2pt] 0, & h\in \mathcal U_w, \end{cases}
+		\end{equation}
+		and move-counting is suppressed across the absence edge.
+	\end{itemize}
+	\footnotesize A surge or a hole creates \emph{intra-shift} imbalance: a static placement cannot follow it, but within-shift moves \(m_{w,d,h}\) can --- this is where the fine redeployment lever earns its keep.
+\end{frame}
+
+\begin{frame}{Live redeployment and the three-way comparison}
+	The committed roster is evaluated under three redeployment policies, scored on the \emph{same} realised arrival sample by total queue backlog (patient-hours):
+	\begin{itemize}
+		\item \textbf{Static}: each worker holds the committed base node all shift.
+		\item \textbf{Live (queue-driven)}: stepping hour by hour using only the current backlog \(Q_{n,h}\) and the mean rate, mobile staff are pulled toward the most congested nodes,
+		\begin{equation}
+		\mathrm{target}_{n,h}=\big\lceil (Q_{n,h}+\lambda_{n,h})/\mu_n\big\rceil,
+		\end{equation}
+		moving surplus \(\to\) deficit, at most \(M^{\max}\) per hour --- with \emph{no} future knowledge.
+		\item \textbf{Offline}: \textsf{solve\_day} with whole-day foresight, the optimal-recourse benchmark for the shortfall objective.
+	\end{itemize}
+	Each node evolves as
+	\begin{equation}
+	Q_{n,h+1}=\max\{0,\ Q_{n,h}+A_{n,h}-\lfloor c_{n,h}\mu_n\rfloor\},
+	\qquad A_{n,h}\sim\mathrm{Poisson}(\lambda_{n,h}).
+	\end{equation}
+	\footnotesize\emph{The live policy targets realised backlog directly, so in the queue domain it can match the foresighted offline placement, which optimises the analytic \(c^{req}\) proxy rather than queue-hours.}
+\end{frame}
+
+\begin{frame}{Sensitivity: partial rank correlation (PRCC)}
+	The LHS sweep yields a matrix of scenario factors \(\theta\) and responses (mean shortfall, queue backlog, and the value of redeployment). Factor importance is ranked by PRCC:
+	\begin{itemize}
+		\item rank-transform every factor and the response;
+		\item for factor \(i\), remove the rank-linear effect of all \emph{other} factors from both \(\theta_i\) and the response, then correlate the residuals,
+		\begin{equation}
+		\mathrm{PRCC}_i=\mathrm{corr}\big(\theta_i^{R}-\hat\theta_i^{R},\ \ Y^{R}-\hat Y^{R}\big);
+		\end{equation}
+		\item significance from \(t=\mathrm{PRCC}_i\sqrt{(N-k-1)/(1-\mathrm{PRCC}_i^2)}\), \(\mathrm{df}=N-k-1\).
+	\end{itemize}
+	PRCC isolates each factor's monotone influence net of the others, so compensating or correlated factors (e.g.\ demand level versus staffing adequacy) are not confounded.
+	\footnotesize Helton \& Davis (2003); McKay, Beckman \& Conover (1979).
+\end{frame}
+
+	\begin{frame}{Horizon-wide work rules}
+	Work-balance
+	\begin{equation}
+	L_w \le \sum_{d}\sum_{s} y_{w,d,s}\le U_w
+	\qquad \forall w,
+	\end{equation}
+	Each worker must receive neither too few nor too many shifts over the planning horizon.
+	\begin{equation}
+	\sum_d y_{w,d,A}\ge A^{min}_w
+	\qquad \forall w.
+	\end{equation}
+	Each worker must receive at least some minimum number of afternoon shifts, which is the fairness rule.
+\end{frame}
+
+	\begin{frame}{Horizon-wide work rules: night blocks}
+	Define \(q_{w,d}\in\{0,1\}\) as the start of a 4-night block. Two-way linkage detects the block and then enforces rest:
+	\begin{equation}
+	q_{w,d}\le y_{w,d+r,N}
+	\qquad r=0,1,2,3,
+	\end{equation}
+	\begin{equation}
+	q_{w,d}\ \ge\ \sum_{r=0}^{3} y_{w,d+r,N}\ -\ 3 .
+	\end{equation}
+	The first line forces the four nights to be worked when \(q_{w,d}=1\); the second forces \(q_{w,d}=1\) whenever all four nights are in fact worked (this is the detection step missing from the original).
+	\begin{equation}
+	o_{w,d+4}+o_{w,d+5}\ \ge\ 2\,q_{w,d}.
+	\end{equation}
+	After a 4-night block, the worker must receive at least the next two days off (mandatory recovery).
+	\begin{equation}
+		y_{w,d,N} + y_{w,d+1,M} \le 1 \qquad \forall w,d.
+	\end{equation}
+	A worker who takes a 12-hour night shift may not return immediately for the next morning shift.
+\end{frame}
+
+\begin{frame}{Objective function and the recommended final formulation}
+	A clean objective is
+	\[
+	\min
+	\left[
+	\sum_{w,d,s} c^{shift}_{w,s}y_{w,d,s}
+	+
+	\sum_{w,d,h\in\mathcal H^{mv}} c^{move}_w m_{w,d,h}
+	+
+	M_\xi \sum_{n,d,h}\xi_{n,d,h}
+	\right].
+	\]
+	This objective says:
+	\begin{itemize}
+		\item the first term pays for putting workers on shifts,
+		\item the second term penalises unnecessary moving,
+		\item the third term heavily penalises hours where staffing falls below what the queueing model says is needed.
+	\end{itemize}
+	Choosing \(M_\xi\) very large makes unmet coverage practically forbidden; keeping it large but finite lets the model trade off staffing cost against congestion.
+\end{frame}
+
+\begin{frame}{References}
+	\footnotesize
+	\begin{itemize}
+		\item McKay, Beckman \& Conover (1979). A comparison of three methods for selecting values of input variables. \emph{Technometrics}.
+		\item Green, Kolesar \& Whitt (2007). Coping with time-varying demand when setting staffing requirements. \emph{Production and Operations Management}.
+		\item Stanford, Taylor \& Ziedins (2014). Waiting time distributions in the accumulating priority queue. \emph{Queueing Systems}.
+	\end{itemize}
+\end{frame}
+
+\begin{frame}{Evaluation: assumptions and scope}
+	The three policies (STATIC, LIVE, OFFLINE) are scored in a node-level queue simulator; its assumptions should be read as scope, not silence:
+	\begin{itemize}\footnotesize
+		\item \textbf{Arrivals} are NHPP-style hourly Poisson samples drawn from the planner's node rates \(\lambda_{n,h}\).
+		\item \textbf{Service} is exponential at node rate \(\mu_n\); completions delivered in an hour by \(\tilde c_{n,h}\) busy servers are therefore realised as \(\mathrm{Poisson}(\tilde c_{n,h}\,\mu_n)\), where \(\tilde c_{n,h}\) is EFFECTIVE staff (\(\sum q_{r,n}\eta_w\)), not bodies. This keeps the evaluation consistent with the \(M_t/M/c\) assumption used to SIZE the roster (Erlang-C / Cobham).
+		\item \textbf{Backlog carries over} hour to hour; \textbf{abandonment} (reneging) is not yet modelled.
+		\item \textbf{Node decomposition:} each node is its own queue. The simulator captures node-level backlog and bottlenecks, but not individual patient trajectories, exact travel/service timing, or inter-node blocking --- a full patient-level DES is future work.
+		\item \textbf{OFFLINE} is a \emph{full-foresight CP-SAT recourse benchmark} (it optimises the coverage problem knowing the whole realised day), NOT a queue-optimal controller. LIVE can therefore occasionally beat it on a given day, since the two optimise slightly different criteria.
+		\item \textbf{Two response families, kept separate:} absolute congestion (\(qh_\text{live}\): how much backlog remains) versus the value of redeployment (\(\text{live\_gain}\,\%\): how much better than static). A hard day can show high \(qh_\text{live}\) yet high gain if static was worse still.
+		\item \textbf{Ward rounds} occupy model hours \(h\in\{1,2,3\}\), i.e. \(09{:}00\text{--}12{:}00\) (the day starts at \(08{:}00\)); effort is reported as away-from-base worker-hours and true node transitions, which are distinct metrics.
+	\end{itemize}
+\end{frame}
+
+\end{document}

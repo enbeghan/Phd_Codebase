@@ -1,0 +1,18 @@
+$ /home/nanachief/Downloads/PdD.code.fix/model_static_vs_redeploy/.modelrun/bin/python roster.py
+
+Establishment 85 (from scenario) | horizon 28 days
+
+[monthly] status FEASIBLE
+[monthly] node-slack 189.6 | body-slack 29 (both reported now -- 0/0 = every shift peak coverable)
+[monthly] hours/worker pinned to [144, 156, 168]
+
+[realise day 0] status OPTIMAL | rostered 81 | shortfall 17.0 servers | operationally_feasible False
+[realise day 0] Consulting peak: bodies 19, effective 14.5 servers (effective < bodies because assisting nurses count as 0.5)
+
+--- interpretation ---
+  The 28-day master fixes each worker's shift/day honouring labour rules; node-
+  slack is unmet coverage AT THE PEAK once each worker is pinned to ONE node
+  (so multi-skilled staff are never double-counted). realise_day then runs the
+  daily engine beneath the master to place staff hour-by-hour. 'bodies vs
+  effective' shows the clinical guardrail working: covering a Consulting need
+  takes more assisting nurses than doctors, because each nurse delivers q<1.

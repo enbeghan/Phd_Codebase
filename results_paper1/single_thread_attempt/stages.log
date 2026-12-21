@@ -1,0 +1,3 @@
+[master] {'stage': 'master', 'limit_s': 30, 'status': 'UNKNOWN', 'wall_s': 30.44, 'solve_s': 30.01, 'incumbent': None, 'bound': None, 'gap_pct': None, 'node_slack': None, 'body_slack': None, 'threads': 1}
+[master] {'stage': 'master', 'limit_s': 60, 'status': 'UNKNOWN', 'wall_s': 60.35, 'solve_s': 60.01, 'incumbent': None, 'bound': None, 'gap_pct': None, 'node_slack': None, 'body_slack': None, 'threads': 1}
+[master] {'stage': 'master', 'limit_s': 90, 'status': 'UNKNOWN', 'wall_s': 90.31, 'solve_s': 90.02, 'incumbent': None, 'bound': None, 'gap_pct': None, 'node_slack': None, 'body_slack': None, 'threads': 1}

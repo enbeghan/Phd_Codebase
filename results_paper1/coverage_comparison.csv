@@ -1,0 +1,5 @@
+trainee_rate,planning,status,workers_rostered,planned_shortfall_server_hours,true_shortfall_server_hours,true_shortfall_consulting,hours_with_true_shortfall
+0.0,productivity_weighted,OPTIMAL,52,0.0,0.0,0.0,0
+0.0,headcount,OPTIMAL,50,0.0,10.5,10.5,8
+0.2,productivity_weighted,OPTIMAL,52,0.8,0.8,0.0,1
+0.2,headcount,OPTIMAL,50,0.0,15.5,11.9,17

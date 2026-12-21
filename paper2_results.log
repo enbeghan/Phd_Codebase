@@ -1,0 +1,39 @@
+master roster: FEASIBLE in 90 s, 85 workers
+day  0 vol x0.94   no surge | static 61/311 | replan_abs 53/181 | redeploy_M0 51/171 | redeploy_M2 51/177 | redeploy 53/181 | redeploy_free 51/178 | redeploy_wr8 51/177
+day  1 vol x1.34   no surge | static 62/484 | replan_abs 61/505 | redeploy_M0 55/436 | redeploy_M2 54/455 | redeploy 60/456 | redeploy_free 54/411 | redeploy_wr8 54/455
+day  2 vol x1.22   no surge | static 63/587 | replan_abs 58/458 | redeploy_M0 53/564 | redeploy_M2 55/496 | redeploy 60/739 | redeploy_free 60/516 | redeploy_wr8 54/424
+day  3 vol x1.06 surge x2.3 | static 64/146 | replan_abs 60/197 | redeploy_M0 48/132 | redeploy_M2 49/144 | redeploy 50/146 | redeploy_free 50/158 | redeploy_wr8 48/146
+day  4 vol x0.80 surge x1.9 | static 64/340 | replan_abs 64/289 | redeploy_M0 55/410 | redeploy_M2 58/390 | redeploy 58/229 | redeploy_free 58/315 | redeploy_wr8 54/352
+day  5 vol x0.86   no surge | static 50/186 | replan_abs 47/233 | redeploy_M0 42/218 | redeploy_M2 46/248 | redeploy 47/257 | redeploy_free 47/199 | redeploy_wr8 42/194
+day  6 vol x1.24   no surge | static 87/1193 | replan_abs 90/1350 | redeploy_M0 83/833 | redeploy_M2 83/1108 | redeploy 83/1108 | redeploy_free 83/906 | redeploy_wr8 82/1140
+day  7 vol x1.07   no surge | static 58/187 | replan_abs 57/190 | redeploy_M0 55/183 | redeploy_M2 57/187 | redeploy 57/190 | redeploy_free 57/264 | redeploy_wr8 55/185
+day  8 vol x1.27 surge x2.4 | static 112/761 | replan_abs 98/1392 | redeploy_M0 85/676 | redeploy_M2 88/1003 | redeploy 88/925 | redeploy_free 86/830 | redeploy_wr8 83/929
+day  9 vol x1.09   no surge | static 52/735 | replan_abs 41/183 | redeploy_M0 40/178 | redeploy_M2 40/170 | redeploy 45/256 | redeploy_free 45/214 | redeploy_wr8 40/170
+day 10 vol x1.33   no surge | static 64/432 | replan_abs 60/386 | redeploy_M0 59/264 | redeploy_M2 57/364 | redeploy 57/365 | redeploy_free 57/357 | redeploy_wr8 57/364
+day 11 vol x0.98 surge x2.3 | static 59/158 | replan_abs 56/135 | redeploy_M0 53/165 | redeploy_M2 53/117 | redeploy 53/117 | redeploy_free 53/106 | redeploy_wr8 53/117
+day 12 vol x1.01 surge x2.3 | static 134/1345 | replan_abs 128/1209 | redeploy_M0 118/1003 | redeploy_M2 116/1145 | redeploy 116/1141 | redeploy_free 120/1466 | redeploy_wr8 114/1138
+day 13 vol x0.88   no surge | static 63/504 | replan_abs 61/423 | redeploy_M0 61/281 | redeploy_M2 66/303 | redeploy 62/271 | redeploy_free 66/240 | redeploy_wr8 61/265
+day 14 vol x0.96 surge x1.6 | static 61/189 | replan_abs 58/178 | redeploy_M0 54/183 | redeploy_M2 54/173 | redeploy 54/173 | redeploy_free 54/198 | redeploy_wr8 54/173
+day 15 vol x1.26   no surge | static 66/724 | replan_abs 64/411 | redeploy_M0 60/429 | redeploy_M2 58/381 | redeploy 58/381 | redeploy_free 58/381 | redeploy_wr8 58/381
+day 16 vol x1.16 surge x1.6 | static 97/506 | replan_abs 94/686 | redeploy_M0 94/686 | redeploy_M2 94/686 | redeploy 94/686 | redeploy_free 94/575 | redeploy_wr8 94/686
+day 17 vol x0.91 surge x1.7 | static 69/189 | replan_abs 69/188 | redeploy_M0 66/164 | redeploy_M2 70/174 | redeploy 70/191 | redeploy_free 72/221 | redeploy_wr8 66/166
+day 18 vol x1.31 surge x1.7 | static 74/606 | replan_abs 71/522 | redeploy_M0 60/399 | redeploy_M2 64/439 | redeploy 70/521 | redeploy_free 64/458 | redeploy_wr8 60/426
+day 19 vol x1.13 surge x1.9 | static 53/151 | replan_abs 53/157 | redeploy_M0 43/146 | redeploy_M2 46/134 | redeploy 46/134 | redeploy_free 46/144 | redeploy_wr8 43/159
+day 20 vol x0.90 surge x1.5 | static 66/85 | replan_abs 62/118 | redeploy_M0 58/80 | redeploy_M2 58/66 | redeploy 58/70 | redeploy_free 58/82 | redeploy_wr8 58/70
+day 21 vol x1.17 surge x2.2 | static 84/779 | replan_abs 83/760 | redeploy_M0 83/1276 | redeploy_M2 86/1304 | redeploy 85/1378 | redeploy_free 85/1217 | redeploy_wr8 80/1198
+day 22 vol x1.36   no surge | static 50/638 | replan_abs 47/580 | redeploy_M0 38/322 | redeploy_M2 44/573 | redeploy 44/573 | redeploy_free 38/571 | redeploy_wr8 38/680
+day 23 vol x1.03   no surge | static 73/330 | replan_abs 70/305 | redeploy_M0 62/259 | redeploy_M2 67/302 | redeploy 68/309 | redeploy_free 74/507 | redeploy_wr8 63/300
+day 24 vol x0.83 surge x2.1 | static 46/267 | replan_abs 46/289 | redeploy_M0 45/258 | redeploy_M2 46/262 | redeploy 49/334 | redeploy_free 49/324 | redeploy_wr8 45/263
+day 25 vol x1.11 surge x2.5 | static 165/1405 | replan_abs 165/1405 | redeploy_M0 144/1067 | redeploy_M2 150/1472 | redeploy 149/1132 | redeploy_free 149/1089 | redeploy_wr8 145/1167
+day 26 vol x1.21   no surge | static 104/325 | replan_abs 104/325 | redeploy_M0 100/291 | redeploy_M2 102/298 | redeploy 104/325 | redeploy_free 104/316 | redeploy_wr8 100/294
+day 27 vol x1.39   no surge | static 135/426 | replan_abs 129/466 | redeploy_M0 121/398 | redeploy_M2 121/389 | redeploy 121/389 | redeploy_free 121/396 | redeploy_wr8 121/389
+PAPER 2 BASE CASE (28 days solved under every policy)
+
+  policy=static  days=28  shortfall=76.3  queue_hours=500.0  wait_min=6.17  met_pct=74.7  saturated=10.9  moves=0.0  deviation=0.0  wr_short=7.36  mc_short=1.29  days_wr_met=1
+  policy=replan_abs  days=28  shortfall=73.2  queue_hours=483.0  wait_min=6.38  met_pct=76.6  saturated=9.6  moves=4.5  deviation=9.1  wr_short=7.57  mc_short=1.29  days_wr_met=1
+  policy=redeploy_M0  days=28  shortfall=67.3  queue_hours=410.0  wait_min=5.13  met_pct=84.3  saturated=7.4  moves=0.0  deviation=26.4  wr_short=12.0  mc_short=1.29  days_wr_met=0
+  policy=redeploy_M2  days=28  shortfall=68.9  queue_hours=463.0  wait_min=5.5  met_pct=82.4  saturated=8.0  moves=5.6  deviation=20.0  wr_short=7.89  mc_short=1.29  days_wr_met=0
+  policy=redeploy  days=28  shortfall=69.9  queue_hours=463.0  wait_min=5.34  met_pct=81.6  saturated=8.4  moves=6.4  deviation=17.0  wr_short=6.93  mc_short=1.29  days_wr_met=1
+  policy=redeploy_free  days=28  shortfall=69.7  queue_hours=451.0  wait_min=5.39  met_pct=82.3  saturated=8.4  moves=4.4  deviation=132.0  wr_short=7.04  mc_short=1.29  days_wr_met=1
+  policy=redeploy_wr8  days=28  shortfall=66.9  queue_hours=443.0  wait_min=5.59  met_pct=84.5  saturated=7.2  moves=5.3  deviation=19.4  wr_short=8.96  mc_short=1.29  days_wr_met=0
+done in 10.0 min -> /home/claude/w/model_static_vs_redeploy/paper2_results

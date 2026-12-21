@@ -1,0 +1,265 @@
+$ /home/nanachief/Downloads/PdD.code.fix/model_static_vs_redeploy/.modelrun/bin/python phase4_sweep.py --n-scen 200 --n-days 28 --out /home/nanachief/Downloads/PdD.code.fix/model_static_vs_redeploy/model_static_vs_redeploy_latest_update/model_static_vs_redeploy.26.11.26/pipeline_runs/2026-11-26_2357/phase4_sweep_results.csv
+
+=== Phase 4 : LHS sweep over synthetic OPD scenarios ===
+factors (19): daily_volume, establishment_scale, absence_rate, mid_absence_rate, p_ready, peakedness, ward_round_load, shock_mult_hi, cert_rate, trainee_rate, mu_scale, p_lab, lab_turnaround_h, p_pharm, p_ext, p_adm1, p_lab_pay, wait_lag_h, W_bar
+
+  scenario  0 | vol   138 scale 1.14 | solved 28/28 | redeploy gain    6% | queue gain    4%
+  scenario  1 | vol    99 scale 0.92 | solved 28/28 | redeploy gain    5% | queue gain   -1%
+  scenario  2 | vol   135 scale 1.17 | solved 28/28 | redeploy gain    6% | queue gain   -0%
+  scenario  3 | vol   113 scale 0.95 | solved 28/28 | redeploy gain    5% | queue gain    3%
+  scenario  4 | vol    98 scale 0.97 | solved 28/28 | redeploy gain    7% | queue gain    5%
+  scenario  5 | vol   126 scale 1.02 | solved 28/28 | redeploy gain    3% | queue gain    1%
+  scenario  6 | vol    83 scale 1.10 | solved 28/28 | redeploy gain    9% | queue gain    2%
+  scenario  7 | vol   160 scale 1.12 | solved 28/28 | redeploy gain    3% | queue gain   -1%
+  scenario  8 | vol   151 scale 1.14 | solved 28/28 | redeploy gain    6% | queue gain    6%
+  scenario  9 | vol   112 scale 1.17 | solved 28/28 | redeploy gain   11% | queue gain    1%
+  scenario 10 | vol    89 scale 0.88 | solved 28/28 | redeploy gain    8% | queue gain    5%
+  scenario 11 | vol   118 scale 1.01 | solved 28/28 | redeploy gain    5% | queue gain   -1%
+  scenario 12 | vol   104 scale 0.87 | solved 28/28 | redeploy gain    6% | queue gain    1%
+  scenario 13 | vol   111 scale 1.03 | solved 28/28 | redeploy gain    5% | queue gain    3%
+  scenario 14 | vol   109 scale 1.10 | solved 28/28 | redeploy gain    6% | queue gain    0%
+  scenario 15 | vol   119 scale 1.16 | solved 28/28 | redeploy gain   11% | queue gain   10%
+  scenario 16 | vol   157 scale 0.87 | solved 28/28 | redeploy gain    2% | queue gain    1%
+  scenario 17 | vol   134 scale 1.06 | solved 28/28 | redeploy gain    4% | queue gain    4%
+  scenario 18 | vol   143 scale 1.19 | solved 28/28 | redeploy gain    4% | queue gain    3%
+  scenario 19 | vol   151 scale 0.89 | solved 28/28 | redeploy gain    4% | queue gain    3%
+  scenario 20 | vol   122 scale 1.01 | solved 28/28 | redeploy gain    2% | queue gain    1%
+  scenario 21 | vol    90 scale 1.03 | solved 28/28 | redeploy gain    5% | queue gain    2%
+  scenario 22 | vol   122 scale 1.13 | solved 28/28 | redeploy gain    6% | queue gain    2%
+  scenario 23 | vol   136 scale 1.00 | solved 28/28 | redeploy gain    4% | queue gain    0%
+  scenario 24 | vol   101 scale 1.16 | solved 28/28 | redeploy gain    6% | queue gain    3%
+  scenario 25 | vol   147 scale 1.17 | solved 28/28 | redeploy gain    5% | queue gain    2%
+  scenario 26 | vol    92 scale 0.90 | solved 28/28 | redeploy gain    6% | queue gain    3%
+  scenario 27 | vol   109 scale 1.16 | solved 28/28 | redeploy gain   13% | queue gain    6%
+  scenario 28 | vol   138 scale 1.16 | solved 28/28 | redeploy gain    3% | queue gain   -3%
+  scenario 29 | vol    85 scale 0.96 | solved 28/28 | redeploy gain    9% | queue gain    6%
+  scenario 30 | vol   102 scale 1.02 | solved 28/28 | redeploy gain   12% | queue gain    6%
+  scenario 31 | vol   153 scale 1.15 | solved 28/28 | redeploy gain    7% | queue gain    5%
+  scenario 32 | vol   138 scale 1.20 | solved 28/28 | redeploy gain    8% | queue gain    4%
+  scenario 33 | vol   148 scale 1.01 | solved 28/28 | redeploy gain    5% | queue gain    3%
+  scenario 34 | vol    92 scale 1.01 | solved 28/28 | redeploy gain    8% | queue gain    3%
+  scenario 35 | vol   129 scale 1.06 | solved 28/28 | redeploy gain    6% | queue gain    0%
+  scenario 36 | vol   106 scale 1.06 | solved 28/28 | redeploy gain    6% | queue gain    8%
+  scenario 37 | vol   142 scale 1.00 | solved 28/28 | redeploy gain    3% | queue gain   -3%
+  scenario 38 | vol   157 scale 0.87 | solved 28/28 | redeploy gain    2% | queue gain   -1%
+  scenario 39 | vol   141 scale 1.07 | solved 28/28 | redeploy gain    5% | queue gain   -1%
+  scenario 40 | vol   155 scale 1.04 | solved 28/28 | redeploy gain    5% | queue gain    2%
+  scenario 41 | vol    90 scale 1.08 | solved 28/28 | redeploy gain    9% | queue gain    6%
+  scenario 42 | vol    83 scale 0.95 | solved 28/28 | redeploy gain    6% | queue gain    6%
+  scenario 43 | vol    80 scale 0.85 | solved 28/28 | redeploy gain    4% | queue gain    2%
+  scenario 44 | vol   114 scale 1.16 | solved 28/28 | redeploy gain    8% | queue gain    6%
+  scenario 45 | vol   147 scale 0.86 | solved 28/28 | redeploy gain    2% | queue gain   -3%
+  scenario 46 | vol    93 scale 1.03 | solved 28/28 | redeploy gain    9% | queue gain    2%
+  scenario 47 | vol   101 scale 0.88 | solved 28/28 | redeploy gain    5% | queue gain   -3%
+  scenario 48 | vol   139 scale 0.92 | solved 28/28 | redeploy gain    3% | queue gain    2%
+  scenario 49 | vol    93 scale 0.93 | solved 28/28 | redeploy gain    3% | queue gain    2%
+  scenario 50 | vol   126 scale 0.91 | solved 28/28 | redeploy gain    3% | queue gain    2%
+  scenario 51 | vol    88 scale 1.07 | solved 28/28 | redeploy gain    7% | queue gain    2%
+  scenario 52 | vol    94 scale 0.92 | solved 28/28 | redeploy gain    8% | queue gain    6%
+  scenario 53 | vol    86 scale 0.99 | solved 28/28 | redeploy gain    6% | queue gain    3%
+  scenario 54 | vol    97 scale 1.07 | solved 28/28 | redeploy gain    5% | queue gain    5%
+  scenario 55 | vol   149 scale 1.14 | solved 28/28 | redeploy gain    5% | queue gain    1%
+  scenario 56 | vol   122 scale 0.97 | solved 28/28 | redeploy gain    5% | queue gain    6%
+  scenario 57 | vol   102 scale 0.90 | solved 28/28 | redeploy gain    3% | queue gain   -3%
+  scenario 58 | vol   136 scale 1.05 | solved 28/28 | redeploy gain    3% | queue gain   -1%
+  scenario 59 | vol   110 scale 1.18 | solved 28/28 | redeploy gain   10% | queue gain   -1%
+  scenario 60 | vol   140 scale 0.87 | solved 28/28 | redeploy gain    4% | queue gain    3%
+  scenario 61 | vol   126 scale 0.91 | solved 28/28 | redeploy gain    3% | queue gain   -2%
+  scenario 62 | vol    85 scale 0.95 | solved 28/28 | redeploy gain    9% | queue gain    4%
+  scenario 63 | vol   132 scale 1.14 | solved 28/28 | redeploy gain    6% | queue gain    3%
+  scenario 64 | vol   147 scale 1.06 | solved 28/28 | redeploy gain    9% | queue gain    4%
+  scenario 65 | vol   103 scale 1.10 | solved 28/28 | redeploy gain    5% | queue gain    1%
+  scenario 66 | vol   121 scale 1.20 | solved 28/28 | redeploy gain    4% | queue gain   -3%
+  scenario 67 | vol   158 scale 1.11 | solved 28/28 | redeploy gain    5% | queue gain    2%
+  scenario 68 | vol   126 scale 1.17 | solved 28/28 | redeploy gain    5% | queue gain    3%
+  scenario 69 | vol   116 scale 1.08 | solved 28/28 | redeploy gain    8% | queue gain    2%
+  scenario 70 | vol    95 scale 0.87 | solved 28/28 | redeploy gain    4% | queue gain   -1%
+  scenario 71 | vol   159 scale 0.98 | solved 28/28 | redeploy gain    3% | queue gain    1%
+  scenario 72 | vol    92 scale 0.94 | solved 28/28 | redeploy gain    6% | queue gain    3%
+  scenario 73 | vol   100 scale 1.15 | solved 28/28 | redeploy gain    5% | queue gain   -5%
+  scenario 74 | vol    97 scale 1.02 | solved 28/28 | redeploy gain    7% | queue gain    7%
+  scenario 75 | vol   144 scale 1.02 | solved 28/28 | redeploy gain    3% | queue gain    3%
+  scenario 76 | vol   125 scale 1.12 | solved 28/28 | redeploy gain    8% | queue gain    9%
+  scenario 77 | vol   150 scale 1.09 | solved 28/28 | redeploy gain    2% | queue gain    0%
+  scenario 78 | vol    95 scale 1.15 | solved 28/28 | redeploy gain    8% | queue gain    6%
+  scenario 79 | vol   127 scale 1.12 | solved 28/28 | redeploy gain    4% | queue gain    1%
+  scenario 80 | vol   124 scale 0.95 | solved 28/28 | redeploy gain    4% | queue gain    3%
+  scenario 81 | vol   123 scale 0.94 | solved 28/28 | redeploy gain    4% | queue gain    2%
+  scenario 82 | vol   125 scale 1.14 | solved 28/28 | redeploy gain    4% | queue gain    1%
+  scenario 83 | vol   110 scale 1.06 | solved 28/28 | redeploy gain    6% | queue gain   -2%
+  scenario 84 | vol   148 scale 1.12 | solved 28/28 | redeploy gain    5% | queue gain    4%
+  scenario 85 | vol    87 scale 1.18 | solved 28/28 | redeploy gain   11% | queue gain    4%
+  scenario 86 | vol   141 scale 1.16 | solved 28/28 | redeploy gain    4% | queue gain   -4%
+  scenario 87 | vol    91 scale 1.15 | solved 28/28 | redeploy gain    5% | queue gain   -0%
+  scenario 88 | vol   151 scale 0.97 | solved 28/28 | redeploy gain    4% | queue gain    1%
+  scenario 89 | vol   156 scale 0.88 | solved 28/28 | redeploy gain    3% | queue gain   -1%
+  scenario 90 | vol    87 scale 1.04 | solved 28/28 | redeploy gain    7% | queue gain   -3%
+  scenario 91 | vol   157 scale 1.00 | solved 28/28 | redeploy gain    5% | queue gain    0%
+  scenario 92 | vol    82 scale 0.99 | solved 28/28 | redeploy gain    9% | queue gain    3%
+  scenario 93 | vol   155 scale 0.92 | solved 28/28 | redeploy gain    5% | queue gain    2%
+  scenario 94 | vol   108 scale 0.98 | solved 28/28 | redeploy gain    5% | queue gain    1%
+  scenario 95 | vol    96 scale 0.87 | solved 28/28 | redeploy gain    2% | queue gain   -2%
+  scenario 96 | vol   146 scale 1.11 | solved 28/28 | redeploy gain    4% | queue gain    1%
+  scenario 97 | vol   129 scale 0.93 | solved 28/28 | redeploy gain    3% | queue gain   -1%
+  scenario 98 | vol   135 scale 1.02 | solved 28/28 | redeploy gain    3% | queue gain    4%
+  scenario 99 | vol   127 scale 0.89 | solved 28/28 | redeploy gain    2% | queue gain   -0%
+  scenario 100 | vol    99 scale 0.86 | solved 28/28 | redeploy gain    4% | queue gain    1%
+  scenario 101 | vol    99 scale 0.86 | solved 28/28 | redeploy gain    8% | queue gain    0%
+  scenario 102 | vol   123 scale 0.88 | solved 28/28 | redeploy gain    3% | queue gain   -0%
+  scenario 103 | vol    86 scale 0.90 | solved 28/28 | redeploy gain    3% | queue gain   -1%
+  scenario 104 | vol   106 scale 1.04 | solved 28/28 | redeploy gain    3% | queue gain   -2%
+  scenario 105 | vol   137 scale 1.01 | solved 28/28 | redeploy gain    5% | queue gain    1%
+  scenario 106 | vol   107 scale 0.91 | solved 28/28 | redeploy gain    6% | queue gain    2%
+  scenario 107 | vol   156 scale 1.12 | solved 28/28 | redeploy gain    6% | queue gain    0%
+  scenario 108 | vol   144 scale 1.03 | solved 28/28 | redeploy gain    6% | queue gain    6%
+  scenario 109 | vol   117 scale 1.00 | solved 28/28 | redeploy gain    3% | queue gain   -1%
+  scenario 110 | vol   153 scale 1.20 | solved 28/28 | redeploy gain    8% | queue gain    7%
+  scenario 111 | vol   106 scale 0.96 | solved 28/28 | redeploy gain    8% | queue gain    5%
+  scenario 112 | vol    96 scale 1.11 | solved 28/28 | redeploy gain   12% | queue gain    4%
+  scenario 113 | vol   146 scale 0.91 | solved 28/28 | redeploy gain    4% | queue gain    1%
+  scenario 114 | vol   149 scale 1.08 | solved 28/28 | redeploy gain    6% | queue gain    4%
+  scenario 115 | vol   133 scale 0.90 | solved 28/28 | redeploy gain   12% | queue gain    4%
+  scenario 116 | vol   145 scale 1.13 | solved 28/28 | redeploy gain    4% | queue gain    0%
+  scenario 117 | vol   114 scale 1.08 | solved 28/28 | redeploy gain    4% | queue gain   -0%
+  scenario 118 | vol   111 scale 1.10 | solved 28/28 | redeploy gain    8% | queue gain    1%
+  scenario 119 | vol   149 scale 1.10 | solved 28/28 | redeploy gain    2% | queue gain    2%
+  scenario 120 | vol    88 scale 0.85 | solved 28/28 | redeploy gain    4% | queue gain   -5%
+  scenario 121 | vol   128 scale 1.18 | solved 28/28 | redeploy gain    8% | queue gain    4%
+  scenario 122 | vol   154 scale 0.90 | solved 28/28 | redeploy gain    3% | queue gain    0%
+  scenario 123 | vol    94 scale 0.98 | solved 28/28 | redeploy gain    7% | queue gain    5%
+  scenario 124 | vol    81 scale 0.92 | solved 28/28 | redeploy gain    5% | queue gain   -4%
+  scenario 125 | vol   122 scale 1.04 | solved 28/28 | redeploy gain    4% | queue gain    1%
+  scenario 126 | vol    84 scale 1.19 | solved 28/28 | redeploy gain   10% | queue gain    6%
+  scenario 127 | vol    97 scale 0.87 | solved 28/28 | redeploy gain    4% | queue gain    1%
+  scenario 128 | vol   115 scale 1.13 | solved 28/28 | redeploy gain    7% | queue gain    1%
+  scenario 129 | vol   108 scale 1.03 | solved 28/28 | redeploy gain   14% | queue gain    9%
+  scenario 130 | vol   153 scale 1.07 | solved 28/28 | redeploy gain    3% | queue gain    0%
+  scenario 131 | vol   104 scale 0.99 | solved 28/28 | redeploy gain    9% | queue gain    3%
+  scenario 132 | vol   112 scale 0.86 | solved 28/28 | redeploy gain    3% | queue gain    0%
+  scenario 133 | vol   155 scale 0.86 | solved 28/28 | redeploy gain    3% | queue gain    1%
+  scenario 134 | vol   139 scale 0.93 | solved 28/28 | redeploy gain    4% | queue gain    1%
+  scenario 135 | vol   117 scale 0.89 | solved 28/28 | redeploy gain   11% | queue gain    3%
+  scenario 136 | vol   110 scale 0.89 | solved 28/28 | redeploy gain    5% | queue gain    2%
+  scenario 137 | vol   129 scale 1.18 | solved 28/28 | redeploy gain    3% | queue gain    0%
+  scenario 138 | vol    95 scale 1.03 | solved 28/28 | redeploy gain    7% | queue gain    2%
+  scenario 139 | vol   113 scale 0.89 | solved 28/28 | redeploy gain    8% | queue gain    2%
+  scenario 140 | vol   131 scale 0.94 | solved 28/28 | redeploy gain    5% | queue gain    3%
+  scenario 141 | vol    81 scale 1.09 | solved 27/28 | redeploy gain    6% | queue gain    7%
+  scenario 142 | vol   100 scale 0.98 | solved 28/28 | redeploy gain    7% | queue gain    2%
+  scenario 143 | vol   140 scale 1.17 | solved 28/28 | redeploy gain    5% | queue gain   -2%
+  scenario 144 | vol   102 scale 1.00 | solved 28/28 | redeploy gain    6% | queue gain    1%
+  scenario 145 | vol    89 scale 0.98 | solved 28/28 | redeploy gain    5% | queue gain    1%
+  scenario 146 | vol    82 scale 1.12 | solved 28/28 | redeploy gain    7% | queue gain    3%
+  scenario 147 | vol   105 scale 1.11 | solved 28/28 | redeploy gain   10% | queue gain    8%
+  scenario 148 | vol    91 scale 0.94 | solved 28/28 | redeploy gain    6% | queue gain    1%
+  scenario 149 | vol   115 scale 0.98 | solved 28/28 | redeploy gain    4% | queue gain   -1%
+  scenario 150 | vol   130 scale 0.96 | solved 28/28 | redeploy gain    3% | queue gain   -1%
+  scenario 151 | vol   103 scale 0.96 | solved 28/28 | redeploy gain   13% | queue gain   13%
+  scenario 152 | vol    82 scale 1.19 | solved 28/28 | redeploy gain    7% | queue gain    0%
+  scenario 153 | vol   128 scale 0.97 | solved 28/28 | redeploy gain    4% | queue gain    3%
+  scenario 154 | vol    86 scale 1.07 | solved 28/28 | redeploy gain    8% | queue gain    0%
+  scenario 155 | vol   143 scale 1.13 | solved 28/28 | redeploy gain    3% | queue gain   -0%
+  scenario 156 | vol   111 scale 1.08 | solved 28/28 | redeploy gain    6% | queue gain    2%
+  scenario 157 | vol   131 scale 0.95 | solved 28/28 | redeploy gain    4% | queue gain    0%
+  scenario 158 | vol   141 scale 1.07 | solved 28/28 | redeploy gain    7% | queue gain    4%
+  scenario 159 | vol   119 scale 0.93 | solved 28/28 | redeploy gain    5% | queue gain    3%
+  scenario 160 | vol   120 scale 1.01 | solved 28/28 | redeploy gain    4% | queue gain    2%
+  scenario 161 | vol   107 scale 0.99 | solved 28/28 | redeploy gain    8% | queue gain    6%
+  scenario 162 | vol   154 scale 0.91 | solved 28/28 | redeploy gain    3% | queue gain    1%
+  scenario 163 | vol   117 scale 0.90 | solved 28/28 | redeploy gain    2% | queue gain   -0%
+  scenario 164 | vol    90 scale 0.85 | solved 28/28 | redeploy gain    7% | queue gain    2%
+  scenario 165 | vol    81 scale 0.96 | solved 28/28 | redeploy gain    7% | queue gain    2%
+  scenario 166 | vol   120 scale 1.02 | solved 28/28 | redeploy gain    4% | queue gain   -1%
+  scenario 167 | vol   158 scale 1.05 | solved 28/28 | redeploy gain    7% | queue gain    5%
+  scenario 168 | vol   130 scale 1.11 | solved 28/28 | redeploy gain    5% | queue gain    2%
+  scenario 169 | vol   159 scale 0.95 | solved 28/28 | redeploy gain    6% | queue gain    3%
+  scenario 170 | vol   119 scale 1.10 | solved 28/28 | redeploy gain    9% | queue gain    0%
+  scenario 171 | vol    85 scale 1.19 | solved 28/28 | redeploy gain    9% | queue gain   -3%
+  scenario 172 | vol   143 scale 1.08 | solved 28/28 | redeploy gain    2% | queue gain    1%
+  scenario 173 | vol   150 scale 1.09 | solved 28/28 | redeploy gain    4% | queue gain   -1%
+  scenario 174 | vol   145 scale 0.99 | solved 28/28 | redeploy gain    4% | queue gain    3%
+  scenario 175 | vol    98 scale 0.96 | solved 28/28 | redeploy gain    6% | queue gain    3%
+  scenario 176 | vol   134 scale 1.13 | solved 28/28 | redeploy gain    7% | queue gain    4%
+  scenario 177 | vol   142 scale 1.05 | solved 28/28 | redeploy gain    4% | queue gain    1%
+  scenario 178 | vol   115 scale 0.90 | solved 28/28 | redeploy gain    4% | queue gain    3%
+  scenario 179 | vol   121 scale 1.09 | solved 28/28 | redeploy gain    7% | queue gain    4%
+  scenario 180 | vol   144 scale 1.18 | solved 28/28 | redeploy gain    4% | queue gain   -2%
+  scenario 181 | vol   134 scale 1.15 | solved 28/28 | redeploy gain    5% | queue gain    6%
+  scenario 182 | vol   124 scale 1.07 | solved 28/28 | redeploy gain    5% | queue gain    1%
+  scenario 183 | vol   132 scale 0.97 | solved 28/28 | redeploy gain    5% | queue gain    6%
+  scenario 184 | vol   158 scale 1.09 | solved 28/28 | redeploy gain    8% | queue gain    7%
+  scenario 185 | vol    93 scale 1.04 | solved 28/28 | redeploy gain   10% | queue gain    5%
+  scenario 186 | vol   101 scale 0.99 | solved 28/28 | redeploy gain    7% | queue gain    5%
+  scenario 187 | vol   152 scale 1.05 | solved 28/28 | redeploy gain    7% | queue gain    3%
+  scenario 188 | vol   105 scale 1.13 | solved 28/28 | redeploy gain    5% | queue gain    5%
+  scenario 189 | vol   118 scale 0.92 | solved 28/28 | redeploy gain    6% | queue gain    1%
+  scenario 190 | vol   134 scale 1.19 | solved 28/28 | redeploy gain    6% | queue gain    7%
+  scenario 191 | vol   136 scale 1.17 | solved 28/28 | redeploy gain   11% | queue gain    4%
+  scenario 192 | vol   116 scale 0.93 | solved 28/28 | redeploy gain    5% | queue gain   -3%
+  scenario 193 | vol   133 scale 1.14 | solved 28/28 | redeploy gain    7% | queue gain   -0%
+  scenario 194 | vol   139 scale 1.18 | solved 27/28 | redeploy gain    6% | queue gain    1%
+  scenario 195 | vol   107 scale 1.04 | solved 28/28 | redeploy gain    7% | queue gain   -1%
+  scenario 196 | vol   113 scale 1.05 | solved 28/28 | redeploy gain    6% | queue gain    1%
+  scenario 197 | vol    84 scale 0.93 | solved 28/28 | redeploy gain    5% | queue gain    2%
+  scenario 198 | vol   152 scale 0.88 | solved 28/28 | redeploy gain    2% | queue gain   -1%
+  scenario 199 | vol   131 scale 0.94 | solved 28/28 | redeploy gain    6% | queue gain    3%
+
+completed 200 scenarios -> /home/nanachief/Downloads/PdD.code.fix/model_static_vs_redeploy/model_static_vs_redeploy_latest_update/model_static_vs_redeploy.26.11.26/pipeline_runs/2026-11-26_2357/phase4_sweep_results.csv
+
+Spearman preview vs qh_redeploy:
+  daily_volume           rho +0.78
+  mu_scale               rho -0.43
+  establishment_scale    rho -0.17
+  absence_rate           rho +0.13
+  shock_mult_hi          rho +0.12
+  mid_absence_rate       rho +0.11
+  p_ready                rho -0.10
+  p_ext                  rho +0.09
+  p_lab                  rho +0.09
+  peakedness             rho +0.07
+  p_pharm                rho +0.07
+  wait_lag_h             rho -0.05
+  p_adm1                 rho -0.05
+  cert_rate              rho +0.03
+  W_bar                  rho -0.02
+  p_lab_pay              rho +0.02
+  lab_turnaround_h       rho +0.01
+  trainee_rate           rho +0.01
+  ward_round_load        rho -0.01
+
+Spearman preview vs queue_gain_pct:
+  trainee_rate           rho -0.31
+  mu_scale               rho +0.21
+  W_bar                  rho +0.21
+  peakedness             rho -0.20
+  absence_rate           rho +0.19
+  wait_lag_h             rho +0.19
+  p_lab                  rho -0.18
+  establishment_scale    rho +0.15
+  daily_volume           rho -0.11
+  lab_turnaround_h       rho +0.11
+  shock_mult_hi          rho +0.09
+  p_adm1                 rho -0.07
+  p_lab_pay              rho -0.07
+  ward_round_load        rho -0.06
+  p_ext                  rho +0.06
+  p_ready                rho -0.06
+  p_pharm                rho -0.04
+  cert_rate              rho -0.02
+  mid_absence_rate       rho -0.02
+
+Sweep complete. Feed the CSV to phase5_prcc.py for the full PRCC matrix;
+repeat with another seed or a larger n_scen (e.g. 200) for robustness.
+
+--- interpretation ---
+  Each row is one synthetic OPD 'hospital-month': 19 factors set by Latin
+  Hypercube, evaluated over several realised days. NOTE: queue/shortfall
+  averages are conditional on SOLVED days; feasibility is reported
+  separately (solved_fraction / failure_rate) over ALL scenarios, so
+  Phase 5 can analyse failure and performance without conflating them.
+  Responses fall in three
+  families -- absolute congestion (qh_*/sh_*), the VALUE of flexibility
+  (*_gain_pct), and feasibility (solved_fraction/failure_rate). Infeasible
+  scenarios are RECORDED, not dropped, so the sensitivity analysis is not
+  biased toward easy cases. The Spearman preview above is a quick driver
+  ranking; phase5_prcc.py does the proper partial-rank version.

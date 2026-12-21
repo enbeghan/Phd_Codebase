@@ -1,0 +1,3 @@
+$ /home/nanachief/Downloads/PdD.code.fix/model_static_vs_redeploy/.modelrun/bin/python make_day_tables.py 3 /home/nanachief/Downloads/PdD.code.fix/model_static_vs_redeploy/model_static_vs_redeploy_latest_update/model_static_vs_redeploy.26.11.26/pipeline_runs/2026-11-26_2357/thesis_tables /home/nanachief/Downloads/PdD.code.fix/model_static_vs_redeploy/model_static_vs_redeploy_latest_update/model_static_vs_redeploy.26.11.26/pipeline_runs/2026-11-26_2357/week1_schedules.json
+
+tables written to /home/nanachief/Downloads/PdD.code.fix/model_static_vs_redeploy/model_static_vs_redeploy_latest_update/model_static_vs_redeploy.26.11.26/pipeline_runs/2026-11-26_2357/thesis_tables

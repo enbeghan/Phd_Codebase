@@ -1,0 +1,5 @@
+# Exact versions: the random streams (numpy), the Poisson inverse CDF (scipy) and
+# the solver's search (ortools) must be identical for results to reproduce.
+numpy==2.5.3
+scipy==1.18.1
+ortools==9.15.6755

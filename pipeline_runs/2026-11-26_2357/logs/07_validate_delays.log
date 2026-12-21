@@ -1,0 +1,15 @@
+$ /home/nanachief/Downloads/PdD.code.fix/model_static_vs_redeploy/.modelrun/bin/python validate_delays.py
+
+=== phase-delay validation across the queueing-lag range ===
+volume 110/day | 30 simulated days | backlog carries over
+
+lag(min) staff-hrs same staff-hrs delay  backlog same  backlog delay  reduction
+       5            294             292          22.1           23.5        -6%
+      10            294             290          29.6           20.1        32%
+      30            294             279          45.9           20.3        56%
+      60            294             276          78.3           13.8        82%
+
+Same staffing budget, same arrivals: delayed propagation leaves less
+backlog because it puts staff where/when demand actually lands -- and the
+gain widens as the queueing lag grows.  (Ground-truth arrivals come from
+the delayed model; that patients cannot teleport is the stated assumption.)

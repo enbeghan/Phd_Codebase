@@ -1,0 +1,1345 @@
+day,dayname,hour,station,required,static,redeployed,live
+0,Mon,8,Records,2,2.00,2.00,2.00
+0,Mon,9,Records,2,1.00,1.00,1.00
+0,Mon,10,Records,2,1.00,1.00,1.00
+0,Mon,11,Records,2,1.00,1.00,1.00
+0,Mon,12,Records,2,2.00,2.00,2.00
+0,Mon,13,Records,2,2.00,2.00,2.00
+0,Mon,14,Records,1,3.00,3.00,3.00
+0,Mon,15,Records,1,2.00,2.00,2.00
+0,Mon,16,Records,1,1.00,1.00,1.00
+0,Mon,17,Records,1,1.00,1.00,1.00
+0,Mon,18,Records,1,2.00,2.00,2.00
+0,Mon,19,Records,1,3.00,3.00,3.00
+0,Mon,20,Records,1,1.00,1.00,1.00
+0,Mon,21,Records,1,1.00,1.00,1.00
+0,Mon,22,Records,1,1.00,1.00,1.00
+0,Mon,23,Records,1,1.00,1.00,1.00
+0,Mon,24,Records,1,1.00,1.00,1.00
+0,Mon,25,Records,1,1.00,1.00,1.00
+0,Mon,26,Records,1,1.00,1.00,1.00
+0,Mon,27,Records,1,1.00,1.00,1.00
+0,Mon,28,Records,1,1.00,1.00,1.00
+0,Mon,29,Records,1,1.00,1.00,1.00
+0,Mon,30,Records,1,1.00,1.00,1.00
+0,Mon,31,Records,1,1.00,1.00,1.00
+0,Mon,8,Vital check,3,3.00,3.00,3.00
+0,Mon,9,Vital check,3,3.00,3.00,3.00
+0,Mon,10,Vital check,3,3.00,3.00,3.00
+0,Mon,11,Vital check,3,3.00,3.00,3.00
+0,Mon,12,Vital check,3,3.00,3.00,3.00
+0,Mon,13,Vital check,3,3.00,3.00,3.00
+0,Mon,14,Vital check,2,9.80,10.20,9.80
+0,Mon,15,Vital check,2,9.80,10.20,9.80
+0,Mon,16,Vital check,2,9.80,10.20,10.80
+0,Mon,17,Vital check,2,10.80,10.20,11.80
+0,Mon,18,Vital check,1,10.80,10.20,11.80
+0,Mon,19,Vital check,1,10.80,10.20,11.80
+0,Mon,20,Vital check,1,1.00,1.00,1.00
+0,Mon,21,Vital check,1,1.00,1.00,1.00
+0,Mon,22,Vital check,1,1.00,1.00,1.00
+0,Mon,23,Vital check,1,1.00,1.00,1.00
+0,Mon,24,Vital check,1,1.00,2.00,1.00
+0,Mon,25,Vital check,1,1.00,2.00,1.00
+0,Mon,26,Vital check,1,0.00,2.00,1.00
+0,Mon,27,Vital check,1,0.00,2.00,1.00
+0,Mon,28,Vital check,1,0.00,2.00,1.00
+0,Mon,29,Vital check,1,1.00,3.00,2.00
+0,Mon,30,Vital check,1,1.00,3.00,2.00
+0,Mon,31,Vital check,1,1.00,3.00,2.00
+0,Mon,8,Consulting,4,5.80,6.30,5.80
+0,Mon,9,Consulting,6,5.80,6.30,5.80
+0,Mon,10,Consulting,6,5.80,6.30,5.80
+0,Mon,11,Consulting,6,5.30,5.80,5.30
+0,Mon,12,Consulting,6,5.30,6.80,7.30
+0,Mon,13,Consulting,6,5.30,6.80,7.30
+0,Mon,14,Consulting,5,9.50,8.60,9.50
+0,Mon,15,Consulting,5,9.50,8.60,9.50
+0,Mon,16,Consulting,4,8.50,7.60,8.00
+0,Mon,17,Consulting,4,8.00,7.10,7.50
+0,Mon,18,Consulting,3,8.00,7.10,7.50
+0,Mon,19,Consulting,3,9.00,8.10,8.50
+0,Mon,20,Consulting,2,3.00,2.00,3.00
+0,Mon,21,Consulting,1,2.50,1.50,2.50
+0,Mon,22,Consulting,1,2.50,1.50,2.50
+0,Mon,23,Consulting,1,2.50,1.50,2.50
+0,Mon,24,Consulting,1,3.00,1.50,3.00
+0,Mon,25,Consulting,1,3.00,1.50,3.00
+0,Mon,26,Consulting,1,3.00,1.00,2.50
+0,Mon,27,Consulting,1,3.00,1.00,2.50
+0,Mon,28,Consulting,1,3.00,1.00,2.50
+0,Mon,29,Consulting,1,3.00,1.00,2.50
+0,Mon,30,Consulting,1,3.00,1.00,2.50
+0,Mon,31,Consulting,1,3.00,1.00,2.50
+0,Mon,8,Lab,1,3.00,3.00,3.00
+0,Mon,9,Lab,2,3.00,3.00,3.00
+0,Mon,10,Lab,3,3.00,3.00,3.00
+0,Mon,11,Lab,3,2.00,3.00,2.00
+0,Mon,12,Lab,3,2.00,3.00,3.00
+0,Mon,13,Lab,2,2.00,2.00,3.00
+0,Mon,14,Lab,2,2.00,2.00,2.00
+0,Mon,15,Lab,2,2.00,2.00,2.00
+0,Mon,16,Lab,2,2.00,2.00,2.00
+0,Mon,17,Lab,2,2.00,2.00,2.00
+0,Mon,18,Lab,1,2.00,2.00,2.00
+0,Mon,19,Lab,1,2.00,2.00,2.00
+0,Mon,20,Lab,1,0.00,0.00,0.00
+0,Mon,21,Lab,1,0.00,0.00,0.00
+0,Mon,22,Lab,1,0.00,0.00,0.00
+0,Mon,23,Lab,1,0.00,0.00,0.00
+0,Mon,24,Lab,1,0.00,0.00,0.00
+0,Mon,25,Lab,1,0.00,0.00,0.00
+0,Mon,26,Lab,1,0.00,0.00,0.00
+0,Mon,27,Lab,1,0.00,0.00,0.00
+0,Mon,28,Lab,1,0.00,0.00,0.00
+0,Mon,29,Lab,1,0.00,0.00,0.00
+0,Mon,30,Lab,1,0.00,0.00,0.00
+0,Mon,31,Lab,1,0.00,0.00,0.00
+0,Mon,8,Lab results,1,2.00,2.00,2.00
+0,Mon,9,Lab results,1,2.00,2.00,2.00
+0,Mon,10,Lab results,1,2.00,2.00,2.00
+0,Mon,11,Lab results,1,2.00,1.00,2.00
+0,Mon,12,Lab results,1,2.00,1.00,1.00
+0,Mon,13,Lab results,2,2.00,2.00,1.00
+0,Mon,14,Lab results,2,4.00,4.00,4.00
+0,Mon,15,Lab results,2,4.00,4.00,4.00
+0,Mon,16,Lab results,1,4.00,4.00,4.00
+0,Mon,17,Lab results,1,3.00,3.00,3.00
+0,Mon,18,Lab results,1,3.00,3.00,3.00
+0,Mon,19,Lab results,1,3.00,3.00,3.00
+0,Mon,20,Lab results,1,0.00,0.00,0.00
+0,Mon,21,Lab results,1,0.00,0.00,0.00
+0,Mon,22,Lab results,1,0.00,0.00,0.00
+0,Mon,23,Lab results,1,0.00,0.00,0.00
+0,Mon,24,Lab results,1,0.00,0.00,0.00
+0,Mon,25,Lab results,1,0.00,0.00,0.00
+0,Mon,26,Lab results,1,0.00,0.00,0.00
+0,Mon,27,Lab results,1,0.00,0.00,0.00
+0,Mon,28,Lab results,1,0.00,0.00,0.00
+0,Mon,29,Lab results,1,0.00,0.00,0.00
+0,Mon,30,Lab results,1,0.00,0.00,0.00
+0,Mon,31,Lab results,1,0.00,0.00,0.00
+0,Mon,8,Payment,1,2.00,2.00,2.00
+0,Mon,9,Payment,1,2.00,2.00,2.00
+0,Mon,10,Payment,1,2.00,2.00,2.00
+0,Mon,11,Payment,1,2.00,2.00,2.00
+0,Mon,12,Payment,1,2.00,2.00,2.00
+0,Mon,13,Payment,1,2.00,2.00,2.00
+0,Mon,14,Payment,1,1.00,1.00,1.00
+0,Mon,15,Payment,1,1.00,1.00,1.00
+0,Mon,16,Payment,1,1.00,1.00,1.00
+0,Mon,17,Payment,1,1.00,1.00,1.00
+0,Mon,18,Payment,1,1.00,1.00,1.00
+0,Mon,19,Payment,1,1.00,1.00,1.00
+0,Mon,20,Payment,1,0.00,0.00,0.00
+0,Mon,21,Payment,1,0.00,0.00,0.00
+0,Mon,22,Payment,1,0.00,0.00,0.00
+0,Mon,23,Payment,1,0.00,0.00,0.00
+0,Mon,24,Payment,1,0.00,0.00,0.00
+0,Mon,25,Payment,1,0.00,0.00,0.00
+0,Mon,26,Payment,1,0.00,0.00,0.00
+0,Mon,27,Payment,1,0.00,0.00,0.00
+0,Mon,28,Payment,1,0.00,0.00,0.00
+0,Mon,29,Payment,1,0.00,0.00,0.00
+0,Mon,30,Payment,1,0.00,0.00,0.00
+0,Mon,31,Payment,1,0.00,0.00,0.00
+0,Mon,8,Pharmacy,1,2.00,2.00,2.00
+0,Mon,9,Pharmacy,1,2.00,2.00,2.00
+0,Mon,10,Pharmacy,2,2.00,2.00,2.00
+0,Mon,11,Pharmacy,2,2.00,2.00,2.00
+0,Mon,12,Pharmacy,1,2.00,2.00,2.00
+0,Mon,13,Pharmacy,1,2.00,2.00,2.00
+0,Mon,14,Pharmacy,1,3.00,3.00,3.00
+0,Mon,15,Pharmacy,1,3.00,3.00,3.00
+0,Mon,16,Pharmacy,1,3.00,3.00,3.00
+0,Mon,17,Pharmacy,1,3.00,3.00,3.00
+0,Mon,18,Pharmacy,1,3.00,3.00,3.00
+0,Mon,19,Pharmacy,1,3.00,3.00,3.00
+0,Mon,20,Pharmacy,1,0.00,0.00,0.00
+0,Mon,21,Pharmacy,1,0.00,0.00,0.00
+0,Mon,22,Pharmacy,1,0.00,0.00,0.00
+0,Mon,23,Pharmacy,1,0.00,0.00,0.00
+0,Mon,24,Pharmacy,1,0.00,0.00,0.00
+0,Mon,25,Pharmacy,1,0.00,0.00,0.00
+0,Mon,26,Pharmacy,1,0.00,0.00,0.00
+0,Mon,27,Pharmacy,1,0.00,0.00,0.00
+0,Mon,28,Pharmacy,1,0.00,0.00,0.00
+0,Mon,29,Pharmacy,1,0.00,0.00,0.00
+0,Mon,30,Pharmacy,1,0.00,0.00,0.00
+0,Mon,31,Pharmacy,1,0.00,0.00,0.00
+0,Mon,8,Ward,1,5.00,4.00,5.00
+0,Mon,9,Ward,1,5.00,4.00,5.00
+0,Mon,10,Ward,1,5.00,4.00,5.00
+0,Mon,11,Ward,1,5.00,4.00,5.00
+0,Mon,12,Ward,1,5.00,3.00,3.00
+0,Mon,13,Ward,2,5.00,3.00,3.00
+0,Mon,14,Ward,2,7.00,8.00,7.00
+0,Mon,15,Ward,1,6.00,7.00,6.00
+0,Mon,16,Ward,1,6.00,7.00,6.00
+0,Mon,17,Ward,1,5.00,7.00,5.00
+0,Mon,18,Ward,1,6.00,8.00,6.00
+0,Mon,19,Ward,1,6.00,8.00,6.00
+0,Mon,20,Ward,1,2.00,3.00,2.00
+0,Mon,21,Ward,1,2.00,3.00,2.00
+0,Mon,22,Ward,1,2.00,3.00,2.00
+0,Mon,23,Ward,1,2.00,3.00,2.00
+0,Mon,24,Ward,1,2.00,3.00,2.00
+0,Mon,25,Ward,1,2.00,3.00,2.00
+0,Mon,26,Ward,1,2.00,3.00,2.00
+0,Mon,27,Ward,1,2.00,3.00,2.00
+0,Mon,28,Ward,1,2.00,3.00,2.00
+0,Mon,29,Ward,1,2.00,3.00,2.00
+0,Mon,30,Ward,1,2.00,3.00,2.00
+0,Mon,31,Ward,1,2.00,3.00,2.00
+1,Tue,8,Records,2,1.00,1.00,1.00
+1,Tue,9,Records,2,0.00,0.00,0.00
+1,Tue,10,Records,2,0.00,0.00,0.00
+1,Tue,11,Records,2,0.00,0.00,0.00
+1,Tue,12,Records,2,1.00,1.00,1.00
+1,Tue,13,Records,2,1.00,1.00,1.00
+1,Tue,14,Records,2,3.00,3.00,3.00
+1,Tue,15,Records,2,2.00,2.00,2.00
+1,Tue,16,Records,1,2.00,2.00,2.00
+1,Tue,17,Records,1,2.00,2.00,2.00
+1,Tue,18,Records,1,3.00,3.00,3.00
+1,Tue,19,Records,1,3.00,3.00,3.00
+1,Tue,20,Records,1,1.00,1.00,1.00
+1,Tue,21,Records,1,1.00,1.00,1.00
+1,Tue,22,Records,1,1.00,1.00,1.00
+1,Tue,23,Records,1,1.00,1.00,1.00
+1,Tue,24,Records,1,1.00,1.00,1.00
+1,Tue,25,Records,1,1.00,1.00,1.00
+1,Tue,26,Records,1,1.00,1.00,1.00
+1,Tue,27,Records,1,1.00,1.00,1.00
+1,Tue,28,Records,1,0.00,0.00,0.00
+1,Tue,29,Records,1,0.00,0.00,0.00
+1,Tue,30,Records,1,0.00,0.00,0.00
+1,Tue,31,Records,1,1.00,1.00,1.00
+1,Tue,8,Vital check,4,3.20,6.20,5.20
+1,Tue,9,Vital check,4,3.20,6.20,7.20
+1,Tue,10,Vital check,4,3.20,6.20,7.20
+1,Tue,11,Vital check,4,3.20,6.20,9.20
+1,Tue,12,Vital check,4,3.20,6.20,3.20
+1,Tue,13,Vital check,3,3.20,6.20,4.20
+1,Tue,14,Vital check,3,1.00,3.00,3.00
+1,Tue,15,Vital check,3,1.00,3.00,3.00
+1,Tue,16,Vital check,2,1.00,3.00,3.00
+1,Tue,17,Vital check,2,1.00,3.00,3.00
+1,Tue,18,Vital check,2,1.00,3.00,3.00
+1,Tue,19,Vital check,1,1.00,3.00,3.00
+1,Tue,20,Vital check,1,1.00,3.00,1.00
+1,Tue,21,Vital check,1,1.00,3.00,1.00
+1,Tue,22,Vital check,1,1.00,3.00,1.00
+1,Tue,23,Vital check,1,1.00,3.00,1.00
+1,Tue,24,Vital check,1,1.00,3.00,1.00
+1,Tue,25,Vital check,1,1.00,3.00,1.00
+1,Tue,26,Vital check,1,1.00,3.00,1.00
+1,Tue,27,Vital check,1,1.00,3.00,1.00
+1,Tue,28,Vital check,1,1.00,3.00,1.00
+1,Tue,29,Vital check,1,1.00,3.00,1.00
+1,Tue,30,Vital check,1,1.00,3.00,1.00
+1,Tue,31,Vital check,1,1.00,3.00,1.00
+1,Tue,8,Consulting,6,5.00,6.00,5.00
+1,Tue,9,Consulting,8,5.00,6.00,2.00
+1,Tue,10,Consulting,8,5.00,6.00,2.00
+1,Tue,11,Consulting,8,6.00,6.00,2.00
+1,Tue,12,Consulting,8,6.00,8.00,10.00
+1,Tue,13,Consulting,8,6.00,8.00,10.00
+1,Tue,14,Consulting,7,8.10,7.40,10.60
+1,Tue,15,Consulting,6,8.10,7.40,10.10
+1,Tue,16,Consulting,6,7.10,6.40,8.60
+1,Tue,17,Consulting,5,7.10,6.40,8.60
+1,Tue,18,Consulting,4,7.10,6.40,8.60
+1,Tue,19,Consulting,3,8.10,6.40,9.60
+1,Tue,20,Consulting,2,3.50,2.50,3.50
+1,Tue,21,Consulting,1,3.50,2.50,3.50
+1,Tue,22,Consulting,1,3.50,2.50,3.50
+1,Tue,23,Consulting,1,3.50,2.50,3.50
+1,Tue,24,Consulting,1,3.50,2.50,3.50
+1,Tue,25,Consulting,1,3.50,2.50,3.50
+1,Tue,26,Consulting,1,3.50,2.50,3.50
+1,Tue,27,Consulting,1,3.50,2.50,3.50
+1,Tue,28,Consulting,1,3.50,2.50,3.50
+1,Tue,29,Consulting,1,3.50,2.50,3.50
+1,Tue,30,Consulting,1,3.50,2.50,3.50
+1,Tue,31,Consulting,1,3.50,2.50,3.50
+1,Tue,8,Lab,1,3.00,4.00,3.00
+1,Tue,9,Lab,3,3.00,4.00,3.00
+1,Tue,10,Lab,4,3.00,4.00,3.00
+1,Tue,11,Lab,3,3.00,3.00,4.00
+1,Tue,12,Lab,3,3.00,3.00,4.00
+1,Tue,13,Lab,3,3.00,3.00,3.00
+1,Tue,14,Lab,3,2.00,3.00,2.00
+1,Tue,15,Lab,2,2.00,3.00,2.00
+1,Tue,16,Lab,2,2.00,3.00,3.00
+1,Tue,17,Lab,2,2.00,3.00,3.00
+1,Tue,18,Lab,2,2.00,3.00,3.00
+1,Tue,19,Lab,1,2.00,3.00,3.00
+1,Tue,20,Lab,1,0.00,0.00,0.00
+1,Tue,21,Lab,1,0.00,0.00,0.00
+1,Tue,22,Lab,1,0.00,0.00,0.00
+1,Tue,23,Lab,1,0.00,0.00,0.00
+1,Tue,24,Lab,1,0.00,0.00,0.00
+1,Tue,25,Lab,1,0.00,0.00,0.00
+1,Tue,26,Lab,1,0.00,0.00,0.00
+1,Tue,27,Lab,1,0.00,0.00,0.00
+1,Tue,28,Lab,1,0.00,0.00,0.00
+1,Tue,29,Lab,1,0.00,0.00,0.00
+1,Tue,30,Lab,1,0.00,0.00,0.00
+1,Tue,31,Lab,1,0.00,0.00,0.00
+1,Tue,8,Lab results,1,2.00,1.00,2.00
+1,Tue,9,Lab results,1,2.00,1.00,2.00
+1,Tue,10,Lab results,1,2.00,1.00,2.00
+1,Tue,11,Lab results,1,2.00,2.00,1.00
+1,Tue,12,Lab results,2,2.00,2.00,1.00
+1,Tue,13,Lab results,2,2.00,2.00,2.00
+1,Tue,14,Lab results,2,3.00,2.00,3.00
+1,Tue,15,Lab results,2,3.00,2.00,3.00
+1,Tue,16,Lab results,2,3.00,2.00,2.00
+1,Tue,17,Lab results,2,3.00,2.00,2.00
+1,Tue,18,Lab results,2,3.00,2.00,2.00
+1,Tue,19,Lab results,2,3.00,2.00,2.00
+1,Tue,20,Lab results,1,0.00,0.00,0.00
+1,Tue,21,Lab results,1,0.00,0.00,0.00
+1,Tue,22,Lab results,1,0.00,0.00,0.00
+1,Tue,23,Lab results,1,0.00,0.00,0.00
+1,Tue,24,Lab results,1,0.00,0.00,0.00
+1,Tue,25,Lab results,1,0.00,0.00,0.00
+1,Tue,26,Lab results,1,0.00,0.00,0.00
+1,Tue,27,Lab results,1,0.00,0.00,0.00
+1,Tue,28,Lab results,1,0.00,0.00,0.00
+1,Tue,29,Lab results,1,0.00,0.00,0.00
+1,Tue,30,Lab results,1,0.00,0.00,0.00
+1,Tue,31,Lab results,1,0.00,0.00,0.00
+1,Tue,8,Payment,1,1.00,1.00,1.00
+1,Tue,9,Payment,1,1.00,1.00,1.00
+1,Tue,10,Payment,1,1.00,1.00,1.00
+1,Tue,11,Payment,1,1.00,1.00,1.00
+1,Tue,12,Payment,1,1.00,1.00,1.00
+1,Tue,13,Payment,1,1.00,1.00,1.00
+1,Tue,14,Payment,1,2.00,2.00,2.00
+1,Tue,15,Payment,1,2.00,2.00,2.00
+1,Tue,16,Payment,1,2.00,2.00,2.00
+1,Tue,17,Payment,1,2.00,2.00,2.00
+1,Tue,18,Payment,1,2.00,2.00,2.00
+1,Tue,19,Payment,1,2.00,2.00,2.00
+1,Tue,20,Payment,1,1.00,1.00,1.00
+1,Tue,21,Payment,1,1.00,1.00,1.00
+1,Tue,22,Payment,1,1.00,1.00,1.00
+1,Tue,23,Payment,1,1.00,1.00,1.00
+1,Tue,24,Payment,1,1.00,1.00,1.00
+1,Tue,25,Payment,1,1.00,1.00,1.00
+1,Tue,26,Payment,1,1.00,1.00,1.00
+1,Tue,27,Payment,1,1.00,1.00,1.00
+1,Tue,28,Payment,1,1.00,1.00,1.00
+1,Tue,29,Payment,1,1.00,1.00,1.00
+1,Tue,30,Payment,1,1.00,1.00,1.00
+1,Tue,31,Payment,1,1.00,1.00,1.00
+1,Tue,8,Pharmacy,1,2.00,2.00,2.00
+1,Tue,9,Pharmacy,2,2.00,2.00,2.00
+1,Tue,10,Pharmacy,2,1.00,1.00,1.00
+1,Tue,11,Pharmacy,2,1.00,1.00,1.00
+1,Tue,12,Pharmacy,2,1.00,1.00,1.00
+1,Tue,13,Pharmacy,2,2.00,2.00,2.00
+1,Tue,14,Pharmacy,2,2.00,2.00,2.00
+1,Tue,15,Pharmacy,2,2.00,2.00,2.00
+1,Tue,16,Pharmacy,2,2.00,2.00,2.00
+1,Tue,17,Pharmacy,1,2.00,2.00,2.00
+1,Tue,18,Pharmacy,1,2.00,2.00,2.00
+1,Tue,19,Pharmacy,1,2.00,2.00,2.00
+1,Tue,20,Pharmacy,1,0.00,0.00,0.00
+1,Tue,21,Pharmacy,1,0.00,0.00,0.00
+1,Tue,22,Pharmacy,1,0.00,0.00,0.00
+1,Tue,23,Pharmacy,1,0.00,0.00,0.00
+1,Tue,24,Pharmacy,1,0.00,0.00,0.00
+1,Tue,25,Pharmacy,1,0.00,0.00,0.00
+1,Tue,26,Pharmacy,1,0.00,0.00,0.00
+1,Tue,27,Pharmacy,1,0.00,0.00,0.00
+1,Tue,28,Pharmacy,1,0.00,0.00,0.00
+1,Tue,29,Pharmacy,1,0.00,0.00,0.00
+1,Tue,30,Pharmacy,1,0.00,0.00,0.00
+1,Tue,31,Pharmacy,1,0.00,0.00,0.00
+1,Tue,8,Ward,1,7.00,3.00,6.00
+1,Tue,9,Ward,2,7.00,3.00,8.00
+1,Tue,10,Ward,2,7.00,3.00,8.00
+1,Tue,11,Ward,2,8.00,5.00,8.00
+1,Tue,12,Ward,2,8.00,3.00,2.00
+1,Tue,13,Ward,2,8.00,3.00,1.00
+1,Tue,14,Ward,2,7.00,7.00,1.00
+1,Tue,15,Ward,2,7.00,7.00,2.00
+1,Tue,16,Ward,2,7.00,7.00,3.00
+1,Tue,17,Ward,2,7.00,7.00,3.00
+1,Tue,18,Ward,1,7.00,7.00,3.00
+1,Tue,19,Ward,1,7.00,8.00,3.00
+1,Tue,20,Ward,1,3.00,3.00,3.00
+1,Tue,21,Ward,1,3.00,3.00,3.00
+1,Tue,22,Ward,1,3.00,3.00,3.00
+1,Tue,23,Ward,1,3.00,3.00,3.00
+1,Tue,24,Ward,1,3.00,3.00,3.00
+1,Tue,25,Ward,1,3.00,3.00,3.00
+1,Tue,26,Ward,1,3.00,3.00,3.00
+1,Tue,27,Ward,1,3.00,3.00,3.00
+1,Tue,28,Ward,1,3.00,3.00,3.00
+1,Tue,29,Ward,1,3.00,3.00,3.00
+1,Tue,30,Ward,1,3.00,3.00,3.00
+1,Tue,31,Ward,1,3.00,3.00,3.00
+2,Wed,8,Records,2,2.00,2.00,2.00
+2,Wed,9,Records,2,2.00,2.00,2.00
+2,Wed,10,Records,2,2.00,2.00,2.00
+2,Wed,11,Records,2,2.00,2.00,2.00
+2,Wed,12,Records,2,2.00,2.00,2.00
+2,Wed,13,Records,2,2.00,2.00,2.00
+2,Wed,14,Records,2,1.00,1.00,1.00
+2,Wed,15,Records,2,1.00,1.00,1.00
+2,Wed,16,Records,1,1.00,1.00,1.00
+2,Wed,17,Records,1,1.00,1.00,1.00
+2,Wed,18,Records,1,1.00,1.00,1.00
+2,Wed,19,Records,1,1.00,1.00,1.00
+2,Wed,20,Records,1,1.00,1.00,1.00
+2,Wed,21,Records,1,1.00,1.00,1.00
+2,Wed,22,Records,1,1.00,1.00,1.00
+2,Wed,23,Records,1,1.00,1.00,1.00
+2,Wed,24,Records,1,1.00,1.00,1.00
+2,Wed,25,Records,1,1.00,1.00,1.00
+2,Wed,26,Records,1,1.00,1.00,1.00
+2,Wed,27,Records,1,1.00,1.00,1.00
+2,Wed,28,Records,1,1.00,1.00,1.00
+2,Wed,29,Records,1,1.00,1.00,1.00
+2,Wed,30,Records,1,1.00,1.00,1.00
+2,Wed,31,Records,1,1.00,1.00,1.00
+2,Wed,8,Vital check,4,3.00,5.00,4.00
+2,Wed,9,Vital check,4,3.00,5.00,8.00
+2,Wed,10,Vital check,4,3.00,5.00,8.00
+2,Wed,11,Vital check,4,3.00,5.00,8.00
+2,Wed,12,Vital check,3,3.00,5.00,3.00
+2,Wed,13,Vital check,3,3.00,5.00,3.00
+2,Wed,14,Vital check,3,2.00,8.20,2.00
+2,Wed,15,Vital check,3,2.00,8.20,2.00
+2,Wed,16,Vital check,2,2.00,8.20,3.00
+2,Wed,17,Vital check,2,2.00,8.20,3.00
+2,Wed,18,Vital check,2,2.00,8.20,3.00
+2,Wed,19,Vital check,1,2.00,8.20,3.00
+2,Wed,20,Vital check,1,1.00,3.00,1.00
+2,Wed,21,Vital check,1,1.00,3.00,1.00
+2,Wed,22,Vital check,1,1.00,3.00,1.00
+2,Wed,23,Vital check,1,1.00,3.00,1.00
+2,Wed,24,Vital check,1,1.00,3.00,1.00
+2,Wed,25,Vital check,1,1.00,3.00,1.00
+2,Wed,26,Vital check,1,1.00,3.00,1.00
+2,Wed,27,Vital check,1,1.00,3.00,1.00
+2,Wed,28,Vital check,1,1.00,3.00,1.00
+2,Wed,29,Vital check,1,1.00,3.00,1.00
+2,Wed,30,Vital check,1,1.00,3.00,1.00
+2,Wed,31,Vital check,1,1.00,3.00,1.00
+2,Wed,8,Consulting,5,6.00,6.00,6.00
+2,Wed,9,Consulting,8,6.00,6.00,2.00
+2,Wed,10,Consulting,8,6.00,6.00,2.00
+2,Wed,11,Consulting,7,6.00,6.00,2.00
+2,Wed,12,Consulting,7,6.00,7.00,8.00
+2,Wed,13,Consulting,7,6.00,7.00,8.00
+2,Wed,14,Consulting,6,9.80,6.30,12.40
+2,Wed,15,Consulting,6,9.80,6.30,12.40
+2,Wed,16,Consulting,5,9.80,6.30,11.40
+2,Wed,17,Consulting,4,9.80,6.30,11.40
+2,Wed,18,Consulting,4,9.80,6.30,11.40
+2,Wed,19,Consulting,3,9.80,6.30,11.40
+2,Wed,20,Consulting,2,3.50,2.80,3.50
+2,Wed,21,Consulting,1,3.50,2.80,3.50
+2,Wed,22,Consulting,1,3.50,2.80,3.50
+2,Wed,23,Consulting,1,3.50,2.80,3.50
+2,Wed,24,Consulting,1,3.50,2.80,3.50
+2,Wed,25,Consulting,1,3.50,2.80,3.50
+2,Wed,26,Consulting,1,3.50,2.80,3.50
+2,Wed,27,Consulting,1,3.50,2.80,3.50
+2,Wed,28,Consulting,1,3.50,2.80,3.50
+2,Wed,29,Consulting,1,3.50,2.80,3.50
+2,Wed,30,Consulting,1,3.50,2.80,3.50
+2,Wed,31,Consulting,1,3.50,2.80,3.50
+2,Wed,8,Lab,1,3.00,3.00,3.00
+2,Wed,9,Lab,3,3.00,3.00,3.00
+2,Wed,10,Lab,3,2.00,3.00,2.00
+2,Wed,11,Lab,3,2.00,3.00,2.00
+2,Wed,12,Lab,3,2.00,3.00,2.00
+2,Wed,13,Lab,3,3.00,3.00,4.00
+2,Wed,14,Lab,3,2.00,2.00,2.00
+2,Wed,15,Lab,2,2.00,2.00,3.00
+2,Wed,16,Lab,2,2.00,2.00,3.00
+2,Wed,17,Lab,2,2.00,2.00,2.00
+2,Wed,18,Lab,2,2.00,2.00,2.00
+2,Wed,19,Lab,1,2.00,2.00,2.00
+2,Wed,20,Lab,1,0.00,0.00,0.00
+2,Wed,21,Lab,1,0.00,0.00,0.00
+2,Wed,22,Lab,1,0.00,0.00,0.00
+2,Wed,23,Lab,1,0.00,0.00,0.00
+2,Wed,24,Lab,1,0.00,0.00,0.00
+2,Wed,25,Lab,1,0.00,0.00,0.00
+2,Wed,26,Lab,1,0.00,0.00,0.00
+2,Wed,27,Lab,1,0.00,0.00,0.00
+2,Wed,28,Lab,1,0.00,0.00,0.00
+2,Wed,29,Lab,1,0.00,0.00,0.00
+2,Wed,30,Lab,1,0.00,0.00,0.00
+2,Wed,31,Lab,1,0.00,0.00,0.00
+2,Wed,8,Lab results,1,2.00,2.00,2.00
+2,Wed,9,Lab results,1,2.00,2.00,2.00
+2,Wed,10,Lab results,1,1.00,0.00,1.00
+2,Wed,11,Lab results,1,1.00,0.00,1.00
+2,Wed,12,Lab results,2,1.00,0.00,1.00
+2,Wed,13,Lab results,2,2.00,2.00,1.00
+2,Wed,14,Lab results,2,2.00,2.00,2.00
+2,Wed,15,Lab results,2,2.00,2.00,1.00
+2,Wed,16,Lab results,2,2.00,2.00,1.00
+2,Wed,17,Lab results,2,2.00,2.00,2.00
+2,Wed,18,Lab results,2,2.00,2.00,2.00
+2,Wed,19,Lab results,2,2.00,2.00,2.00
+2,Wed,20,Lab results,1,0.00,0.00,0.00
+2,Wed,21,Lab results,1,0.00,0.00,0.00
+2,Wed,22,Lab results,1,0.00,0.00,0.00
+2,Wed,23,Lab results,1,0.00,0.00,0.00
+2,Wed,24,Lab results,1,0.00,0.00,0.00
+2,Wed,25,Lab results,1,0.00,0.00,0.00
+2,Wed,26,Lab results,1,0.00,0.00,0.00
+2,Wed,27,Lab results,1,0.00,0.00,0.00
+2,Wed,28,Lab results,1,0.00,0.00,0.00
+2,Wed,29,Lab results,1,0.00,0.00,0.00
+2,Wed,30,Lab results,1,0.00,0.00,0.00
+2,Wed,31,Lab results,1,0.00,0.00,0.00
+2,Wed,8,Payment,1,2.00,2.00,2.00
+2,Wed,9,Payment,1,2.00,2.00,2.00
+2,Wed,10,Payment,1,1.00,1.00,1.00
+2,Wed,11,Payment,1,1.00,1.00,1.00
+2,Wed,12,Payment,1,1.00,1.00,1.00
+2,Wed,13,Payment,1,2.00,2.00,2.00
+2,Wed,14,Payment,1,1.00,1.00,1.00
+2,Wed,15,Payment,1,1.00,1.00,1.00
+2,Wed,16,Payment,1,1.00,1.00,1.00
+2,Wed,17,Payment,1,1.00,1.00,1.00
+2,Wed,18,Payment,1,1.00,1.00,1.00
+2,Wed,19,Payment,1,1.00,1.00,1.00
+2,Wed,20,Payment,1,1.00,1.00,1.00
+2,Wed,21,Payment,1,1.00,1.00,1.00
+2,Wed,22,Payment,1,1.00,1.00,1.00
+2,Wed,23,Payment,1,1.00,1.00,1.00
+2,Wed,24,Payment,1,1.00,1.00,1.00
+2,Wed,25,Payment,1,1.00,1.00,1.00
+2,Wed,26,Payment,1,1.00,1.00,1.00
+2,Wed,27,Payment,1,1.00,1.00,1.00
+2,Wed,28,Payment,1,1.00,1.00,1.00
+2,Wed,29,Payment,1,1.00,1.00,1.00
+2,Wed,30,Payment,1,1.00,1.00,1.00
+2,Wed,31,Payment,1,1.00,1.00,1.00
+2,Wed,8,Pharmacy,1,3.00,3.00,3.00
+2,Wed,9,Pharmacy,2,3.00,3.00,3.00
+2,Wed,10,Pharmacy,2,3.00,3.00,3.00
+2,Wed,11,Pharmacy,2,3.00,3.00,3.00
+2,Wed,12,Pharmacy,2,3.00,3.00,3.00
+2,Wed,13,Pharmacy,2,3.00,3.00,3.00
+2,Wed,14,Pharmacy,2,1.00,1.00,1.00
+2,Wed,15,Pharmacy,2,1.00,1.00,1.00
+2,Wed,16,Pharmacy,1,1.00,1.00,1.00
+2,Wed,17,Pharmacy,1,2.00,2.00,2.00
+2,Wed,18,Pharmacy,1,2.00,2.00,2.00
+2,Wed,19,Pharmacy,1,2.00,2.00,2.00
+2,Wed,20,Pharmacy,1,0.00,0.00,0.00
+2,Wed,21,Pharmacy,1,0.00,0.00,0.00
+2,Wed,22,Pharmacy,1,0.00,0.00,0.00
+2,Wed,23,Pharmacy,1,0.00,0.00,0.00
+2,Wed,24,Pharmacy,1,0.00,0.00,0.00
+2,Wed,25,Pharmacy,1,0.00,0.00,0.00
+2,Wed,26,Pharmacy,1,0.00,0.00,0.00
+2,Wed,27,Pharmacy,1,0.00,0.00,0.00
+2,Wed,28,Pharmacy,1,0.00,0.00,0.00
+2,Wed,29,Pharmacy,1,0.00,0.00,0.00
+2,Wed,30,Pharmacy,1,0.00,0.00,0.00
+2,Wed,31,Pharmacy,1,0.00,0.00,0.00
+2,Wed,8,Ward,1,6.00,4.00,5.00
+2,Wed,9,Ward,2,6.00,4.00,7.00
+2,Wed,10,Ward,2,6.00,4.00,7.00
+2,Wed,11,Ward,2,6.00,4.00,7.00
+2,Wed,12,Ward,2,6.00,3.00,3.00
+2,Wed,13,Ward,2,6.00,3.00,3.00
+2,Wed,14,Ward,2,5.00,4.00,1.00
+2,Wed,15,Ward,2,5.00,4.00,1.00
+2,Wed,16,Ward,2,5.00,4.00,2.00
+2,Wed,17,Ward,1,4.00,3.00,1.00
+2,Wed,18,Ward,1,4.00,3.00,1.00
+2,Wed,19,Ward,1,4.00,3.00,1.00
+2,Wed,20,Ward,1,3.00,2.00,3.00
+2,Wed,21,Ward,1,3.00,2.00,3.00
+2,Wed,22,Ward,1,3.00,2.00,3.00
+2,Wed,23,Ward,1,3.00,2.00,3.00
+2,Wed,24,Ward,1,3.00,2.00,3.00
+2,Wed,25,Ward,1,3.00,2.00,3.00
+2,Wed,26,Ward,1,3.00,2.00,3.00
+2,Wed,27,Ward,1,3.00,2.00,3.00
+2,Wed,28,Ward,1,3.00,2.00,3.00
+2,Wed,29,Ward,1,3.00,2.00,3.00
+2,Wed,30,Ward,1,3.00,2.00,3.00
+2,Wed,31,Ward,1,3.00,2.00,3.00
+3,Thu,8,Records,2,2.00,2.00,2.00
+3,Thu,9,Records,2,2.00,2.00,2.00
+3,Thu,10,Records,2,2.00,2.00,2.00
+3,Thu,11,Records,2,2.00,2.00,2.00
+3,Thu,12,Records,2,2.00,2.00,2.00
+3,Thu,13,Records,2,2.00,2.00,2.00
+3,Thu,14,Records,2,2.00,2.00,2.00
+3,Thu,15,Records,1,2.00,2.00,2.00
+3,Thu,16,Records,1,2.00,2.00,2.00
+3,Thu,17,Records,3,2.00,2.00,2.00
+3,Thu,18,Records,3,2.00,2.00,2.00
+3,Thu,19,Records,3,2.00,2.00,2.00
+3,Thu,20,Records,1,1.00,1.00,1.00
+3,Thu,21,Records,1,1.00,1.00,1.00
+3,Thu,22,Records,1,1.00,1.00,1.00
+3,Thu,23,Records,1,1.00,1.00,1.00
+3,Thu,24,Records,1,1.00,1.00,1.00
+3,Thu,25,Records,1,1.00,1.00,1.00
+3,Thu,26,Records,1,1.00,1.00,1.00
+3,Thu,27,Records,1,1.00,1.00,1.00
+3,Thu,28,Records,1,1.00,1.00,1.00
+3,Thu,29,Records,1,1.00,1.00,1.00
+3,Thu,30,Records,1,1.00,1.00,1.00
+3,Thu,31,Records,1,1.00,1.00,1.00
+3,Thu,8,Vital check,4,4.80,5.20,4.80
+3,Thu,9,Vital check,4,4.80,5.20,10.80
+3,Thu,10,Vital check,4,4.80,5.20,10.80
+3,Thu,11,Vital check,3,3.80,3.20,8.80
+3,Thu,12,Vital check,3,3.80,3.20,3.80
+3,Thu,13,Vital check,3,3.80,3.20,3.80
+3,Thu,14,Vital check,3,2.00,5.00,2.00
+3,Thu,15,Vital check,2,2.00,5.00,2.00
+3,Thu,16,Vital check,2,2.00,5.00,2.00
+3,Thu,17,Vital check,5,2.00,5.00,3.00
+3,Thu,18,Vital check,5,2.00,5.00,3.00
+3,Thu,19,Vital check,3,2.00,5.00,3.00
+3,Thu,20,Vital check,1,1.00,2.00,1.00
+3,Thu,21,Vital check,1,1.00,2.00,1.00
+3,Thu,22,Vital check,1,1.00,2.00,1.00
+3,Thu,23,Vital check,1,1.00,2.00,1.00
+3,Thu,24,Vital check,1,1.00,2.00,1.00
+3,Thu,25,Vital check,1,1.00,2.00,1.00
+3,Thu,26,Vital check,1,1.00,2.00,1.00
+3,Thu,27,Vital check,1,1.00,2.00,1.00
+3,Thu,28,Vital check,1,1.00,2.00,1.00
+3,Thu,29,Vital check,1,1.00,2.00,1.00
+3,Thu,30,Vital check,1,1.00,2.00,1.00
+3,Thu,31,Vital check,1,1.00,2.00,1.00
+3,Thu,8,Consulting,5,6.00,6.00,6.00
+3,Thu,9,Consulting,7,6.00,6.00,2.00
+3,Thu,10,Consulting,7,6.00,6.00,2.00
+3,Thu,11,Consulting,6,5.50,6.00,2.00
+3,Thu,12,Consulting,6,5.50,6.00,9.80
+3,Thu,13,Consulting,6,5.50,6.00,9.80
+3,Thu,14,Consulting,6,5.00,6.50,5.00
+3,Thu,15,Consulting,5,5.00,6.50,6.00
+3,Thu,16,Consulting,5,5.00,6.50,6.00
+3,Thu,17,Consulting,10,5.30,7.50,7.80
+3,Thu,18,Consulting,7,5.30,7.50,7.80
+3,Thu,19,Consulting,7,5.30,7.50,7.80
+3,Thu,20,Consulting,2,5.00,2.00,5.00
+3,Thu,21,Consulting,1,4.00,2.00,4.00
+3,Thu,22,Consulting,1,4.00,2.00,4.00
+3,Thu,23,Consulting,1,4.00,2.00,4.00
+3,Thu,24,Consulting,1,5.00,2.00,5.00
+3,Thu,25,Consulting,1,4.50,2.00,4.50
+3,Thu,26,Consulting,1,4.50,2.00,4.50
+3,Thu,27,Consulting,1,4.50,2.00,4.50
+3,Thu,28,Consulting,1,5.00,2.00,5.00
+3,Thu,29,Consulting,1,5.00,2.00,5.00
+3,Thu,30,Consulting,1,5.00,2.00,5.00
+3,Thu,31,Consulting,1,5.00,2.00,5.00
+3,Thu,8,Lab,1,3.00,3.00,3.00
+3,Thu,9,Lab,3,3.00,3.00,3.00
+3,Thu,10,Lab,3,3.00,3.00,3.00
+3,Thu,11,Lab,3,3.00,3.00,3.00
+3,Thu,12,Lab,3,3.00,3.00,3.00
+3,Thu,13,Lab,3,3.00,3.00,3.00
+3,Thu,14,Lab,2,2.00,2.00,2.00
+3,Thu,15,Lab,2,2.00,2.00,2.00
+3,Thu,16,Lab,2,2.00,2.00,2.00
+3,Thu,17,Lab,2,2.00,2.00,2.00
+3,Thu,18,Lab,1,2.00,2.00,2.00
+3,Thu,19,Lab,1,2.00,2.00,2.00
+3,Thu,20,Lab,1,0.00,0.00,0.00
+3,Thu,21,Lab,1,0.00,0.00,0.00
+3,Thu,22,Lab,1,0.00,0.00,0.00
+3,Thu,23,Lab,1,0.00,0.00,0.00
+3,Thu,24,Lab,1,0.00,0.00,0.00
+3,Thu,25,Lab,1,0.00,0.00,0.00
+3,Thu,26,Lab,1,0.00,0.00,0.00
+3,Thu,27,Lab,1,0.00,0.00,0.00
+3,Thu,28,Lab,1,0.00,0.00,0.00
+3,Thu,29,Lab,1,0.00,0.00,0.00
+3,Thu,30,Lab,1,0.00,0.00,0.00
+3,Thu,31,Lab,1,0.00,0.00,0.00
+3,Thu,8,Lab results,1,2.00,2.00,2.00
+3,Thu,9,Lab results,1,2.00,2.00,2.00
+3,Thu,10,Lab results,1,2.00,2.00,2.00
+3,Thu,11,Lab results,1,2.00,2.00,2.00
+3,Thu,12,Lab results,2,2.00,2.00,2.00
+3,Thu,13,Lab results,2,2.00,2.00,2.00
+3,Thu,14,Lab results,2,2.00,2.00,2.00
+3,Thu,15,Lab results,2,2.00,2.00,2.00
+3,Thu,16,Lab results,2,2.00,2.00,2.00
+3,Thu,17,Lab results,2,2.00,2.00,2.00
+3,Thu,18,Lab results,1,2.00,2.00,2.00
+3,Thu,19,Lab results,1,2.00,2.00,2.00
+3,Thu,20,Lab results,1,0.00,0.00,0.00
+3,Thu,21,Lab results,1,0.00,0.00,0.00
+3,Thu,22,Lab results,1,0.00,0.00,0.00
+3,Thu,23,Lab results,1,0.00,0.00,0.00
+3,Thu,24,Lab results,1,0.00,0.00,0.00
+3,Thu,25,Lab results,1,0.00,0.00,0.00
+3,Thu,26,Lab results,1,0.00,0.00,0.00
+3,Thu,27,Lab results,1,0.00,0.00,0.00
+3,Thu,28,Lab results,1,0.00,0.00,0.00
+3,Thu,29,Lab results,1,0.00,0.00,0.00
+3,Thu,30,Lab results,1,0.00,0.00,0.00
+3,Thu,31,Lab results,1,0.00,0.00,0.00
+3,Thu,8,Payment,1,2.00,2.00,2.00
+3,Thu,9,Payment,1,2.00,2.00,2.00
+3,Thu,10,Payment,1,2.00,2.00,2.00
+3,Thu,11,Payment,1,2.00,2.00,2.00
+3,Thu,12,Payment,1,2.00,2.00,2.00
+3,Thu,13,Payment,1,2.00,2.00,2.00
+3,Thu,14,Payment,1,1.00,1.00,1.00
+3,Thu,15,Payment,1,1.00,1.00,1.00
+3,Thu,16,Payment,1,1.00,1.00,1.00
+3,Thu,17,Payment,1,1.00,1.00,1.00
+3,Thu,18,Payment,1,1.00,1.00,1.00
+3,Thu,19,Payment,1,1.00,1.00,1.00
+3,Thu,20,Payment,1,1.00,1.00,1.00
+3,Thu,21,Payment,1,1.00,1.00,1.00
+3,Thu,22,Payment,1,1.00,1.00,1.00
+3,Thu,23,Payment,1,1.00,1.00,1.00
+3,Thu,24,Payment,1,1.00,1.00,1.00
+3,Thu,25,Payment,1,1.00,1.00,1.00
+3,Thu,26,Payment,1,1.00,1.00,1.00
+3,Thu,27,Payment,1,1.00,1.00,1.00
+3,Thu,28,Payment,1,1.00,1.00,1.00
+3,Thu,29,Payment,1,1.00,1.00,1.00
+3,Thu,30,Payment,1,1.00,1.00,1.00
+3,Thu,31,Payment,1,1.00,1.00,1.00
+3,Thu,8,Pharmacy,1,2.00,2.00,2.00
+3,Thu,9,Pharmacy,2,2.00,2.00,2.00
+3,Thu,10,Pharmacy,2,2.00,2.00,2.00
+3,Thu,11,Pharmacy,2,2.00,2.00,2.00
+3,Thu,12,Pharmacy,2,2.00,2.00,2.00
+3,Thu,13,Pharmacy,2,2.00,2.00,2.00
+3,Thu,14,Pharmacy,2,1.00,1.00,1.00
+3,Thu,15,Pharmacy,1,1.00,1.00,1.00
+3,Thu,16,Pharmacy,1,1.00,1.00,1.00
+3,Thu,17,Pharmacy,1,1.00,1.00,1.00
+3,Thu,18,Pharmacy,1,1.00,1.00,1.00
+3,Thu,19,Pharmacy,1,1.00,1.00,1.00
+3,Thu,20,Pharmacy,1,0.00,0.00,0.00
+3,Thu,21,Pharmacy,1,0.00,0.00,0.00
+3,Thu,22,Pharmacy,1,0.00,0.00,0.00
+3,Thu,23,Pharmacy,1,0.00,0.00,0.00
+3,Thu,24,Pharmacy,1,0.00,0.00,0.00
+3,Thu,25,Pharmacy,1,0.00,0.00,0.00
+3,Thu,26,Pharmacy,1,0.00,0.00,0.00
+3,Thu,27,Pharmacy,1,0.00,0.00,0.00
+3,Thu,28,Pharmacy,1,0.00,0.00,0.00
+3,Thu,29,Pharmacy,1,0.00,0.00,0.00
+3,Thu,30,Pharmacy,1,0.00,0.00,0.00
+3,Thu,31,Pharmacy,1,0.00,0.00,0.00
+3,Thu,8,Ward,1,8.00,8.00,8.00
+3,Thu,9,Ward,1,8.00,8.00,8.00
+3,Thu,10,Ward,2,8.00,8.00,8.00
+3,Thu,11,Ward,2,8.00,8.00,8.00
+3,Thu,12,Ward,2,8.00,8.00,1.00
+3,Thu,13,Ward,2,8.00,8.00,1.00
+3,Thu,14,Ward,2,7.00,2.00,7.00
+3,Thu,15,Ward,2,7.00,2.00,5.00
+3,Thu,16,Ward,1,7.00,2.00,5.00
+3,Thu,17,Ward,1,6.00,1.00,2.00
+3,Thu,18,Ward,1,6.00,1.00,2.00
+3,Thu,19,Ward,1,6.00,1.00,2.00
+3,Thu,20,Ward,1,3.00,7.00,3.00
+3,Thu,21,Ward,1,3.00,6.00,3.00
+3,Thu,22,Ward,1,3.00,6.00,3.00
+3,Thu,23,Ward,1,3.00,6.00,3.00
+3,Thu,24,Ward,1,3.00,7.00,3.00
+3,Thu,25,Ward,1,3.00,6.00,3.00
+3,Thu,26,Ward,1,3.00,6.00,3.00
+3,Thu,27,Ward,1,3.00,6.00,3.00
+3,Thu,28,Ward,1,3.00,7.00,3.00
+3,Thu,29,Ward,1,3.00,7.00,3.00
+3,Thu,30,Ward,1,3.00,7.00,3.00
+3,Thu,31,Ward,1,3.00,7.00,3.00
+4,Fri,8,Records,2,2.00,2.00,2.00
+4,Fri,9,Records,2,2.00,2.00,2.00
+4,Fri,10,Records,2,2.00,2.00,2.00
+4,Fri,11,Records,4,2.00,2.00,2.00
+4,Fri,12,Records,4,2.00,2.00,2.00
+4,Fri,13,Records,2,2.00,2.00,2.00
+4,Fri,14,Records,1,2.00,2.00,2.00
+4,Fri,15,Records,1,2.00,2.00,2.00
+4,Fri,16,Records,1,2.00,2.00,2.00
+4,Fri,17,Records,1,2.00,2.00,2.00
+4,Fri,18,Records,1,2.00,2.00,2.00
+4,Fri,19,Records,1,2.00,2.00,2.00
+4,Fri,20,Records,1,0.00,0.00,0.00
+4,Fri,21,Records,1,0.00,0.00,0.00
+4,Fri,22,Records,1,0.00,0.00,0.00
+4,Fri,23,Records,1,0.00,0.00,0.00
+4,Fri,24,Records,1,0.00,0.00,0.00
+4,Fri,25,Records,1,0.00,0.00,0.00
+4,Fri,26,Records,1,0.00,0.00,0.00
+4,Fri,27,Records,1,0.00,0.00,0.00
+4,Fri,28,Records,1,0.00,0.00,0.00
+4,Fri,29,Records,1,0.00,0.00,0.00
+4,Fri,30,Records,1,0.00,0.00,0.00
+4,Fri,31,Records,1,0.00,0.00,0.00
+4,Fri,8,Vital check,3,3.00,8.80,3.00
+4,Fri,9,Vital check,3,3.00,8.80,9.00
+4,Fri,10,Vital check,3,3.00,8.80,9.00
+4,Fri,11,Vital check,6,3.00,7.80,8.00
+4,Fri,12,Vital check,6,3.00,5.80,4.00
+4,Fri,13,Vital check,4,3.00,5.80,4.00
+4,Fri,14,Vital check,2,2.00,2.60,3.00
+4,Fri,15,Vital check,2,2.00,2.60,3.00
+4,Fri,16,Vital check,2,2.00,2.60,3.00
+4,Fri,17,Vital check,2,2.00,2.60,3.00
+4,Fri,18,Vital check,1,2.00,2.60,3.00
+4,Fri,19,Vital check,1,2.00,2.60,3.00
+4,Fri,20,Vital check,1,1.00,1.00,1.00
+4,Fri,21,Vital check,1,1.00,1.00,1.00
+4,Fri,22,Vital check,1,1.00,1.00,1.00
+4,Fri,23,Vital check,1,1.00,1.00,1.00
+4,Fri,24,Vital check,1,1.00,1.00,1.00
+4,Fri,25,Vital check,1,1.00,1.00,1.00
+4,Fri,26,Vital check,1,1.00,1.00,1.00
+4,Fri,27,Vital check,1,1.00,1.00,1.00
+4,Fri,28,Vital check,1,1.00,1.00,1.00
+4,Fri,29,Vital check,1,1.00,1.00,1.00
+4,Fri,30,Vital check,1,1.00,1.00,1.00
+4,Fri,31,Vital check,1,1.00,1.00,1.00
+4,Fri,8,Consulting,4,6.00,4.00,6.00
+4,Fri,9,Consulting,5,6.00,4.00,2.00
+4,Fri,10,Consulting,5,6.00,4.00,2.00
+4,Fri,11,Consulting,10,4.50,4.00,2.00
+4,Fri,12,Consulting,10,4.50,6.00,6.00
+4,Fri,13,Consulting,10,4.50,6.00,6.00
+4,Fri,14,Consulting,5,4.30,4.00,3.80
+4,Fri,15,Consulting,4,4.30,4.00,3.80
+4,Fri,16,Consulting,4,4.30,4.00,3.80
+4,Fri,17,Consulting,3,4.30,4.00,3.80
+4,Fri,18,Consulting,3,4.30,4.00,3.80
+4,Fri,19,Consulting,2,4.30,4.00,3.80
+4,Fri,20,Consulting,2,2.00,2.80,3.30
+4,Fri,21,Consulting,1,2.00,2.80,3.30
+4,Fri,22,Consulting,1,2.00,2.80,3.30
+4,Fri,23,Consulting,1,2.00,2.80,3.30
+4,Fri,24,Consulting,1,2.00,2.80,3.30
+4,Fri,25,Consulting,1,2.00,2.80,3.00
+4,Fri,26,Consulting,1,2.00,2.80,3.00
+4,Fri,27,Consulting,1,2.00,2.80,3.00
+4,Fri,28,Consulting,1,2.00,2.80,3.00
+4,Fri,29,Consulting,1,2.00,2.80,3.00
+4,Fri,30,Consulting,1,2.00,2.80,3.00
+4,Fri,31,Consulting,1,2.00,2.80,3.00
+4,Fri,8,Lab,1,3.00,4.00,3.00
+4,Fri,9,Lab,2,3.00,4.00,3.00
+4,Fri,10,Lab,2,3.00,4.00,3.00
+4,Fri,11,Lab,2,3.00,4.00,3.00
+4,Fri,12,Lab,2,3.00,4.00,3.00
+4,Fri,13,Lab,2,3.00,4.00,3.00
+4,Fri,14,Lab,2,2.00,2.00,2.00
+4,Fri,15,Lab,2,2.00,2.00,2.00
+4,Fri,16,Lab,2,2.00,2.00,2.00
+4,Fri,17,Lab,1,2.00,2.00,2.00
+4,Fri,18,Lab,1,2.00,2.00,2.00
+4,Fri,19,Lab,1,2.00,2.00,2.00
+4,Fri,20,Lab,1,0.00,0.00,0.00
+4,Fri,21,Lab,1,0.00,0.00,0.00
+4,Fri,22,Lab,1,0.00,0.00,0.00
+4,Fri,23,Lab,1,0.00,0.00,0.00
+4,Fri,24,Lab,1,0.00,0.00,0.00
+4,Fri,25,Lab,1,0.00,0.00,0.00
+4,Fri,26,Lab,1,0.00,0.00,0.00
+4,Fri,27,Lab,1,0.00,0.00,0.00
+4,Fri,28,Lab,1,0.00,0.00,0.00
+4,Fri,29,Lab,1,0.00,0.00,0.00
+4,Fri,30,Lab,1,0.00,0.00,0.00
+4,Fri,31,Lab,1,0.00,0.00,0.00
+4,Fri,8,Lab results,1,2.00,1.00,2.00
+4,Fri,9,Lab results,1,2.00,1.00,2.00
+4,Fri,10,Lab results,1,2.00,1.00,2.00
+4,Fri,11,Lab results,1,2.00,1.00,2.00
+4,Fri,12,Lab results,1,2.00,1.00,2.00
+4,Fri,13,Lab results,1,2.00,1.00,2.00
+4,Fri,14,Lab results,1,2.00,2.00,2.00
+4,Fri,15,Lab results,1,2.00,2.00,2.00
+4,Fri,16,Lab results,1,2.00,2.00,2.00
+4,Fri,17,Lab results,1,2.00,2.00,2.00
+4,Fri,18,Lab results,1,2.00,2.00,2.00
+4,Fri,19,Lab results,1,2.00,2.00,2.00
+4,Fri,20,Lab results,1,0.00,0.00,0.00
+4,Fri,21,Lab results,1,0.00,0.00,0.00
+4,Fri,22,Lab results,1,0.00,0.00,0.00
+4,Fri,23,Lab results,1,0.00,0.00,0.00
+4,Fri,24,Lab results,1,0.00,0.00,0.00
+4,Fri,25,Lab results,1,0.00,0.00,0.00
+4,Fri,26,Lab results,1,0.00,0.00,0.00
+4,Fri,27,Lab results,1,0.00,0.00,0.00
+4,Fri,28,Lab results,1,0.00,0.00,0.00
+4,Fri,29,Lab results,1,0.00,0.00,0.00
+4,Fri,30,Lab results,1,0.00,0.00,0.00
+4,Fri,31,Lab results,1,0.00,0.00,0.00
+4,Fri,8,Payment,1,1.00,1.00,1.00
+4,Fri,9,Payment,1,0.00,0.00,0.00
+4,Fri,10,Payment,1,0.00,0.00,0.00
+4,Fri,11,Payment,1,0.00,0.00,0.00
+4,Fri,12,Payment,1,1.00,1.00,1.00
+4,Fri,13,Payment,1,1.00,1.00,1.00
+4,Fri,14,Payment,1,1.00,1.00,1.00
+4,Fri,15,Payment,1,1.00,1.00,1.00
+4,Fri,16,Payment,1,1.00,1.00,1.00
+4,Fri,17,Payment,1,1.00,1.00,1.00
+4,Fri,18,Payment,1,1.00,1.00,1.00
+4,Fri,19,Payment,1,1.00,1.00,1.00
+4,Fri,20,Payment,1,1.00,1.00,1.00
+4,Fri,21,Payment,1,1.00,1.00,1.00
+4,Fri,22,Payment,1,1.00,1.00,1.00
+4,Fri,23,Payment,1,1.00,1.00,1.00
+4,Fri,24,Payment,1,1.00,1.00,1.00
+4,Fri,25,Payment,1,1.00,1.00,1.00
+4,Fri,26,Payment,1,1.00,1.00,1.00
+4,Fri,27,Payment,1,1.00,1.00,1.00
+4,Fri,28,Payment,1,1.00,1.00,1.00
+4,Fri,29,Payment,1,1.00,1.00,1.00
+4,Fri,30,Payment,1,1.00,1.00,1.00
+4,Fri,31,Payment,1,1.00,1.00,1.00
+4,Fri,8,Pharmacy,1,2.00,2.00,2.00
+4,Fri,9,Pharmacy,1,2.00,2.00,2.00
+4,Fri,10,Pharmacy,1,2.00,2.00,2.00
+4,Fri,11,Pharmacy,1,2.00,2.00,2.00
+4,Fri,12,Pharmacy,1,2.00,2.00,2.00
+4,Fri,13,Pharmacy,1,2.00,2.00,2.00
+4,Fri,14,Pharmacy,1,1.00,1.00,1.00
+4,Fri,15,Pharmacy,1,1.00,1.00,1.00
+4,Fri,16,Pharmacy,1,1.00,1.00,1.00
+4,Fri,17,Pharmacy,1,2.00,2.00,2.00
+4,Fri,18,Pharmacy,1,2.00,2.00,2.00
+4,Fri,19,Pharmacy,1,2.00,2.00,2.00
+4,Fri,20,Pharmacy,1,0.00,0.00,0.00
+4,Fri,21,Pharmacy,1,0.00,0.00,0.00
+4,Fri,22,Pharmacy,1,0.00,0.00,0.00
+4,Fri,23,Pharmacy,1,0.00,0.00,0.00
+4,Fri,24,Pharmacy,1,0.00,0.00,0.00
+4,Fri,25,Pharmacy,1,0.00,0.00,0.00
+4,Fri,26,Pharmacy,1,0.00,0.00,0.00
+4,Fri,27,Pharmacy,1,0.00,0.00,0.00
+4,Fri,28,Pharmacy,1,0.00,0.00,0.00
+4,Fri,29,Pharmacy,1,0.00,0.00,0.00
+4,Fri,30,Pharmacy,1,0.00,0.00,0.00
+4,Fri,31,Pharmacy,1,0.00,0.00,0.00
+4,Fri,8,Ward,1,8.00,4.00,8.00
+4,Fri,9,Ward,1,8.00,4.00,8.00
+4,Fri,10,Ward,1,8.00,4.00,8.00
+4,Fri,11,Ward,1,8.00,3.00,7.00
+4,Fri,12,Ward,1,8.00,2.00,5.00
+4,Fri,13,Ward,1,8.00,2.00,5.00
+4,Fri,14,Ward,1,3.00,3.00,3.00
+4,Fri,15,Ward,1,3.00,3.00,3.00
+4,Fri,16,Ward,1,3.00,3.00,3.00
+4,Fri,17,Ward,1,3.00,3.00,3.00
+4,Fri,18,Ward,1,3.00,3.00,3.00
+4,Fri,19,Ward,1,3.00,3.00,3.00
+4,Fri,20,Ward,1,3.00,2.00,1.00
+4,Fri,21,Ward,1,3.00,2.00,1.00
+4,Fri,22,Ward,1,3.00,2.00,1.00
+4,Fri,23,Ward,1,3.00,2.00,1.00
+4,Fri,24,Ward,1,3.00,2.00,1.00
+4,Fri,25,Ward,1,2.00,1.00,1.00
+4,Fri,26,Ward,1,2.00,1.00,1.00
+4,Fri,27,Ward,1,2.00,1.00,1.00
+4,Fri,28,Ward,1,3.00,2.00,2.00
+4,Fri,29,Ward,1,3.00,2.00,2.00
+4,Fri,30,Ward,1,3.00,2.00,2.00
+4,Fri,31,Ward,1,3.00,2.00,2.00
+5,Sat,8,Records,2,2.00,2.00,2.00
+5,Sat,9,Records,2,2.00,2.00,2.00
+5,Sat,10,Records,2,2.00,2.00,2.00
+5,Sat,11,Records,2,2.00,2.00,2.00
+5,Sat,12,Records,2,2.00,2.00,2.00
+5,Sat,13,Records,1,2.00,2.00,2.00
+5,Sat,14,Records,1,2.00,2.00,2.00
+5,Sat,15,Records,1,2.00,2.00,2.00
+5,Sat,16,Records,1,2.00,2.00,2.00
+5,Sat,17,Records,1,2.00,2.00,2.00
+5,Sat,18,Records,1,2.00,2.00,2.00
+5,Sat,19,Records,1,2.00,2.00,2.00
+5,Sat,20,Records,1,0.00,0.00,0.00
+5,Sat,21,Records,1,0.00,0.00,0.00
+5,Sat,22,Records,1,0.00,0.00,0.00
+5,Sat,23,Records,1,0.00,0.00,0.00
+5,Sat,24,Records,1,0.00,0.00,0.00
+5,Sat,25,Records,1,0.00,0.00,0.00
+5,Sat,26,Records,1,0.00,0.00,0.00
+5,Sat,27,Records,1,0.00,0.00,0.00
+5,Sat,28,Records,1,0.00,0.00,0.00
+5,Sat,29,Records,1,0.00,0.00,0.00
+5,Sat,30,Records,1,0.00,0.00,0.00
+5,Sat,31,Records,1,0.00,0.00,0.00
+5,Sat,8,Vital check,3,3.00,3.00,5.00
+5,Sat,9,Vital check,3,3.00,3.00,6.00
+5,Sat,10,Vital check,3,3.00,3.00,6.00
+5,Sat,11,Vital check,3,3.00,3.00,6.00
+5,Sat,12,Vital check,3,3.00,4.00,3.00
+5,Sat,13,Vital check,2,3.00,4.00,3.00
+5,Sat,14,Vital check,2,2.60,2.00,2.60
+5,Sat,15,Vital check,2,2.60,2.00,2.60
+5,Sat,16,Vital check,2,2.60,2.00,4.60
+5,Sat,17,Vital check,2,2.60,2.00,4.60
+5,Sat,18,Vital check,1,2.60,2.00,4.60
+5,Sat,19,Vital check,1,2.60,2.00,4.60
+5,Sat,20,Vital check,1,1.00,1.00,1.00
+5,Sat,21,Vital check,1,1.00,1.00,1.00
+5,Sat,22,Vital check,1,1.00,1.00,1.00
+5,Sat,23,Vital check,1,1.00,1.00,1.00
+5,Sat,24,Vital check,1,1.00,1.00,1.00
+5,Sat,25,Vital check,1,1.00,1.00,1.00
+5,Sat,26,Vital check,1,1.00,1.00,1.00
+5,Sat,27,Vital check,1,1.00,1.00,1.00
+5,Sat,28,Vital check,1,1.00,1.00,1.00
+5,Sat,29,Vital check,1,1.00,1.00,1.00
+5,Sat,30,Vital check,1,1.00,1.00,1.00
+5,Sat,31,Vital check,1,1.00,1.00,1.00
+5,Sat,8,Consulting,4,5.00,4.00,4.00
+5,Sat,9,Consulting,6,4.50,4.00,2.00
+5,Sat,10,Consulting,6,4.50,4.00,2.00
+5,Sat,11,Consulting,5,4.50,4.00,2.00
+5,Sat,12,Consulting,5,5.00,5.00,6.00
+5,Sat,13,Consulting,5,5.00,5.00,6.00
+5,Sat,14,Consulting,5,6.00,5.00,6.00
+5,Sat,15,Consulting,4,6.00,5.00,6.00
+5,Sat,16,Consulting,4,5.00,4.00,4.00
+5,Sat,17,Consulting,3,5.00,4.00,4.00
+5,Sat,18,Consulting,3,5.00,4.00,4.00
+5,Sat,19,Consulting,3,6.00,4.00,5.00
+5,Sat,20,Consulting,2,4.80,2.80,4.30
+5,Sat,21,Consulting,1,4.80,2.80,4.30
+5,Sat,22,Consulting,1,4.80,2.80,4.30
+5,Sat,23,Consulting,1,4.80,2.80,4.30
+5,Sat,24,Consulting,1,4.80,2.80,4.30
+5,Sat,25,Consulting,1,4.80,2.80,4.30
+5,Sat,26,Consulting,1,4.80,2.80,4.30
+5,Sat,27,Consulting,1,4.80,2.80,4.30
+5,Sat,28,Consulting,1,4.80,2.80,4.30
+5,Sat,29,Consulting,1,3.80,2.80,3.30
+5,Sat,30,Consulting,1,3.80,2.80,3.30
+5,Sat,31,Consulting,1,3.80,2.80,3.30
+5,Sat,8,Lab,1,3.00,3.00,3.00
+5,Sat,9,Lab,2,3.00,3.00,3.00
+5,Sat,10,Lab,3,3.00,3.00,3.00
+5,Sat,11,Lab,2,3.00,3.00,3.00
+5,Sat,12,Lab,2,3.00,3.00,3.00
+5,Sat,13,Lab,2,3.00,3.00,3.00
+5,Sat,14,Lab,2,2.00,2.00,2.00
+5,Sat,15,Lab,2,2.00,2.00,2.00
+5,Sat,16,Lab,2,2.00,2.00,2.00
+5,Sat,17,Lab,1,2.00,2.00,2.00
+5,Sat,18,Lab,1,2.00,2.00,2.00
+5,Sat,19,Lab,1,2.00,2.00,2.00
+5,Sat,20,Lab,1,0.00,0.00,0.00
+5,Sat,21,Lab,1,0.00,0.00,0.00
+5,Sat,22,Lab,1,0.00,0.00,0.00
+5,Sat,23,Lab,1,0.00,0.00,0.00
+5,Sat,24,Lab,1,0.00,0.00,0.00
+5,Sat,25,Lab,1,0.00,0.00,0.00
+5,Sat,26,Lab,1,0.00,0.00,0.00
+5,Sat,27,Lab,1,0.00,0.00,0.00
+5,Sat,28,Lab,1,0.00,0.00,0.00
+5,Sat,29,Lab,1,0.00,0.00,0.00
+5,Sat,30,Lab,1,0.00,0.00,0.00
+5,Sat,31,Lab,1,0.00,0.00,0.00
+5,Sat,8,Lab results,1,2.00,2.00,2.00
+5,Sat,9,Lab results,1,2.00,2.00,2.00
+5,Sat,10,Lab results,1,2.00,2.00,2.00
+5,Sat,11,Lab results,1,2.00,2.00,2.00
+5,Sat,12,Lab results,1,2.00,2.00,2.00
+5,Sat,13,Lab results,1,2.00,2.00,2.00
+5,Sat,14,Lab results,1,1.00,1.00,1.00
+5,Sat,15,Lab results,1,1.00,1.00,1.00
+5,Sat,16,Lab results,1,1.00,1.00,1.00
+5,Sat,17,Lab results,1,1.00,1.00,1.00
+5,Sat,18,Lab results,1,1.00,1.00,1.00
+5,Sat,19,Lab results,1,1.00,1.00,1.00
+5,Sat,20,Lab results,1,0.00,0.00,0.00
+5,Sat,21,Lab results,1,0.00,0.00,0.00
+5,Sat,22,Lab results,1,0.00,0.00,0.00
+5,Sat,23,Lab results,1,0.00,0.00,0.00
+5,Sat,24,Lab results,1,0.00,0.00,0.00
+5,Sat,25,Lab results,1,0.00,0.00,0.00
+5,Sat,26,Lab results,1,0.00,0.00,0.00
+5,Sat,27,Lab results,1,0.00,0.00,0.00
+5,Sat,28,Lab results,1,0.00,0.00,0.00
+5,Sat,29,Lab results,1,0.00,0.00,0.00
+5,Sat,30,Lab results,1,0.00,0.00,0.00
+5,Sat,31,Lab results,1,0.00,0.00,0.00
+5,Sat,8,Payment,1,1.00,1.00,1.00
+5,Sat,9,Payment,1,1.00,1.00,1.00
+5,Sat,10,Payment,1,0.00,0.00,0.00
+5,Sat,11,Payment,1,0.00,0.00,0.00
+5,Sat,12,Payment,1,0.00,0.00,0.00
+5,Sat,13,Payment,1,1.00,1.00,1.00
+5,Sat,14,Payment,1,1.00,1.00,1.00
+5,Sat,15,Payment,1,1.00,1.00,1.00
+5,Sat,16,Payment,1,1.00,1.00,1.00
+5,Sat,17,Payment,1,1.00,1.00,1.00
+5,Sat,18,Payment,1,1.00,1.00,1.00
+5,Sat,19,Payment,1,1.00,1.00,1.00
+5,Sat,20,Payment,1,0.00,0.00,0.00
+5,Sat,21,Payment,1,0.00,0.00,0.00
+5,Sat,22,Payment,1,0.00,0.00,0.00
+5,Sat,23,Payment,1,0.00,0.00,0.00
+5,Sat,24,Payment,1,0.00,0.00,0.00
+5,Sat,25,Payment,1,0.00,0.00,0.00
+5,Sat,26,Payment,1,0.00,0.00,0.00
+5,Sat,27,Payment,1,0.00,0.00,0.00
+5,Sat,28,Payment,1,0.00,0.00,0.00
+5,Sat,29,Payment,1,0.00,0.00,0.00
+5,Sat,30,Payment,1,0.00,0.00,0.00
+5,Sat,31,Payment,1,0.00,0.00,0.00
+5,Sat,8,Pharmacy,1,2.00,2.00,2.00
+5,Sat,9,Pharmacy,1,2.00,2.00,2.00
+5,Sat,10,Pharmacy,1,2.00,2.00,2.00
+5,Sat,11,Pharmacy,1,2.00,2.00,2.00
+5,Sat,12,Pharmacy,1,2.00,2.00,2.00
+5,Sat,13,Pharmacy,1,2.00,2.00,2.00
+5,Sat,14,Pharmacy,1,2.00,2.00,2.00
+5,Sat,15,Pharmacy,1,2.00,2.00,2.00
+5,Sat,16,Pharmacy,1,2.00,2.00,2.00
+5,Sat,17,Pharmacy,1,2.00,2.00,2.00
+5,Sat,18,Pharmacy,1,2.00,2.00,2.00
+5,Sat,19,Pharmacy,1,2.00,2.00,2.00
+5,Sat,20,Pharmacy,1,1.00,1.00,1.00
+5,Sat,21,Pharmacy,1,1.00,1.00,1.00
+5,Sat,22,Pharmacy,1,1.00,1.00,1.00
+5,Sat,23,Pharmacy,1,1.00,1.00,1.00
+5,Sat,24,Pharmacy,1,1.00,1.00,1.00
+5,Sat,25,Pharmacy,1,1.00,1.00,1.00
+5,Sat,26,Pharmacy,1,1.00,1.00,1.00
+5,Sat,27,Pharmacy,1,1.00,1.00,1.00
+5,Sat,28,Pharmacy,1,1.00,1.00,1.00
+5,Sat,29,Pharmacy,1,1.00,1.00,1.00
+5,Sat,30,Pharmacy,1,1.00,1.00,1.00
+5,Sat,31,Pharmacy,1,1.00,1.00,1.00
+5,Sat,8,Ward,1,4.00,6.00,4.00
+5,Sat,9,Ward,1,4.00,5.00,5.00
+5,Sat,10,Ward,1,4.00,5.00,5.00
+5,Sat,11,Ward,1,5.00,6.00,6.00
+5,Sat,12,Ward,1,5.00,5.00,4.00
+5,Sat,13,Ward,1,5.00,5.00,4.00
+5,Sat,14,Ward,1,2.00,5.00,2.00
+5,Sat,15,Ward,1,2.00,5.00,2.00
+5,Sat,16,Ward,1,2.00,5.00,2.00
+5,Sat,17,Ward,1,2.00,5.00,2.00
+5,Sat,18,Ward,1,2.00,5.00,2.00
+5,Sat,19,Ward,1,2.00,6.00,2.00
+5,Sat,20,Ward,1,0.00,2.00,1.00
+5,Sat,21,Ward,1,0.00,2.00,1.00
+5,Sat,22,Ward,1,0.00,2.00,1.00
+5,Sat,23,Ward,1,0.00,2.00,1.00
+5,Sat,24,Ward,1,0.00,2.00,1.00
+5,Sat,25,Ward,1,0.00,2.00,1.00
+5,Sat,26,Ward,1,0.00,2.00,1.00
+5,Sat,27,Ward,1,0.00,2.00,1.00
+5,Sat,28,Ward,1,0.00,2.00,1.00
+5,Sat,29,Ward,1,0.00,1.00,1.00
+5,Sat,30,Ward,1,0.00,1.00,1.00
+5,Sat,31,Ward,1,0.00,1.00,1.00
+6,Sun,8,Records,2,2.00,2.00,2.00
+6,Sun,9,Records,2,2.00,2.00,2.00
+6,Sun,10,Records,2,1.00,1.00,1.00
+6,Sun,11,Records,2,1.00,1.00,1.00
+6,Sun,12,Records,2,1.00,1.00,1.00
+6,Sun,13,Records,2,2.00,2.00,2.00
+6,Sun,14,Records,2,1.00,1.00,1.00
+6,Sun,15,Records,2,1.00,1.00,1.00
+6,Sun,16,Records,1,1.00,1.00,1.00
+6,Sun,17,Records,1,1.00,1.00,1.00
+6,Sun,18,Records,1,1.00,1.00,1.00
+6,Sun,19,Records,1,1.00,1.00,1.00
+6,Sun,20,Records,1,0.00,0.00,0.00
+6,Sun,21,Records,1,0.00,0.00,0.00
+6,Sun,22,Records,1,0.00,0.00,0.00
+6,Sun,23,Records,1,0.00,0.00,0.00
+6,Sun,24,Records,1,0.00,0.00,0.00
+6,Sun,25,Records,1,0.00,0.00,0.00
+6,Sun,26,Records,1,0.00,0.00,0.00
+6,Sun,27,Records,1,0.00,0.00,0.00
+6,Sun,28,Records,1,0.00,0.00,0.00
+6,Sun,29,Records,1,0.00,0.00,0.00
+6,Sun,30,Records,1,0.00,0.00,0.00
+6,Sun,31,Records,1,0.00,0.00,0.00
+6,Sun,8,Vital check,4,3.00,5.00,5.00
+6,Sun,9,Vital check,4,3.00,4.00,6.00
+6,Sun,10,Vital check,4,3.00,4.00,6.00
+6,Sun,11,Vital check,4,3.00,4.00,6.00
+6,Sun,12,Vital check,4,3.00,5.00,5.00
+6,Sun,13,Vital check,3,3.00,5.00,5.00
+6,Sun,14,Vital check,3,1.00,3.00,1.60
+6,Sun,15,Vital check,3,1.00,3.00,1.60
+6,Sun,16,Vital check,2,1.00,2.00,1.60
+6,Sun,17,Vital check,2,1.00,2.00,1.60
+6,Sun,18,Vital check,2,1.00,2.00,1.60
+6,Sun,19,Vital check,1,1.00,2.00,1.00
+6,Sun,20,Vital check,1,1.00,1.00,1.00
+6,Sun,21,Vital check,1,1.00,1.00,1.00
+6,Sun,22,Vital check,1,1.00,1.00,1.00
+6,Sun,23,Vital check,1,1.00,1.00,1.00
+6,Sun,24,Vital check,1,1.00,1.00,1.00
+6,Sun,25,Vital check,1,1.00,1.00,1.00
+6,Sun,26,Vital check,1,1.00,1.00,1.00
+6,Sun,27,Vital check,1,1.00,1.00,1.00
+6,Sun,28,Vital check,1,1.00,1.00,1.00
+6,Sun,29,Vital check,1,1.00,1.00,1.00
+6,Sun,30,Vital check,1,1.00,1.00,1.00
+6,Sun,31,Vital check,1,1.00,1.00,1.00
+6,Sun,8,Consulting,5,5.00,4.00,4.00
+6,Sun,9,Consulting,8,4.50,4.00,2.00
+6,Sun,10,Consulting,8,4.50,4.00,2.00
+6,Sun,11,Consulting,7,4.50,4.00,2.00
+6,Sun,12,Consulting,7,5.00,4.00,4.00
+6,Sun,13,Consulting,7,5.00,4.00,4.00
+6,Sun,14,Consulting,7,5.30,4.80,5.80
+6,Sun,15,Consulting,6,5.30,4.80,5.80
+6,Sun,16,Consulting,5,5.30,5.30,5.80
+6,Sun,17,Consulting,5,5.30,5.30,5.80
+6,Sun,18,Consulting,4,5.30,5.30,5.80
+6,Sun,19,Consulting,3,5.30,5.30,5.80
+6,Sun,20,Consulting,2,2.00,3.00,4.00
+6,Sun,21,Consulting,1,2.00,3.00,4.00
+6,Sun,22,Consulting,1,2.00,3.00,4.00
+6,Sun,23,Consulting,1,2.00,3.00,4.00
+6,Sun,24,Consulting,1,1.50,3.00,3.50
+6,Sun,25,Consulting,1,1.50,3.00,3.50
+6,Sun,26,Consulting,1,1.50,3.00,3.50
+6,Sun,27,Consulting,1,2.00,3.00,4.00
+6,Sun,28,Consulting,1,2.00,3.00,4.00
+6,Sun,29,Consulting,1,2.00,3.00,4.00
+6,Sun,30,Consulting,1,2.00,3.00,4.00
+6,Sun,31,Consulting,1,2.00,3.00,4.00
+6,Sun,8,Lab,1,2.00,2.00,2.00
+6,Sun,9,Lab,3,2.00,2.00,2.00
+6,Sun,10,Lab,3,1.00,2.00,1.00
+6,Sun,11,Lab,3,1.00,2.00,1.00
+6,Sun,12,Lab,3,1.00,2.00,1.00
+6,Sun,13,Lab,3,2.00,2.00,2.00
+6,Sun,14,Lab,3,2.00,2.00,2.00
+6,Sun,15,Lab,2,2.00,2.00,2.00
+6,Sun,16,Lab,2,2.00,2.00,3.00
+6,Sun,17,Lab,2,2.00,2.00,3.00
+6,Sun,18,Lab,2,2.00,2.00,3.00
+6,Sun,19,Lab,1,2.00,2.00,3.00
+6,Sun,20,Lab,1,0.00,1.00,0.00
+6,Sun,21,Lab,1,0.00,1.00,0.00
+6,Sun,22,Lab,1,0.00,1.00,0.00
+6,Sun,23,Lab,1,0.00,1.00,0.00
+6,Sun,24,Lab,1,0.00,1.00,0.00
+6,Sun,25,Lab,1,0.00,1.00,0.00
+6,Sun,26,Lab,1,0.00,1.00,0.00
+6,Sun,27,Lab,1,0.00,1.00,0.00
+6,Sun,28,Lab,1,0.00,1.00,0.00
+6,Sun,29,Lab,1,0.00,1.00,0.00
+6,Sun,30,Lab,1,0.00,1.00,0.00
+6,Sun,31,Lab,1,0.00,1.00,0.00
+6,Sun,8,Lab results,1,1.00,1.00,1.00
+6,Sun,9,Lab results,1,1.00,1.00,1.00
+6,Sun,10,Lab results,1,1.00,0.00,1.00
+6,Sun,11,Lab results,1,1.00,0.00,1.00
+6,Sun,12,Lab results,2,1.00,0.00,1.00
+6,Sun,13,Lab results,2,1.00,1.00,1.00
+6,Sun,14,Lab results,2,2.00,2.00,2.00
+6,Sun,15,Lab results,2,2.00,2.00,2.00
+6,Sun,16,Lab results,2,2.00,2.00,1.00
+6,Sun,17,Lab results,2,2.00,2.00,1.00
+6,Sun,18,Lab results,2,2.00,2.00,1.00
+6,Sun,19,Lab results,2,2.00,2.00,1.00
+6,Sun,20,Lab results,1,1.00,0.00,1.00
+6,Sun,21,Lab results,1,1.00,0.00,1.00
+6,Sun,22,Lab results,1,1.00,0.00,1.00
+6,Sun,23,Lab results,1,1.00,0.00,1.00
+6,Sun,24,Lab results,1,1.00,0.00,1.00
+6,Sun,25,Lab results,1,1.00,0.00,1.00
+6,Sun,26,Lab results,1,1.00,0.00,1.00
+6,Sun,27,Lab results,1,1.00,0.00,1.00
+6,Sun,28,Lab results,1,1.00,0.00,1.00
+6,Sun,29,Lab results,1,1.00,0.00,1.00
+6,Sun,30,Lab results,1,1.00,0.00,1.00
+6,Sun,31,Lab results,1,1.00,0.00,1.00
+6,Sun,8,Payment,1,1.00,1.00,1.00
+6,Sun,9,Payment,1,1.00,1.00,1.00
+6,Sun,10,Payment,1,1.00,1.00,1.00
+6,Sun,11,Payment,1,1.00,1.00,1.00
+6,Sun,12,Payment,1,1.00,1.00,1.00
+6,Sun,13,Payment,1,1.00,1.00,1.00
+6,Sun,14,Payment,1,1.00,1.00,1.00
+6,Sun,15,Payment,1,1.00,1.00,1.00
+6,Sun,16,Payment,1,1.00,1.00,1.00
+6,Sun,17,Payment,1,1.00,1.00,1.00
+6,Sun,18,Payment,1,1.00,1.00,1.00
+6,Sun,19,Payment,1,1.00,1.00,1.00
+6,Sun,20,Payment,1,0.00,0.00,0.00
+6,Sun,21,Payment,1,0.00,0.00,0.00
+6,Sun,22,Payment,1,0.00,0.00,0.00
+6,Sun,23,Payment,1,0.00,0.00,0.00
+6,Sun,24,Payment,1,0.00,0.00,0.00
+6,Sun,25,Payment,1,0.00,0.00,0.00
+6,Sun,26,Payment,1,0.00,0.00,0.00
+6,Sun,27,Payment,1,0.00,0.00,0.00
+6,Sun,28,Payment,1,0.00,0.00,0.00
+6,Sun,29,Payment,1,0.00,0.00,0.00
+6,Sun,30,Payment,1,0.00,0.00,0.00
+6,Sun,31,Payment,1,0.00,0.00,0.00
+6,Sun,8,Pharmacy,1,1.00,1.00,1.00
+6,Sun,9,Pharmacy,2,1.00,1.00,1.00
+6,Sun,10,Pharmacy,2,1.00,1.00,1.00
+6,Sun,11,Pharmacy,2,1.00,1.00,1.00
+6,Sun,12,Pharmacy,2,1.00,1.00,1.00
+6,Sun,13,Pharmacy,2,1.00,1.00,1.00
+6,Sun,14,Pharmacy,2,1.00,1.00,1.00
+6,Sun,15,Pharmacy,2,1.00,1.00,1.00
+6,Sun,16,Pharmacy,1,1.00,1.00,1.00
+6,Sun,17,Pharmacy,1,1.00,1.00,1.00
+6,Sun,18,Pharmacy,1,1.00,1.00,1.00
+6,Sun,19,Pharmacy,1,1.00,1.00,1.00
+6,Sun,20,Pharmacy,1,1.00,1.00,1.00
+6,Sun,21,Pharmacy,1,1.00,1.00,1.00
+6,Sun,22,Pharmacy,1,1.00,1.00,1.00
+6,Sun,23,Pharmacy,1,1.00,1.00,1.00
+6,Sun,24,Pharmacy,1,1.00,1.00,1.00
+6,Sun,25,Pharmacy,1,1.00,1.00,1.00
+6,Sun,26,Pharmacy,1,1.00,1.00,1.00
+6,Sun,27,Pharmacy,1,1.00,1.00,1.00
+6,Sun,28,Pharmacy,1,1.00,1.00,1.00
+6,Sun,29,Pharmacy,1,1.00,1.00,1.00
+6,Sun,30,Pharmacy,1,1.00,1.00,1.00
+6,Sun,31,Pharmacy,1,1.00,1.00,1.00
+6,Sun,8,Ward,1,3.00,3.00,3.00
+6,Sun,9,Ward,2,3.00,3.00,4.00
+6,Sun,10,Ward,2,3.00,3.00,4.00
+6,Sun,11,Ward,2,3.00,3.00,4.00
+6,Sun,12,Ward,2,3.00,3.00,3.00
+6,Sun,13,Ward,2,3.00,3.00,3.00
+6,Sun,14,Ward,2,3.00,2.00,1.00
+6,Sun,15,Ward,2,3.00,2.00,1.00
+6,Sun,16,Ward,2,3.00,2.00,1.00
+6,Sun,17,Ward,1,3.00,2.00,1.00
+6,Sun,18,Ward,1,3.00,2.00,1.00
+6,Sun,19,Ward,1,3.00,2.00,2.00
+6,Sun,20,Ward,1,3.00,3.00,1.00
+6,Sun,21,Ward,1,3.00,3.00,1.00
+6,Sun,22,Ward,1,3.00,3.00,1.00
+6,Sun,23,Ward,1,3.00,3.00,1.00
+6,Sun,24,Ward,1,3.00,2.00,1.00
+6,Sun,25,Ward,1,3.00,2.00,1.00
+6,Sun,26,Ward,1,3.00,2.00,1.00
+6,Sun,27,Ward,1,3.00,3.00,1.00
+6,Sun,28,Ward,1,3.00,3.00,1.00
+6,Sun,29,Ward,1,3.00,3.00,1.00
+6,Sun,30,Ward,1,3.00,3.00,1.00
+6,Sun,31,Ward,1,3.00,3.00,1.00

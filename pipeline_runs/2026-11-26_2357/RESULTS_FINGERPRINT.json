@@ -1,0 +1,22 @@
+{
+ "phase4_sweep_results.csv": "1177e85ad4f86f51",
+ "results_paper1/coverage_comparison.csv": "a305fd23b4e9b27b",
+ "results_paper1/month1.json": "331b2a8be2f5564b",
+ "results_paper1/month2.json": "d8548902d4435856",
+ "results_paper1/month_patterns_m1.csv": "1b427c02fe0b6993",
+ "results_paper1/month_patterns_m2.csv": "5d6e4a5fc3264001",
+ "results_paper1/month_summary_m1.csv": "8378a91bac4ea89e",
+ "results_paper1/month_summary_m2.csv": "12bf2a2468f6b16e",
+ "results_paper1/roster_by_node.csv": "21026f0a236d68e3",
+ "results_paper1/roster_by_node_m1.csv": "ce7e9b0e5106ef2e",
+ "results_paper1/roster_by_node_m2.csv": "01047c963456c04e",
+ "results_paper1/roster_vs_requirement.csv": "7895220d9faa5234",
+ "results_paper1/roster_vs_requirement_m1.csv": "3ea2047bfa3b4935",
+ "results_paper1/roster_vs_requirement_m2.csv": "621c11e13596d7b7",
+ "results_paper1/sizing_comparison.csv": "963417c4c3827fc7",
+ "results_paper1/stages.csv": "bf1788f622940ee6",
+ "results_paper2/days.csv": "0858bc90ff939955",
+ "results_paper2/summary.csv": "67ec2dd6688c9315",
+ "week1_metrics.json": "05f987fc9f24bd98",
+ "week1_schedules.json": "d4ecd0166346b67c"
+}

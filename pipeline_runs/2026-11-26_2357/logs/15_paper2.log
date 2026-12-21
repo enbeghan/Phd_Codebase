@@ -1,0 +1,41 @@
+$ /home/nanachief/Downloads/PdD.code.fix/model_static_vs_redeploy/.modelrun/bin/python paper2_experiments.py --threads 8 --out /home/nanachief/Downloads/PdD.code.fix/model_static_vs_redeploy/model_static_vs_redeploy_latest_update/model_static_vs_redeploy.26.11.26/pipeline_runs/2026-11-26_2357/results_paper2
+
+master roster: FEASIBLE in 65 s, 85 workers
+day  0 vol x0.94   no surge | static 27/76 | replan_abs 24/60 | redeploy_M0 24/52 | redeploy_M2 24/54 | redeploy 24/54 | redeploy_free 24/58 | redeploy_wr8 24/54
+day  1 vol x1.34   no surge | static 32/204 | replan_abs 30/186 | redeploy_M0 21/249 | redeploy_M2 21/166 | redeploy 27/186 | redeploy_free 21/240 | redeploy_wr8 21/166
+day  2 vol x1.22   no surge | static 52/658 | replan_abs 52/651 | redeploy_M0 43/569 | redeploy_M2 45/583 | redeploy 52/634 | redeploy_free 48/599 | redeploy_wr8 43/577
+day  3 vol x1.06 surge x2.3 | static 34/368 | replan_abs 29/142 | redeploy_M0 17/120 | redeploy_M2 21/121 | redeploy 21/121 | redeploy_free 25/135 | redeploy_wr8 18/120
+day  4 vol x0.80 surge x1.9 | static 69/787 | replan_abs 66/783 | redeploy_M0 61/804 | redeploy_M2 59/782 | redeploy 59/782 | redeploy_free 59/802 | redeploy_wr8 59/782
+day  5 vol x0.86   no surge | static 46/2164 | replan_abs 38/1425 | redeploy_M0 32/1422 | redeploy_M2 35/1419 | redeploy 37/1419 | redeploy_free 37/1409 | redeploy_wr8 32/1419
+day  6 vol x1.24   no surge | static 88/1953 | replan_abs 81/1872 | redeploy_M0 70/1918 | redeploy_M2 74/1958 | redeploy 77/1977 | redeploy_free 77/1976 | redeploy_wr8 72/1938
+day  7 vol x1.07   no surge | static 30/137 | replan_abs 24/124 | redeploy_M0 23/120 | redeploy_M2 28/147 | redeploy 28/147 | redeploy_free 28/147 | redeploy_wr8 22/120
+day  8 vol x1.27 surge x2.4 | static 94/2363 | replan_abs 83/1398 | redeploy_M0 74/977 | redeploy_M2 74/965 | redeploy 74/974 | redeploy_free 74/1079 | redeploy_wr8 72/917
+day  9 vol x1.09   no surge | static 66/892 | replan_abs 57/501 | redeploy_M0 48/486 | redeploy_M2 52/492 | redeploy 54/500 | redeploy_free 54/503 | redeploy_wr8 50/489
+day 10 vol x1.33   no surge | static 60/630 | replan_abs 62/655 | redeploy_M0 54/567 | redeploy_M2 59/653 | redeploy 60/701 | redeploy_free 60/1015 | redeploy_wr8 56/604
+day 11 vol x0.98 surge x2.3 | static 66/650 | replan_abs 64/649 | redeploy_M0 60/637 | redeploy_M2 60/632 | redeploy 58/632 | redeploy_free 64/643 | redeploy_wr8 58/632
+day 12 vol x1.01 surge x2.3 | static 112/2429 | replan_abs 111/2418 | redeploy_M0 106/2485 | redeploy_M2 109/2607 | redeploy 107/2607 | redeploy_free 115/2635 | redeploy_wr8 104/2548
+day 13 vol x0.88   no surge | static 36/763 | replan_abs 32/746 | redeploy_M0 32/745 | redeploy_M2 34/749 | redeploy 34/749 | redeploy_free 38/792 | redeploy_wr8 32/747
+day 14 vol x0.96 surge x1.6 | static 48/252 | replan_abs 46/242 | redeploy_M0 41/232 | redeploy_M2 40/241 | redeploy 40/241 | redeploy_free 40/241 | redeploy_wr8 40/241
+day 15 vol x1.26   no surge | static 40/621 | replan_abs 40/676 | redeploy_M0 34/827 | redeploy_M2 32/638 | redeploy 37/640 | redeploy_free 37/1177 | redeploy_wr8 32/638
+day 16 vol x1.16 surge x1.6 | static 85/1121 | replan_abs 93/1173 | redeploy_M0 88/1110 | redeploy_M2 92/1191 | redeploy 90/1182 | redeploy_free 92/1356 | redeploy_wr8 88/1136
+day 17 vol x0.91 surge x1.7 | static 54/555 | replan_abs 52/484 | redeploy_M0 44/473 | redeploy_M2 45/476 | redeploy 45/476 | redeploy_free 51/519 | redeploy_wr8 42/472
+day 18 vol x1.31 surge x1.7 | static 87/720 | replan_abs 85/594 | redeploy_M0 70/476 | redeploy_M2 74/528 | redeploy 73/510 | redeploy_free 71/485 | redeploy_wr8 68/479
+day 19 vol x1.13 surge x1.9 | static 74/807 | replan_abs 66/738 | redeploy_M0 58/755 | redeploy_M2 60/715 | redeploy 62/733 | redeploy_free 62/805 | redeploy_wr8 58/687
+day 20 vol x0.90 surge x1.5 | static 50/415 | replan_abs 39/299 | redeploy_M0 35/187 | redeploy_M2 34/307 | redeploy 34/307 | redeploy_free 34/159 | redeploy_wr8 34/307
+day 21 vol x1.17 surge x2.2 | static 112/2894 | replan_abs 119/2464 | redeploy_M0 102/2034 | redeploy_M2 102/2216 | redeploy 103/2279 | redeploy_free 103/2102 | redeploy_wr8 100/2043
+day 22 vol x1.36   no surge | static 35/661 | replan_abs 36/625 | redeploy_M0 16/391 | redeploy_M2 22/434 | redeploy 28/528 | redeploy_free 28/520 | redeploy_wr8 19/408
+day 23 vol x1.03   no surge | static 48/132 | replan_abs 41/127 | redeploy_M0 39/123 | redeploy_M2 40/117 | redeploy 40/117 | redeploy_free 40/117 | redeploy_wr8 38/115
+day 24 vol x0.83 surge x2.1 | static 72/230 | replan_abs 70/229 | redeploy_M0 59/220 | redeploy_M2 60/228 | redeploy 61/233 | redeploy_free 63/258 | redeploy_wr8 59/220
+day 25 vol x1.11 surge x2.5 | static 170/2462 | replan_abs 170/2462 | redeploy_M0 148/926 | redeploy_M2 154/1076 | redeploy 153/1043 | redeploy_free 153/1043 | redeploy_wr8 148/919
+day 26 vol x1.21   no surge | static 117/858 | replan_abs 113/508 | redeploy_M0 104/434 | redeploy_M2 108/457 | redeploy 108/457 | redeploy_free 108/454 | redeploy_wr8 104/439
+day 27 vol x1.39   no surge | static 136/891 | replan_abs 128/541 | redeploy_M0 108/498 | redeploy_M2 113/515 | redeploy 115/536 | redeploy_free 115/536 | redeploy_wr8 110/504
+PAPER 2 BASE CASE (28 days solved under every policy)
+
+  policy=static  days=28  shortfall=69.3  queue_hours=953.0  wait_min=8.61  met_pct=60.9  saturated=21.6  moves=0.0  deviation=0.0  wr_short=6.32  mc_short=1.93  days_wr_met=3
+  policy=replan_abs  days=28  shortfall=66.1  queue_hours=813.0  wait_min=9.04  met_pct=63.7  saturated=19.8  moves=5.6  deviation=11.0  wr_short=6.57  mc_short=1.93  days_wr_met=2
+  policy=redeploy_M0  days=28  shortfall=57.6  queue_hours=708.0  wait_min=7.38  met_pct=74.5  saturated=15.9  moves=0.0  deviation=33.7  wr_short=12.0  mc_short=1.93  days_wr_met=0
+  policy=redeploy_M2  days=28  shortfall=59.7  queue_hours=731.0  wait_min=7.42  met_pct=73.2  saturated=16.6  moves=7.3  deviation=23.8  wr_short=6.82  mc_short=1.93  days_wr_met=0
+  policy=redeploy  days=28  shortfall=60.8  queue_hours=742.0  wait_min=7.25  met_pct=72.6  saturated=16.9  moves=7.8  deviation=21.6  wr_short=5.82  mc_short=1.93  days_wr_met=2
+  policy=redeploy_free  days=28  shortfall=61.5  queue_hours=779.0  wait_min=7.0  met_pct=72.4  saturated=17.2  moves=5.8  deviation=149.1  wr_short=5.46  mc_short=1.93  days_wr_met=1
+  policy=redeploy_wr8  days=28  shortfall=57.3  queue_hours=704.0  wait_min=7.54  met_pct=75.1  saturated=15.9  moves=7.0  deviation=24.0  wr_short=8.21  mc_short=1.93  days_wr_met=0
+done in 9.6 min -> /home/nanachief/Downloads/PdD.code.fix/model_static_vs_redeploy/model_static_vs_redeploy_latest_update/model_static_vs_redeploy.26.11.26/pipeline_runs/2026-11-26_2357/results_paper2

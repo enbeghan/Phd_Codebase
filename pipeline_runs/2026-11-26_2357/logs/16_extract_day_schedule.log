@@ -1,0 +1,11 @@
+$ /home/nanachief/Downloads/PdD.code.fix/model_static_vs_redeploy/.modelrun/bin/python extract_day_schedule.py --threads 8 --out /home/nanachief/Downloads/PdD.code.fix/model_static_vs_redeploy/model_static_vs_redeploy_latest_update/model_static_vs_redeploy.26.11.26/pipeline_runs/2026-11-26_2357/week1_schedules.json --days 0 1 2 3 4 5 6
+
+master roster FEASIBLE in 64s; 85 workers
+day 0: vol x0.94 surge 1.00 hours () | whole 2 mid 14 | shortfall static 27.0 redeploy 23.5 | moves 6
+day 1: vol x1.34 surge 1.00 hours () | whole 4 mid 7 | shortfall static 32.0 redeploy 27.0 | moves 9
+day 2: vol x1.22 surge 1.00 hours () | whole 8 mid 5 | shortfall static 52.0 redeploy 52.0 | moves 10
+day 3: vol x1.06 surge 2.29 hours (9, 10, 11) | whole 4 mid 6 | shortfall static 34.5 redeploy 21.0 | moves 6
+day 4: vol x0.80 surge 1.88 hours (3, 4, 5) | whole 1 mid 7 | shortfall static 69.0 redeploy 59.0 | moves 4
+day 5: vol x0.86 surge 1.00 hours () | whole 4 mid 5 | shortfall static 46.0 redeploy 37.0 | moves 6
+day 6: vol x1.24 surge 1.00 hours () | whole 3 mid 5 | shortfall static 87.5 redeploy 77.0 | moves 8
+done in 1.6 min

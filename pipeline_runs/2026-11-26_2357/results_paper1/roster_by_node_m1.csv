@@ -1,0 +1,9 @@
+node,shortfall_M,shortfall_A,shortfall_N,required_per_day
+Records,18.0,2.0,48.0,31
+VitalCheck,0.0,0.0,0.0,41
+Consulting,0.0,0.0,0.0,71
+Lab,65.0,20.0,48.0,37
+LabResults,42.0,42.0,120.0,29
+Payment,6.0,0.0,72.0,24
+Pharmacy,30.0,23.0,96.0,29
+Ward,0.0,0.0,0.0,28

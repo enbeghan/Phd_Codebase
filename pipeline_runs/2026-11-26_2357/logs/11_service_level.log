@@ -1,0 +1,33 @@
+$ /home/nanachief/Downloads/PdD.code.fix/model_static_vs_redeploy/.modelrun/bin/python service_level.py
+
+=== Closing the loop: what wait did the roster actually deliver? ===
+scenario: 110 patients/day, target 30 min, 85 staff
+
+requirement  : 193 effective-server-hours
+delivered    : 248.5
+shortfall    : 0.0  <- what the thesis currently reports
+
+ACHIEVED SERVICE LEVEL  <- what patients actually experienced
+  target mean wait          : 30 min
+  achieved mean wait        : 6.9 min (patient-weighted, stable station-hours)
+  patients meeting target   : 100.0%
+  patients in overwhelmed hours: 0.0% (0 station-hours saturated or not settling within the day)
+
+  station         mean wait  target met  saturated hrs
+  Records              2.5m        100%              0
+  Vital check         16.0m        100%              0
+  Consulting           9.5m        100%              0
+  Lab                  5.3m        100%              0
+  Lab results          1.5m        100%              0
+  Payment              2.3m        100%              0
+  Pharmacy             1.3m        100%              0
+  Ward                 1.3m        100%              0
+
+--- interpretation ---
+  The shortfall figure counts unmet CAPACITY.  The service level counts
+  what that meant for PATIENTS.  They are not proportional: because the
+  waiting time is convex in the server count, a station just below its
+  requirement degrades gently, while one at the stability edge does not
+  degrade at all -- it saturates, and the queue grows without bound.
+  Reporting both is what closes the loop between the queueing model and
+  the roster it produced.

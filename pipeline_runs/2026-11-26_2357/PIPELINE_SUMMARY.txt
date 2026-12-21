@@ -1,0 +1,30 @@
+PIPELINE SUMMARY
+======================================================================
+run folder : /home/nanachief/Downloads/PdD.code.fix/model_static_vs_redeploy/model_static_vs_redeploy_latest_update/model_static_vs_redeploy.26.11.26/pipeline_runs/2026-11-26_2357
+started    : 2026-11-26_2357
+total time : 618.1 min
+mode       : full
+
+  checks   model_schema             ok                       0 s   logs/01_model_schema.log
+  checks   scenario                 ok                       0 s   logs/02_scenario.log
+  checks   staff_roles              ok                       0 s   logs/03_staff_roles.log
+  phase1   queueing_planner         ok                       0 s   logs/04_queueing_planner.log
+  phase1   validate_steady_state    ok                      22 s   logs/05_validate_steady_state.log
+  phase1   validate_priority        ok                       4 s   logs/06_validate_priority.log
+  phase1   validate_delays          ok                       0 s   logs/07_validate_delays.log
+  phase2   roster                   ok                      37 s   logs/08_roster.log
+  phase3   phase3_orchestrator      ok                   2.7 min   logs/09_phase3_orchestrator.log
+  phase3   phase3_queue             ok                   3.1 min   logs/10_phase3_queue.log
+  phase3   service_level            ok                      10 s   logs/11_service_level.log
+  phase4   phase4_sweep             ok                 453.2 min   logs/12_phase4_sweep.log
+  phase5   phase5_prcc              ok                       1 s   logs/13_phase5_prcc.log
+  paper1   paper1 (run_all)         ok                 146.5 min   logs/14_paper1.log
+  paper2   paper2 (base case)       ok                   9.6 min   logs/15_paper2.log
+  schedule extract_day_schedule     ok                   1.6 min   logs/16_extract_day_schedule.log
+  schedule day_metrics              ok                       1 s   logs/17_day_metrics.log
+  schedule make_day_tables          ok                       0 s   logs/18_make_day_tables.log
+
+18 of 18 scripts passed.
+Paper 1 figures : results_paper1/SUMMARY.txt
+Paper 2 base case: results_paper2/summary.txt
+Phase 4 sweep   : phase4_sweep_results.csv

@@ -1,0 +1,10 @@
+lag_min,sizing,server_hours,server_hours_operating,backlog_patient_hours_mean,backlog_patient_hours_p90,consult_peak_hour,labresults_peak_hour
+10,same_hour,294,198,31.4,58.0,0,0
+10,daily_total,288,192,65.4,117.1,0,0
+10,delayed,290,193,24.7,46.0,1,4
+30,same_hour,294,198,53.5,101.1,0,0
+30,daily_total,288,192,56.4,101.1,0,0
+30,delayed,279,180,21.9,42.0,1,6
+60,same_hour,294,198,99.6,174.0,0,0
+60,daily_total,288,192,61.3,106.1,0,0
+60,delayed,276,171,16.7,32.0,2,9

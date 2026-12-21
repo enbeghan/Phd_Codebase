@@ -1,0 +1,66 @@
+$ /home/nanachief/Downloads/PdD.code.fix/model_static_vs_redeploy/.modelrun/bin/python phase3_queue.py
+
+=== Phase 3 (queue domain) : STATIC vs REDEPLOYED ===
+mean volume 110/day | surge p=60% x1.5-2.5 | score = queue-hours of backlog
+
+  day  0 | vol x0.94 | no surge  | queue-hours  static     76  redeployed     58 | wait   6.3m ->   5.9m | moves   4
+  day  1 | vol x1.34 | no surge  | queue-hours  static    204  redeployed    240 | wait   6.9m ->   6.2m | moves   5
+  day  2 | vol x1.22 | no surge  | queue-hours  static    658  redeployed    599 | wait   6.1m ->   7.0m | moves   7
+  day  3 | vol x1.06 | surge x2.3 | queue-hours  static    368  redeployed    135 | wait  10.1m ->   7.8m | moves   4
+  day  4 | vol x0.80 | surge x1.9 | queue-hours  static    787  redeployed    802 | wait   7.0m ->   6.0m | moves   2
+  day  5 | vol x0.86 | no surge  | queue-hours  static   2164  redeployed   1409 | wait   5.3m ->   6.8m | moves   5
+  day  6 | vol x1.24 | no surge  | queue-hours  static   1953  redeployed   1976 | wait   9.6m ->   7.3m | moves   6
+  day  7 | vol x1.07 | no surge  | queue-hours  static    137  redeployed    147 | wait  16.0m ->   8.7m | moves   3
+  day  8 | vol x1.27 | surge x2.4 | queue-hours  static   2363  redeployed   1079 | wait   8.7m ->   5.8m | moves   6
+  day  9 | vol x1.09 | no surge  | queue-hours  static    892  redeployed    503 | wait   6.2m ->   4.9m | moves   7
+  day 10 | vol x1.33 | no surge  | queue-hours  static    630  redeployed   1015 | wait   9.4m ->   9.6m | moves   7
+  day 11 | vol x0.98 | surge x2.3 | queue-hours  static    650  redeployed    643 | wait  10.2m ->   8.3m | moves   8
+  day 12 | vol x1.01 | surge x2.3 | queue-hours  static   2429  redeployed   2635 | wait  15.9m ->   9.4m | moves   5
+  day 13 | vol x0.88 | no surge  | queue-hours  static    763  redeployed    792 | wait  10.6m ->   7.8m | moves   3
+  day 14 | vol x0.96 | surge x1.6 | queue-hours  static    252  redeployed    241 | wait  11.3m ->  10.9m | moves   4
+  day 15 | vol x1.26 | no surge  | queue-hours  static    621  redeployed   1177 | wait   7.7m ->   5.9m | moves   8
+  day 16 | vol x1.16 | surge x1.6 | queue-hours  static   1121  redeployed   1356 | wait   6.4m ->   5.9m | moves   7
+  day 17 | vol x0.91 | surge x1.7 | queue-hours  static    555  redeployed    519 | wait   5.4m ->   4.5m | moves   8
+  day 18 | vol x1.31 | surge x1.7 | queue-hours  static    720  redeployed    485 | wait   8.1m ->   6.7m | moves  10
+  day 19 | vol x1.13 | surge x1.9 | queue-hours  static    807  redeployed    805 | wait   8.7m ->   5.1m | moves   4
+  day 20 | vol x0.90 | surge x1.5 | queue-hours  static    415  redeployed    159 | wait   4.5m ->   4.1m | moves   3
+  day 21 | vol x1.17 | surge x2.2 | queue-hours  static   2894  redeployed   2102 | wait  19.8m ->  14.0m | moves   8
+  day 22 | vol x1.36 | no surge  | queue-hours  static    661  redeployed    520 | wait   7.3m ->   8.6m | moves   8
+  day 23 | vol x1.03 | no surge  | queue-hours  static    132  redeployed    117 | wait   7.2m ->   7.8m | moves   5
+  day 24 | vol x0.83 | surge x2.1 | queue-hours  static    230  redeployed    258 | wait   5.0m ->   5.5m | moves   7
+  day 25 | vol x1.11 | surge x2.5 | queue-hours  static   2462  redeployed   1043 | wait   7.1m ->   5.2m | moves   6
+  day 26 | vol x1.21 | no surge  | queue-hours  static    858  redeployed    454 | wait   4.9m ->   3.2m | moves   4
+  day 27 | vol x1.39 | no surge  | queue-hours  static    891  redeployed    536 | wait   9.5m ->   7.2m | moves   7
+
+=== mean queue-hours across realised days ===
+  evaluated days              : 28 (14 with a surge, mean 3.1 absent/day)
+  STATIC     (committed plan) :     953
+  REDEPLOYED (re-planned day) :     779   (18% below static)
+  backlog avoided             :     175 queue-hours/day, at 5.8 moves/day
+
+  --- achieved service level (closed loop) ---
+  mean wait, STATIC           :    8.6 min (61% of patients within target)
+  mean wait, REDEPLOYED       :    7.0 min (72% within target)
+  waiting time saved          :    1.6 min/patient
+  saturated station-hours     : 21.6 -> 17.2 per day
+  operational targets met     : ward rounds 1/28 | min-Consulting 22/28
+
+  remaining backlog by node under REDEPLOYED (queue-hours/day):
+     Records         192.1
+     Vital check       7.3
+     Consulting      208.1
+     Lab             163.6
+     Lab results      57.8
+     Payment          76.6
+     Pharmacy         72.3
+     Ward              1.0
+  -> bottleneck: Consulting (208.1 queue-hours/day)
+
+--- interpretation ---
+  'Queue-hours' = patient-hours of backlog summed over the day (lower is
+  better); arrivals are NHPP, service exponential (Poisson completions).
+  STATIC follows the committed hourly plan, including routine ward rounds,
+  and makes no reaction to the realised day.  REDEPLOYED keeps the same
+  staff on the same shifts and only re-optimises where they stand, hour by
+  hour, against the day as it actually turns out.  The gap between them is
+  the value of RE-PLANNING -- no extra staff, no shift changes.

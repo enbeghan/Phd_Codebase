@@ -1,0 +1,21 @@
+$ /home/nanachief/Downloads/PdD.code.fix/model_static_vs_redeploy/.modelrun/bin/python model_schema.py
+
+nodes: Records, Vital check, Consulting, Lab, Lab results, Payment, Pharmacy, Ward 
+
+eligibility a[role, node]  (1 = may serve):
+             Recor  Vital  Consu    Lab  LabRe  Payme  Pharm   Ward
+Clerk            1      0      0      0      0      0      0      0
+Nurse            0      1      1      0      0      0      0      1
+Doctor           0      0      1      0      0      0      0      1
+LabTech          0      0      0      1      1      0      0      0
+Cashier          0      0      0      0      0      1      0      0
+Pharmacist       0      0      0      0      0      0      1      0
+
+productivity q[role, node]  (share of a full server):
+             Recor  Vital  Consu    Lab  LabRe  Payme  Pharm   Ward
+Clerk         1.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00
+Nurse         0.00   1.00   0.50   0.00   0.00   0.00   0.00   1.00
+Doctor        0.00   0.00   1.00   0.00   0.00   0.00   0.00   1.00
+LabTech       0.00   0.00   0.00   1.00   1.00   0.00   0.00   0.00
+Cashier       0.00   0.00   0.00   0.00   0.00   1.00   0.00   0.00
+Pharmacist    0.00   0.00   0.00   0.00   0.00   0.00   1.00   0.00

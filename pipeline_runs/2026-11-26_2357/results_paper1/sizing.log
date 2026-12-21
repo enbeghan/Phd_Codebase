@@ -1,0 +1,9 @@
+[E1] {'lag_min': 10, 'sizing': 'same_hour', 'server_hours': 294, 'server_hours_operating': 198, 'backlog_patient_hours_mean': 31.4, 'backlog_patient_hours_p90': 58.0, 'consult_peak_hour': 0, 'labresults_peak_hour': 0}
+[E1] {'lag_min': 10, 'sizing': 'daily_total', 'server_hours': 288, 'server_hours_operating': 192, 'backlog_patient_hours_mean': 65.4, 'backlog_patient_hours_p90': 117.1, 'consult_peak_hour': 0, 'labresults_peak_hour': 0}
+[E1] {'lag_min': 10, 'sizing': 'delayed', 'server_hours': 290, 'server_hours_operating': 193, 'backlog_patient_hours_mean': 24.7, 'backlog_patient_hours_p90': 46.0, 'consult_peak_hour': 1, 'labresults_peak_hour': 4}
+[E1] {'lag_min': 30, 'sizing': 'same_hour', 'server_hours': 294, 'server_hours_operating': 198, 'backlog_patient_hours_mean': 53.5, 'backlog_patient_hours_p90': 101.1, 'consult_peak_hour': 0, 'labresults_peak_hour': 0}
+[E1] {'lag_min': 30, 'sizing': 'daily_total', 'server_hours': 288, 'server_hours_operating': 192, 'backlog_patient_hours_mean': 56.4, 'backlog_patient_hours_p90': 101.1, 'consult_peak_hour': 0, 'labresults_peak_hour': 0}
+[E1] {'lag_min': 30, 'sizing': 'delayed', 'server_hours': 279, 'server_hours_operating': 180, 'backlog_patient_hours_mean': 21.9, 'backlog_patient_hours_p90': 42.0, 'consult_peak_hour': 1, 'labresults_peak_hour': 6}
+[E1] {'lag_min': 60, 'sizing': 'same_hour', 'server_hours': 294, 'server_hours_operating': 198, 'backlog_patient_hours_mean': 99.6, 'backlog_patient_hours_p90': 174.0, 'consult_peak_hour': 0, 'labresults_peak_hour': 0}
+[E1] {'lag_min': 60, 'sizing': 'daily_total', 'server_hours': 288, 'server_hours_operating': 192, 'backlog_patient_hours_mean': 61.3, 'backlog_patient_hours_p90': 106.1, 'consult_peak_hour': 0, 'labresults_peak_hour': 0}
+[E1] {'lag_min': 60, 'sizing': 'delayed', 'server_hours': 276, 'server_hours_operating': 171, 'backlog_patient_hours_mean': 16.7, 'backlog_patient_hours_p90': 32.0, 'consult_peak_hour': 2, 'labresults_peak_hour': 9}

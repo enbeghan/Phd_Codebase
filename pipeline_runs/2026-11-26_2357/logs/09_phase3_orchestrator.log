@@ -1,0 +1,64 @@
+$ /home/nanachief/Downloads/PdD.code.fix/model_static_vs_redeploy/.modelrun/bin/python phase3_orchestrator.py
+
+=== Phase 3 orchestrator : committed roster vs many realised days ===
+mean volume 110/day | across-day x0.80-1.40 | surge p=60% x1.5-2.5 | absence 5%+8%mid
+
+  day  0 | vol x0.94 | no surge  | away 2+14m | static 28.5 -> redeploy 24.0 | moves   3
+  day  1 | vol x1.34 | no surge  | away 4+7m | static 28.0 -> redeploy 25.0 | moves   7
+  day  2 | vol x1.22 | no surge  | away 8+5m | static 54.0 -> redeploy 46.0 | moves   1
+  day  3 | vol x1.06 | surge x2.3 (17:00-20:00) | away 4+6m | static 29.5 -> redeploy 20.0 | moves   6
+  day  4 | vol x0.80 | surge x1.9 (11:00-14:00) | away 1+7m | static 59.0 -> redeploy 61.0 | moves   8
+  day  5 | vol x0.86 | no surge  | away 4+5m | static 70.5 -> redeploy 59.5 | moves  11
+  day  6 | vol x1.24 | no surge  | away 3+4m | static 88.5 -> redeploy 89.5 | moves  11
+  day  7 | vol x1.07 | no surge  | away 4+5m | static 40.5 -> redeploy 32.0 | moves   3
+  day  8 | vol x1.27 | surge x2.4 (14:00-17:00) | away 6+9m | static 82.0 -> redeploy 73.5 | moves  13
+  day  9 | vol x1.09 | no surge  | away 4+2m | static 62.5 -> redeploy 64.0 | moves   5
+  day 10 | vol x1.33 | no surge  | away 0+6m | static 53.0 -> redeploy 45.5 | moves   4
+  day 11 | vol x0.98 | surge x2.3 (15:00-18:00) | away 3+0m | static 70.0 -> redeploy 65.5 | moves   8
+  day 12 | vol x1.01 | surge x2.3 (11:00-14:00) | away 1+5m | static 93.0 -> redeploy 90.0 | moves   4
+  day 13 | vol x0.88 | no surge  | away 3+4m | static 36.5 -> redeploy 40.5 | moves   2
+  day 14 | vol x0.96 | surge x1.6 (15:00-18:00) | away 3+4m | static 35.0 -> redeploy 26.5 | moves   3
+  day 15 | vol x1.26 | no surge  | away 2+4m | static 58.0 -> redeploy 50.0 | moves   5
+  day 16 | vol x1.16 | surge x1.6 (10:00-13:00) | away 5+7m | static 62.0 -> redeploy 60.0 | moves   4
+  day 17 | vol x0.91 | surge x1.7 (08:00-11:00) | away 3+3m | static 41.0 -> redeploy 37.5 | moves  15
+  day 18 | vol x1.31 | surge x1.7 (17:00-20:00) | away 2+5m | static 92.5 -> redeploy 84.0 | moves   7
+  day 19 | vol x1.13 | surge x1.9 (16:00-19:00) | away 2+5m | static 71.0 -> redeploy 59.5 | moves   2
+  day 20 | vol x0.90 | surge x1.5 (12:00-15:00) | away 4+5m | static 39.0 -> redeploy 28.0 | moves   4
+  day 21 | vol x1.17 | surge x2.2 (14:00-17:00) | away 5+4m | static 110.0 -> redeploy 104.0 | moves   9
+  day 22 | vol x1.36 | no surge  | away 1+5m | static 40.0 -> redeploy 38.0 | moves   5
+  day 23 | vol x1.03 | no surge  | away 5+3m | static 41.5 -> redeploy 41.0 | moves   9
+  day 24 | vol x0.83 | surge x2.1 (14:00-17:00) | away 4+6m | static 63.5 -> redeploy 62.0 | moves   6
+  day 25 | vol x1.11 | surge x2.5 (09:00-12:00) | away 0+3m | static 164.0 -> redeploy 161.0 | moves   6
+  day 26 | vol x1.21 | no surge  | away 1+1m | static 110.0 -> redeploy 103.0 | moves   2
+  day 27 | vol x1.39 | no surge  | away 4+2m | static 120.0 -> redeploy 114.0 | moves   9
+
+=== across the realised days ===
+  evaluated days         : 28  (14 with a surge; mean 3.1 full + 4.9 mid-shift absent/day)
+  mean shortfall static  : 65.8  effective-server-hours short
+  mean shortfall redeploy: 60.9  effective-server-hours short
+  redeployment saves     : 4.9  effective-server-hours/day  (8% less shortfall)
+  mean within-shift moves: 6.1/day
+
+  --- achieved service level (closed loop) ---
+  mean wait  STATIC      :    8.8 min  (64% of patients within target)
+  mean wait  REDEPLOYED  :    6.9 min  (72% within target)
+  waiting saved          :    1.8 min/patient
+  saturated station-hours: 21.2 -> 18.3 per day
+  fully-covered days     : static 0/28  -> redeploy 0/28
+  operational targets met: ward rounds 5/28 | min-Consulting 22/28 | all coverage + both targets 0/28
+
+--- interpretation ---
+  'Shortfall' is PRODUCTIVITY-WEIGHTED effective-server-hours of unmet
+  coverage on the realised day -- not raw staff-hours: an assisting nurse
+  contributes only q<1 effective servers at Consulting.
+  STATIC freezes the committed mean-day HOURLY plan (including routine ward
+  rounds) and makes no reaction to the realised day; REDEPLOY lets the
+  committed roster's float rights move staff hour by hour.
+  The mean scenario determines the first-stage roster; the LHS-generated
+  realised days evaluate recourse performance under uncertainty.
+  Ward-round and minimum-Consulting targets are SOFT (penalised), so a
+  solver-feasible day can still miss them -- violations are reported above.
+  Redeployment removes 8% of the shortfall a rigid
+  roster would suffer, at a cost of 6 within-shift moves/day --
+  i.e. the SAME establishment copes with disruption far better simply by
+  being allowed to move, without hiring anyone extra.

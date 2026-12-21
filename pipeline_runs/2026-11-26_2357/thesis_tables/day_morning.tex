@@ -1,0 +1,45 @@
+\begin{table}[!htbp]
+\centering\scriptsize
+\setlength{\tabcolsep}{2.6pt}
+\caption{Thursday, morning shift (08:00 to 14:00): station of every worker on duty, hour by hour. Base: the node at which the master roster counts the worker. Highlighted: a worker-hour at a different station than in the committed plan. abs: absent. Codes: Rec Records, Vit Vital check, Con Consulting, Lab Laboratory, LbR Lab results, Pay Payment, Phm Pharmacy, Wrd Ward; $^{r}$: ward-round hour; $^{s}$: surge hour.}\label{tab:res-day-morning}
+\begin{tabular}{@{}lllcccccc@{\hspace{8pt}}cccccc@{}}
+\toprule
+ & & & \multicolumn{6}{c}{Static (committed plan as worked)} & \multicolumn{6}{c}{Re-planned}\\
+\cmidrule(lr){4-9}\cmidrule(l){10-15}
+Worker & Role & Base & 08 & 09$^{r}$ & 10$^{r}$ & 11$^{r}$ & 12 & 13 & 08 & 09$^{r}$ & 10$^{r}$ & 11$^{r}$ & 12 & 13\\
+\midrule
+W51 & Doctor & Con & \ab & \ab & \ab & \ab & \ab & \ab & \ab & \ab & \ab & \ab & \ab & \ab\\
+W55 & Doctor & Con & Con & Wrd & Wrd & Wrd & Con & Con & Con & Wrd & Wrd & Wrd & Con & Con\\
+W56 & Doctor & Con & Con & Con & Con & Con & Con & Con & Con & Con & Con & Con & Con & Con\\
+W61 & Doctor & Con & Con & Con & Con & Con & Con & Con & Con & Con & Con & Con & Con & Con\\
+W64 & Doctor & Con & Con & Con & Con & Con & Con & Con & Con & Con & Con & \ch{Wrd} & Con & Con\\
+\addlinespace[2pt]
+W09 & Nurse & Vit & Vit & Vit & Vit & \ab & \ab & \ab & Vit & Vit & Vit & \ab & \ab & \ab\\
+W10 & Nurse & Con & Vit & Vit & Vit & Vit & Vit & Vit & Vit & Vit & Vit & Vit & Vit & Vit\\
+W11 & Nurse & Con & Vit & Vit & Vit & Vit & Vit & Vit & Vit & Vit & Vit & Vit & Vit & Vit\\
+W18 & Nurse & Vit & Con & Con & Con & Con & Con & Con & Con & Con & Con & Con & Con & Con\\
+W20 & Nurse & Con & Vit & Vit & Vit & \ab & \ab & \ab & Vit & Vit & \ch{Con} & \ab & \ab & \ab\\
+W21 & Nurse & Wrd & Con & Con & Con & \ab & \ab & \ab & Con & Con & Con & \ab & \ab & \ab\\
+W24 & Nurse & Wrd & Con & Con & \ab & \ab & \ab & Con & Con & Con & \ab & \ab & \ab & Con\\
+W25 & Nurse & Con & Con & Con & Con & Con & Con & Con & Con & Con & Con & Con & Con & Con\\
+W32 & Nurse & Wrd & Wrd & Wrd & Wrd & Wrd & Wrd & Wrd & Wrd & Wrd & Wrd & Wrd & Wrd & Wrd\\
+W37 & Nurse & Vit & Vit & Vit & Vit & Vit & Vit & Vit & Vit & Vit & Vit & Vit & Vit & Vit\\
+W40 & Nurse & Vit & Con & Con & Con & Con & Con & Con & Con & Con & Con & Con & Con & Con\\
+W41 & Nurse & Vit & Wrd & Wrd & Wrd & Wrd & Wrd & Wrd & Wrd & Wrd & Wrd & Wrd & Wrd & Wrd\\
+W43 & Nurse & Con & Con & Con & Con & Con & Con & Con & Con & Con & Con & Con & Con & Con\\
+\addlinespace[2pt]
+W68 & Lab tech. & LbR & LbR & LbR & LbR & LbR & LbR & LbR & LbR & LbR & LbR & LbR & LbR & LbR\\
+W69 & Lab tech. & LbR & \ab & \ab & \ab & \ab & \ab & \ab & \ab & \ab & \ab & \ab & \ab & \ab\\
+W70 & Lab tech. & Lab & Lab & Lab & Lab & Lab & Lab & Lab & Lab & Lab & Lab & Lab & Lab & Lab\\
+W71 & Lab tech. & Lab & Lab & Lab & Lab & Lab & Lab & Lab & Lab & Lab & Lab & Lab & Lab & Lab\\
+W73 & Lab tech. & Lab & Lab & Lab & Lab & Lab & Lab & Lab & Lab & Lab & Lab & Lab & Lab & Lab\\
+\addlinespace[2pt]
+W82 & Pharm. & Phm & Phm & Phm & Phm & Phm & Phm & Phm & Phm & Phm & Phm & Phm & Phm & Phm\\
+\addlinespace[2pt]
+W00 & Clerk & Rec & Rec & Rec & Rec & Rec & Rec & Rec & Rec & Rec & Rec & Rec & Rec & Rec\\
+W04 & Clerk & Rec & Rec & Rec & Rec & Rec & Rec & Rec & Rec & Rec & Rec & Rec & Rec & Rec\\
+\addlinespace[2pt]
+W79 & Cashier & Pay & Pay & Pay & Pay & Pay & Pay & Pay & Pay & Pay & Pay & Pay & Pay & Pay\\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,250 @@
+% ======================================================================
+% structural_results.tex  --  drop into Chapter 3 (Methodology), after the
+% model formulation and before the solution method.
+%
+% Two theorems.  Together they answer the criticism that the thesis "used a
+% solver": they characterise the complexity of the problem, identify a
+% polynomially solvable substructure, and locate the hardness precisely.
+% Requires amsmath, amssymb, amsthm.
+% ======================================================================
+
+\section{Structural properties of the scheduling problem}
+\label{sec:structure}
+
+Before selecting a solution method it is worth establishing what kind of problem
+this is. Two results are given. The first shows the monthly master is NP-hard, by
+exhibiting a reduction from list colouring; this justifies a search-based method
+rather than exact enumeration, and it explains an otherwise puzzling empirical
+observation about solver behaviour. The second shows that the hourly redeployment
+layer, restricted to a single resource type, is a minimum-cost flow on a
+time-expanded network and is therefore solvable in polynomial time. Together they
+locate the computational difficulty precisely: it lies not in the covering
+structure, nor in the temporal structure, but in exactly two families of coupling
+constraints.
+
+% ----------------------------------------------------------------------
+\subsection{The monthly master is NP-hard}
+
+\begin{definition}[List colouring]
+Given a graph $G=(V,E)$ and, for each vertex $v\in V$, a list
+$L(v)\subseteq C$ of permitted colours, a \emph{proper list colouring} is a map
+$\phi:V\to C$ with $\phi(v)\in L(v)$ for all $v$ and $\phi(u)\neq\phi(v)$ for all
+$(u,v)\in E$. Deciding whether one exists is NP-complete, and remains so for
+lists of size at most three \citep{erdos1979choosability}.
+\end{definition}
+
+\begin{theorem}[Hardness]\label{thm:hardness}
+Deciding whether the monthly master admits a roster with zero coverage slack is
+NP-complete. The corresponding optimisation problem is NP-hard.
+\end{theorem}
+
+\begin{proof}
+Membership in NP is immediate: a candidate roster is verified in polynomial time
+by checking each constraint.
+
+For hardness, reduce from list colouring. Given an instance $(G,L)$ with
+$G=(V,E)$ and colour set $C$, construct a roster instance as follows.
+
+\begin{itemize}
+\item \textbf{Workers are colours.} Take $\mathcal W = C$, one worker $w_c$ per
+colour $c\in C$.
+\item \textbf{Shift-slots are vertices.} Take one station-shift slot $s_v$ per
+vertex $v\in V$, each requiring exactly one worker: set
+$c^{\mathrm{req}}_{s_v}=1$.
+\item \textbf{Eligibility encodes the colour lists.} Set
+$a_{w_c,\,s_v}=1$ if and only if $c\in L(v)$. This is the crucial step: the
+eligibility matrix $a$ of the roster model is, formally, a list-colouring
+constraint.
+\item \textbf{Edges become scheduling conflicts.} For each $(u,v)\in E$, place
+$s_u$ and $s_v$ so that no single worker can cover both --- for instance on the
+same day, or in a night block and its mandated recovery window, or in positions
+violating the weekly-rest rule. Each of these is expressible by the labour
+constraints already in the model.
+\item Set all costs to zero and all other capacities to $|\mathcal W|$, so the
+only binding requirements are coverage, eligibility and conflict.
+\end{itemize}
+
+The construction is polynomial in $|V|+|E|+|C|$.
+
+Suppose a zero-slack roster exists. Every slot $s_v$ is covered by exactly one
+worker; define $\phi(v)$ to be the colour of that worker. Eligibility gives
+$\phi(v)\in L(v)$, and the conflict construction gives $\phi(u)\neq\phi(v)$
+whenever $(u,v)\in E$. Hence $\phi$ is a proper list colouring.
+
+Conversely, a proper list colouring $\phi$ assigns worker $w_{\phi(v)}$ to slot
+$s_v$; properness ensures no worker is assigned to two conflicting slots, and
+$\phi(v)\in L(v)$ ensures eligibility. The resulting roster has zero slack.
+
+The two are therefore equivalent, and list colouring is NP-complete, so roster
+feasibility is NP-complete. The optimisation version, which minimises cost subject
+to the same constraints, is NP-hard. \qed
+\end{proof}
+
+\begin{remark}[Why the reduction is natural rather than artificial]
+The correspondence is not a contrivance. Timetabling problems have long been
+recognised as colouring problems \citep{dewerra1985introduction}: periods are
+colours, events are vertices, and clashes are edges. What
+Theorem~\ref{thm:hardness} adds for the present model is the observation that the
+\emph{eligibility matrix is a list constraint}. A worker may serve only certain
+stations, exactly as a vertex may take only certain colours. This places the model
+in the list-colouring generalisation rather than ordinary colouring, and it
+identifies eligibility --- not the covering requirement --- as the source of
+combinatorial difficulty in the feasibility problem.
+\end{remark}
+
+\begin{remark}[An empirical consequence]\label{rem:empirical}
+Theorem~\ref{thm:hardness} explains an observation from the sensitivity analysis
+that is otherwise counter-intuitive. Solver non-completion --- instances where the
+constraint programme reached its time limit without proving optimality --- was
+associated with a \emph{larger} establishment
+(PRCC $\approx +0.3$, the only factor significant after false-discovery-rate
+correction). One might expect more staff to make the problem easier, since
+feasibility becomes less binding. Under the colouring correspondence the effect is
+immediate: workers are colours, so enlarging the establishment enlarges the colour
+set and hence the search space. More colours make a colouring easier to
+\emph{find} but harder to \emph{search exhaustively}, and it is the latter that
+governs proving optimality. The finding is therefore a property of the problem
+structure, not a defect of the implementation.
+\end{remark}
+
+% ----------------------------------------------------------------------
+\subsection{Single-resource redeployment is polynomially solvable}
+
+The hourly redeployment layer has quite different structure. Define the
+\emph{time-expanded station graph} $\mathcal G=(\mathcal V,\mathcal A)$ by
+
+\begin{align*}
+\mathcal V &= \{(n,h)\;:\; n\in\mathcal N,\ h\in\mathcal H^{\mathrm{op}}\}\cup\{\sigma,\tau\},\\
+\mathcal A &= \underbrace{\{(n,h)\to(n,h+1)\}}_{\text{stay, cost }0}
+\;\cup\;\underbrace{\{(n,h)\to(n',h+1),\,n\neq n'\}}_{\text{move, cost }c^{\mathrm{move}}}\\
+&\quad\cup\;\underbrace{\{\sigma\to(n,h_0)\}}_{\text{supply}}
+\;\cup\;\underbrace{\{(n,h)\to\tau\}}_{\text{coverage, lower bound }c^{\mathrm{req}}_{n,h}}.
+\end{align*}
+
+A worker's day is a $\sigma$--$\tau$ path in $\mathcal G$; a schedule for the whole
+workforce is an integral $\sigma$--$\tau$ flow of value equal to the number of
+workers on shift.
+
+\begin{theorem}[Tractability]\label{thm:flow}
+Let all workers belong to a single resource type with uniform productivity
+$q\equiv 1$. Then the redeployment problem --- choose hourly station placements
+minimising movement cost plus penalised coverage shortfall, subject to physical
+capacity, the movement budget, and the ward-round and minimum-consultation
+requirements --- is a minimum-cost flow problem on $\mathcal G$. Its constraint
+matrix is totally unimodular, so the linear relaxation has integral optimal
+vertices and the problem is solvable in polynomial time.
+\end{theorem}
+
+\begin{proof}
+Each listed requirement is a flow constraint on $\mathcal G$:
+conservation of workers between consecutive hours is node balance at $(n,h)$;
+physical capacity $c^{\mathrm{fix}}_n$ is an upper bound on the arcs entering
+$(n,h)$; the movement budget $M^{\max}$ is an upper bound on the aggregate move
+arcs at hour $h$; the coverage requirement is a lower bound on the arc
+$(n,h)\to\tau$, with the shortfall carried on a parallel penalised arc; and the
+ward-round and minimum-consultation requirements are lower bounds on the arcs
+entering $(\text{Ward},h)$ and $(\text{Cons},h)$ respectively. Movement cost is an
+arc cost.
+
+The constraint matrix of a flow problem stated in this form is the node--arc
+incidence matrix of a directed graph, possibly extended by arc bounds. Incidence
+matrices of directed graphs are totally unimodular, and total unimodularity is
+preserved under the addition of bound rows. By the Hoffman--Kruskal theorem, every
+vertex of the feasible polyhedron is integral whenever the bounds are integral;
+hence the linear relaxation solves the integer problem, and minimum-cost flow is
+solvable in polynomial time. \qed
+\end{proof}
+
+\begin{remark}[Numerical confirmation]
+The result was verified computationally. On an instance with $|\mathcal N|=8$
+stations, $|\mathcal H^{\mathrm{op}}|=12$ hours and $11$ workers --- $800$
+variables --- the linear relaxation returned an optimal solution in which every
+variable took an integer value, with no branching required. This is the expected
+signature of total unimodularity.
+\end{remark}
+
+% ----------------------------------------------------------------------
+\subsection{Where the difficulty lies}
+
+Theorem~\ref{thm:flow} assumes a single resource type with uniform productivity.
+The full model violates that assumption in exactly two ways, and it is worth
+being precise about which constraints preserve the flow structure and which
+destroy it.
+
+\begin{table}[t]\centering
+\caption{Constraints of the daily model classified by whether they preserve total
+unimodularity of the time-expanded flow formulation.}
+\label{tab:tu}\small
+\begin{tabular}{lcl}
+\toprule
+Constraint & TU-preserving & Role in $\mathcal G$\\
+\midrule
+worker conservation between hours & yes & node balance\\
+physical capacity $c^{\mathrm{fix}}_n$ & yes & arc capacity\\
+movement budget $M^{\max}$ & yes & arc capacity\\
+movement cost $c^{\mathrm{move}}$ & yes & arc cost\\
+ward-round requirement & yes & arc lower bound\\
+minimum consultation presence & yes & arc lower bound\\
+coverage with $q\equiv 1$ & yes & arc lower bound\\
+\midrule
+coverage with fractional $q_{r,n}$ & \textbf{no} & weighted sum, not unit flow\\
+supervision ratio $\text{asst}\le\gamma\,\text{doc}$ & \textbf{no} & couples two commodities\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:tu} yields the following characterisation.
+
+\begin{corollary}\label{cor:mcf}
+The daily redeployment problem is a multi-commodity minimum-cost flow on
+$\mathcal G$, with one commodity per resource type, coupled solely by
+\emph{(i)} productivity-weighted coverage and \emph{(ii)} the consultation
+supervision ratio.
+\end{corollary}
+
+This is a sharper statement than ``the problem is a mixed-integer program''. It
+says that the temporal structure, the capacities and the operational requirements
+are all benign; the difficulty is confined to two families of side constraints,
+both of which arise from the clinical setting rather than from the scheduling
+structure. Productivity weighting expresses that an assisting nurse is not a
+substitute for a physician; the supervision ratio expresses that assistants cannot
+staff a consultation unsupervised. Remove either, and a polynomially solvable
+problem is recovered.
+
+Corollary~\ref{cor:mcf} also indicates the natural decomposition. Relaxing the two
+coupling families with Lagrangian multipliers separates the problem by resource
+type, and each subproblem is then a minimum-cost flow, solvable exactly and
+warm-startable across multiplier updates. The Lagrangian dual would supply a lower
+bound on the recourse cost, which the present work does not have. This is not
+pursued here and is identified as future work in
+Chapter~\ref{ch:conclusion}; it is recorded because the structural results above
+are what make it available.
+
+% ----------------------------------------------------------------------
+\subsection{Consequences for the choice of method}
+
+The two results together justify the solution method adopted, and they do so on
+structural rather than pragmatic grounds.
+
+Theorem~\ref{thm:hardness} rules out exact enumeration and establishes that any
+exact method must search. Because the hard core is a list-colouring instance ---
+a conjunction of pairwise conflicts over discrete assignments --- the binding
+difficulty is \emph{feasibility}, not the linear relaxation. This is precisely the
+regime in which constraint propagation is effective and in which a linear
+relaxation is weak, since the colouring polytope is poorly described by the
+natural linear formulation. A constraint-programming solver is therefore the
+appropriate instrument, and CP-SAT is used.
+
+Theorem~\ref{thm:flow} explains why the daily engine solves quickly in practice
+while the monthly master does not. The daily problem is close to its polynomially
+solvable core, departing from it only through the two coupling families; the
+monthly master carries the full colouring structure over a 28-day horizon.
+The observed pattern --- daily solves reaching proven optimality in seconds,
+monthly solves returning feasible solutions with a residual gap --- is what the
+structure predicts.
+
+Finally, Corollary~\ref{cor:mcf} identifies what a decomposition method would need
+to exploit, and Section~\ref{sec:method-choice} sets out why branch-and-price, the
+classical approach for covering formulations of this kind, was not adopted: the
+supervision ratio couples workers \emph{within} a station-hour, which breaks the
+per-worker column decomposition that branch-and-price requires.

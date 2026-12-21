@@ -1,0 +1,3 @@
+month,status,incumbent,bound,gap_pct,blocks_spilling_out
+1,FEASIBLE,235922.0,157750.0,33.13,10
+2,FEASIBLE,374766.0,18780.0,94.99,5

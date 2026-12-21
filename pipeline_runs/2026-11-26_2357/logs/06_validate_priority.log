@@ -1,0 +1,17 @@
+$ /home/nanachief/Downloads/PdD.code.fix/model_static_vs_redeploy/.modelrun/bin/python validate_priority.py
+
+=== priority sizing validation ===
+
+TEST 1 -- single-class consistency (lam_hi = 0): Wq_lo must equal FCFS wait
+  lam=4.0 c=2: Wq_lo= 16.00min  FCFS= 16.00min  ratio=1.0000
+  lam=6.0 c=3: Wq_lo=  8.89min  FCFS=  8.89min  ratio=1.0000
+  lam=7.5 c=3: Wq_lo= 28.09min  FCFS= 28.09min  ratio=1.0000
+  single-class consistency: PASS
+
+TEST 2 -- formula vs discrete-event simulation (waits in minutes)
+  lam_lo lam_hi  c   Whi_f   Whi_s   Wlo_f   Wlo_s
+     4.0    1.0  3    2.25    2.25    5.06    5.04
+     5.0    2.0  4    1.60    1.59    3.83    3.85
+     6.0    1.5  4    1.83    1.83    4.87    4.95
+
+  Close agreement (form vs sim) validates the analytic priority sizing.

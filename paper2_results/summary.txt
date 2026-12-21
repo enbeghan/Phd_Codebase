@@ -1,0 +1,9 @@
+PAPER 2 BASE CASE (28 days solved under every policy)
+
+  policy=static  days=28  shortfall=76.3  queue_hours=500.0  wait_min=6.17  met_pct=74.7  saturated=10.9  moves=0.0  deviation=0.0  wr_short=7.36  mc_short=1.29  days_wr_met=1
+  policy=replan_abs  days=28  shortfall=73.2  queue_hours=483.0  wait_min=6.38  met_pct=76.6  saturated=9.6  moves=4.5  deviation=9.1  wr_short=7.57  mc_short=1.29  days_wr_met=1
+  policy=redeploy_M0  days=28  shortfall=67.3  queue_hours=410.0  wait_min=5.13  met_pct=84.3  saturated=7.4  moves=0.0  deviation=26.4  wr_short=12.0  mc_short=1.29  days_wr_met=0
+  policy=redeploy_M2  days=28  shortfall=68.9  queue_hours=463.0  wait_min=5.5  met_pct=82.4  saturated=8.0  moves=5.6  deviation=20.0  wr_short=7.89  mc_short=1.29  days_wr_met=0
+  policy=redeploy  days=28  shortfall=69.9  queue_hours=463.0  wait_min=5.34  met_pct=81.6  saturated=8.4  moves=6.4  deviation=17.0  wr_short=6.93  mc_short=1.29  days_wr_met=1
+  policy=redeploy_free  days=28  shortfall=69.7  queue_hours=451.0  wait_min=5.39  met_pct=82.3  saturated=8.4  moves=4.4  deviation=132.0  wr_short=7.04  mc_short=1.29  days_wr_met=1
+  policy=redeploy_wr8  days=28  shortfall=66.9  queue_hours=443.0  wait_min=5.59  met_pct=84.5  saturated=7.2  moves=5.3  deviation=19.4  wr_short=8.96  mc_short=1.29  days_wr_met=0

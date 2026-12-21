@@ -1,0 +1,11 @@
+$ /home/nanachief/Downloads/PdD.code.fix/model_static_vs_redeploy/.modelrun/bin/python staff_roles.py
+
+Eligibility a[role, node] (1 = eligible)
+
+              Reco  Vita  Cons   Lab  Lab   Paym  Phar  Ward
+Clerk            1     0     0     0     0     0     0     0
+Nurse            0     1     1     0     0     0     0     1
+Doctor           0     0     1     0     0     0     0     1
+LabTech          0     0     0     1     1     0     0     0
+Cashier          0     0     0     0     0     1     0     0
+Pharmacist       0     0     0     0     0     0     1     0
